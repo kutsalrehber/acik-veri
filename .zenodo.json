@@ -1,0 +1,42 @@
+{
+  "title": "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri (2026-2027 Dini Günler, 81 İl 2027 Ramazan İmsakiyesi, Oruç Fıkhı, Namaz, Hac/Umre ve 168 Rehber Kataloğu)",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "language": "tur",
+  "creators": [
+    {
+      "name": "Kutsal Rehber Yayın Ekibi",
+      "affiliation": "Kutsal Rehber (kutsalrehber.com)"
+    }
+  ],
+  "description": "T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 9 açık İslami veri seti: 2026-2027 dini günler takvimi (JSON/CSV/ICS), 81 il 2027 Ramazan imsakiyesi (2.349 satır), orucu bozan ve bozmayan 38 tıbbi/günlük durum, altın zekâtı 80,18 gr nisap ve milyem katsayıları, Hanefî-Şâfiî ibadet farkları, Esmaül Hüsna (99 isim), beş vakit namaz rekât tablosu, hac/umre mîkat ve cemre taş sayıları ile 168 sayfalık Kutsal Rehber tam kütüphane kataloğu.",
+  "keywords": [
+    "islamic-open-data",
+    "ramadan-2027",
+    "imsakiye",
+    "diyanet",
+    "turkish-dataset",
+    "fiqh",
+    "prayer-times",
+    "umrah",
+    "hajj",
+    "asma-ul-husna"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kutsalrehber.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kutsalrehber.com/acik-veri/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://kutsalrehber.github.io/acik-veri/v1/index.json",
+      "relation": "hasPart",
+      "scheme": "url"
+    }
+  ]
+}
