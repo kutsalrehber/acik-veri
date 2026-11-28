@@ -1,0 +1,20 @@
+# Temel İbadetlerde Hanefî ve Şâfiî Mezhep Farkları Karşılaştırma Tablosu
+
+> **Kaynak:** Diyanet İşleri Başkanlığı *İlmihal (İman ve İbadetler)* ve *TDV İslâm Ansiklopedisi* esas alınarak [Kutsal Rehber](https://kutsalrehber.com/rehberler/) tarafından hazırlanmıştır. Lisans: `CC BY 4.0`.
+
+| Konu | Hanefî Mezhebi | Şâfiî Mezhebi | Tam Rehber |
+| :--- | :--- | :--- | :--- |
+| **Abdestin farzları ve niyet** | Yüzü, kolları, ayakları yıkamak ve başın dörtte birini mesh etmek (4 farz); niyet ve tertip sünnettir. | Niyet ve tertip (sıra) dahil 6 farzdır; niyet edilmezse abdest sahih olmaz. | [Detay](https://kutsalrehber.com/abdest-nasil-alinir/) |
+| **Gusül abdestinde ağız ve burun** | Ağza ve burna su vermek (mazmaza ve istinşak) guslün farzlarındandır. | Niyet ve bütün bedeni yıkamak farzdır; ağız ve burna su vermek sünnettir. | [Detay](https://kutsalrehber.com/gusul-abdesti-nasil-alinir/) |
+| **Kan çıkması ve kusmanın abdeste etkisi** | Vücuttan kan/irin çıkıp yayılması ve ağız dolusu kusmak abdesti bozar. | Ön ve arka yoldan çıkmayan kanama ve kusmak abdesti bozmaz. | [Detay](https://kutsalrehber.com/abdest-nasil-alinir/) |
+| **Karşı cinse ten teması (abdest)** | Yalnızca dokunmak abdesti bozmaz. | Nikâh düşen karşı cinse engelsiz ten teması abdesti bozar. | [Detay](https://kutsalrehber.com/abdest-nasil-alinir/) |
+| **Cemaatle namazda Fâtiha okumak** | İmama uyan kişi Fâtiha ve zamm-ı sure okumaz, susup dinler. | İmama uyan kişinin de her rekâtta Fâtiha okuması farzdır. | [Detay](https://kutsalrehber.com/namaz-rehberi/) |
+| **Vitir namazı ve Kunut duası** | Vitir namazı 3 rekât ve vaciptir; 3. rekâtta tekbirle Kunut duaları okunur. | Vitir sünnettir; Kunut duası Ramazan'ın ikinci yarısında vitirde ve yıl boyu sabah namazının 2. rekâtında okunur. | [Detay](https://kutsalrehber.com/namaz-kac-rekat/) |
+| **Bayram namazı hükmü ve zâid tekbirler** | Vaciptir; 1. rekâtta 3, 2. rekâtta rükû öncesi 3 zâid tekbir alınır. | Müekked sünnettir; 1. rekâtta 7, 2. rekâtta kıraat öncesi 5 zâid tekbir alınır. | [Detay](https://kutsalrehber.com/bayram-namazi/) |
+| **Ramazan orucuna niyet vakti** | İmsak öncesi niyet faziletlidir; bir şey yenilmediyse kuşluk vaktine kadar niyet edilebilir. | Farz Ramazan orucu için her gün imsak vaktinden önce (geceden) niyet etmek şarttır. | [Detay](https://kutsalrehber.com/ramazan-rehberi/) |
+| **Ramazan orucunu kasten yeme-içmeyle bozmak** | Meşru mazeretsiz kasten yiyip içene 1 gün kaza + 60 gün peş peşe keffaret gerekir. | Yeme-içmeyle bozmada yalnız kaza gerekir; 60 gün keffaret yalnız cinsel ilişkide gerekir. | [Detay](https://kutsalrehber.com/orucu-bozan-durumlar/) |
+| **Kadının kullandığı ziynet (takı) altını zekâtı** | Nisap miktarına (80,18 gr 24K) ulaşıyorsa takı altınlarına da %2,5 zekât farzdır. | İsraf sınırını aşmayan olağan kullanım amaçlı kadın takısından zekât gerekmez. | [Detay](https://kutsalrehber.com/altin-zekati/) |
+| **Kurban ibadetinin hükmü** | Nisap miktarı mala sahip mukim Müslümanlara vaciptir. | Müekked sünnettir. | [Detay](https://kutsalrehber.com/kurban-kimlere-vacip/) |
+| **Umre ibadetinin hükmü ve rükünleri** | Ömürde bir kez müekked sünnettir; ihram ve tavaf rükün, sa'y ve tıraş vaciptir. | Ömürde bir kez farzdır; ihram, tavaf, sa'y, tıraş ve tertip rükündür. | [Detay](https://kutsalrehber.com/umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber/) |
+| **Tavafta abdest şartı** | Tavafta abdestli olmak vaciptir; abdestsiz yapılırsa tavaf geçerli olur fakat ceza (dem/sadaka) gerekir. | Tavafta abdestli olmak rükün/şarttır; abdest bozulursa abdest alınıp şavt tamamlanır (kalabalıkta Hanefî taklidi ruhsatı vardır). | [Detay](https://kutsalrehber.com/tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim/) |
+| **Kadınların özel günlerinde Kur'an ve dua âyetleri** | Tilâvet niyetiyle Kur'an okunmaz; dua ve sığınma niyetiyle Fâtiha ve dua âyetleri okunabilir, Kur'an dinlenebilir. | Tilâvet niyetiyle okunmaz; Kur'an dinlemek, zikir, salavat ve dua ittifakla caizdir. | [Detay](https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/) |

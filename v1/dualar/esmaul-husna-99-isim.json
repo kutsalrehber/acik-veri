@@ -1,0 +1,703 @@
+{
+  "dataset": "Kutsal Rehber — Esmaül Hüsna (Allah'ın 99 Güzel İsmi: Arapça, Okunuş ve Anlam)",
+  "version": "2027.1.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/esmaul-husna/)",
+  "canonical_url": "https://kutsalrehber.com/esmaul-husna/",
+  "toplam_isim": 99,
+  "items": [
+    {
+      "sira": 1,
+      "arapca": "الرَّحْمَنُ",
+      "okunus": "Er-Rahmân",
+      "anlam": "Dünyada bütün yaratılanlara merhamet eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 2,
+      "arapca": "الرَّحِيمُ",
+      "okunus": "Er-Rahîm",
+      "anlam": "Âhirette müminlere rahmet eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 3,
+      "arapca": "الْمَلِكُ",
+      "okunus": "El-Melik",
+      "anlam": "Mülkün gerçek sahibi",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 4,
+      "arapca": "الْقُدُّوسُ",
+      "okunus": "El-Kuddûs",
+      "anlam": "Her eksiklikten uzak",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 5,
+      "arapca": "السَّلاَمُ",
+      "okunus": "Es-Selâm",
+      "anlam": "Esenlik veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 6,
+      "arapca": "الْمُؤْمِنُ",
+      "okunus": "El-Mü’min",
+      "anlam": "Güven veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 7,
+      "arapca": "الْمُهَيْمِنُ",
+      "okunus": "El-Müheymin",
+      "anlam": "Gözetip koruyan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 8,
+      "arapca": "الْعَزِيزُ",
+      "okunus": "El-Azîz",
+      "anlam": "Üstün, yenilmeyen",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 9,
+      "arapca": "الْجَبَّارُ",
+      "okunus": "El-Cebbâr",
+      "anlam": "Dilediğini yaptırmaya gücü yeten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 10,
+      "arapca": "الْمُتَكَبِّرُ",
+      "okunus": "El-Mütekebbir",
+      "anlam": "Büyüklükte eşi olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 11,
+      "arapca": "الْخَالِقُ",
+      "okunus": "El-Hâlık",
+      "anlam": "Yoktan yaratan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 12,
+      "arapca": "الْبَارِئُ",
+      "okunus": "El-Bâri’",
+      "anlam": "Kusursuz var eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 13,
+      "arapca": "الْمُصَوِّرُ",
+      "okunus": "El-Musavvir",
+      "anlam": "Şekil veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 14,
+      "arapca": "الْغَفَّارُ",
+      "okunus": "El-Gaffâr",
+      "anlam": "Çok bağışlayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 15,
+      "arapca": "الْقَهَّارُ",
+      "okunus": "El-Kahhâr",
+      "anlam": "Her şeye galip gelen",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 16,
+      "arapca": "الْوَهَّابُ",
+      "okunus": "El-Vehhâb",
+      "anlam": "Karşılıksız veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 17,
+      "arapca": "الرَّزَّاقُ",
+      "okunus": "Er-Rezzâk",
+      "anlam": "Rızık veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 18,
+      "arapca": "الْفَتَّاحُ",
+      "okunus": "El-Fettâh",
+      "anlam": "Kapıları açan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 19,
+      "arapca": "اَلْعَلِيْمُ",
+      "okunus": "El-Alîm",
+      "anlam": "Her şeyi bilen",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 20,
+      "arapca": "الْقَابِضُ",
+      "okunus": "El-Kâbıd",
+      "anlam": "Dilediğine daraltan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 21,
+      "arapca": "الْبَاسِطُ",
+      "okunus": "El-Bâsıt",
+      "anlam": "Dilediğine genişleten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 22,
+      "arapca": "الْخَافِضُ",
+      "okunus": "El-Hâfıd",
+      "anlam": "Alçaltan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 23,
+      "arapca": "الرَّافِعُ",
+      "okunus": "Er-Râfi’",
+      "anlam": "Yücelten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 24,
+      "arapca": "الْمُعِزُّ",
+      "okunus": "El-Muiz",
+      "anlam": "İzzet veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 25,
+      "arapca": "المُذِلُّ",
+      "okunus": "El-Müzil",
+      "anlam": "Zillete düşüren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 26,
+      "arapca": "السَّمِيعُ",
+      "okunus": "Es-Semî’",
+      "anlam": "Her şeyi işiten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 27,
+      "arapca": "الْبَصِيرُ",
+      "okunus": "El-Basîr",
+      "anlam": "Her şeyi gören",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 28,
+      "arapca": "الْحَكَمُ",
+      "okunus": "El-Hakem",
+      "anlam": "Hüküm veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 29,
+      "arapca": "الْعَدْلُ",
+      "okunus": "El-Adl",
+      "anlam": "Tam adaletli",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 30,
+      "arapca": "اللَّطِيفُ",
+      "okunus": "El-Latîf",
+      "anlam": "İnce işleri bilen, lütfeden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 31,
+      "arapca": "الْخَبِيرُ",
+      "okunus": "El-Habîr",
+      "anlam": "Her şeyden haberdar",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 32,
+      "arapca": "الْحَلِيمُ",
+      "okunus": "El-Halîm",
+      "anlam": "Yumuşak davranan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 33,
+      "arapca": "الْعَظِيمُ",
+      "okunus": "El-Azîm",
+      "anlam": "Pek yüce",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 34,
+      "arapca": "الْغَفُورُ",
+      "okunus": "El-Gafûr",
+      "anlam": "Bağışlaması bol",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 35,
+      "arapca": "الشَّكُورُ",
+      "okunus": "Eş-Şekûr",
+      "anlam": "Az amele çok karşılık veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 36,
+      "arapca": "الْعَلِيُّ",
+      "okunus": "El-Aliyy",
+      "anlam": "En yüce",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 37,
+      "arapca": "الْكَبِيرُ",
+      "okunus": "El-Kebîr",
+      "anlam": "En büyük",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 38,
+      "arapca": "الْحَفِيظُ",
+      "okunus": "El-Hafîz",
+      "anlam": "Koruyan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 39,
+      "arapca": "المُقيِت",
+      "okunus": "El-Mukît",
+      "anlam": "Her canlıya gıda veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 40,
+      "arapca": "الْحسِيبُ",
+      "okunus": "El-Hasîb",
+      "anlam": "Hesaba çeken, yeten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 41,
+      "arapca": "الْجَلِيلُ",
+      "okunus": "El-Celîl",
+      "anlam": "Azamet sahibi",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 42,
+      "arapca": "الْكَرِيمُ",
+      "okunus": "El-Kerîm",
+      "anlam": "Cömert",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 43,
+      "arapca": "الرَّقِيبُ",
+      "okunus": "Er-Rakîb",
+      "anlam": "Her an gözeten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 44,
+      "arapca": "الْمُجِيبُ",
+      "okunus": "El-Mucîb",
+      "anlam": "Duaya karşılık veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 45,
+      "arapca": "الْوَاسِعُ",
+      "okunus": "El-Vâsi’",
+      "anlam": "İlmi ve rahmeti geniş",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 46,
+      "arapca": "الْحَكِيمُ",
+      "okunus": "El-Hakîm",
+      "anlam": "Her işinde hikmet olan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 47,
+      "arapca": "الْوَدُودُ",
+      "okunus": "El-Vedûd",
+      "anlam": "Çok seven, sevilen",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 48,
+      "arapca": "الْمَجِيدُ",
+      "okunus": "El-Mecîd",
+      "anlam": "Şanı yüce",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 49,
+      "arapca": "الْبَاعِثُ",
+      "okunus": "El-Bâis",
+      "anlam": "Ölüleri dirilten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 50,
+      "arapca": "الشَّهِيدُ",
+      "okunus": "Eş-Şehîd",
+      "anlam": "Her şeye şahit",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 51,
+      "arapca": "الْحَقُّ",
+      "okunus": "El-Hakk",
+      "anlam": "Varlığı gerçek olan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 52,
+      "arapca": "الْوَكِيلُ",
+      "okunus": "El-Vekîl",
+      "anlam": "Güvenilip dayanılan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 53,
+      "arapca": "الْقَوِيُّ",
+      "okunus": "El-Kavî",
+      "anlam": "Çok güçlü",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 54,
+      "arapca": "الْمَتِينُ",
+      "okunus": "El-Metîn",
+      "anlam": "Sağlam, güçlü",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 55,
+      "arapca": "الْوَلِيُّ",
+      "okunus": "El-Veliyy",
+      "anlam": "Dost, yardım eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 56,
+      "arapca": "الْحَمِيدُ",
+      "okunus": "El-Hamîd",
+      "anlam": "Övgüye layık",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 57,
+      "arapca": "الْمُحْصِي",
+      "okunus": "El-Muhsî",
+      "anlam": "Her şeyi tek tek bilen",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 58,
+      "arapca": "الْمُبْدِئُ",
+      "okunus": "El-Mübdi’",
+      "anlam": "İlk kez yaratan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 59,
+      "arapca": "الْمُعِيدُ",
+      "okunus": "El-Muîd",
+      "anlam": "Yeniden var eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 60,
+      "arapca": "الْمُحْيِي",
+      "okunus": "El-Muhyî",
+      "anlam": "Hayat veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 61,
+      "arapca": "اَلْمُمِيتُ",
+      "okunus": "El-Mümît",
+      "anlam": "Ölümü yaratan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 62,
+      "arapca": "الْحَيُّ",
+      "okunus": "El-Hayy",
+      "anlam": "Diri",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 63,
+      "arapca": "الْقَيُّومُ",
+      "okunus": "El-Kayyûm",
+      "anlam": "Her şeyi ayakta tutan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 64,
+      "arapca": "الْوَاجِدُ",
+      "okunus": "El-Vâcid",
+      "anlam": "İstediğini bulan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 65,
+      "arapca": "الْمَاجِدُ",
+      "okunus": "El-Mâcid",
+      "anlam": "Şanı büyük, cömert",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 66,
+      "arapca": "الْواحِدُ",
+      "okunus": "El-Vâhid",
+      "anlam": "Bir olan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 67,
+      "arapca": "اَلاَحَدُ",
+      "okunus": "El-Ehad",
+      "anlam": "Tek olan, eşi benzeri olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 68,
+      "arapca": "الصَّمَدُ",
+      "okunus": "Es-Samed",
+      "anlam": "Her şey O’na muhtaç, kendisi muhtaç olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 69,
+      "arapca": "الْقَادِرُ",
+      "okunus": "El-Kâdir",
+      "anlam": "Her şeye gücü yeten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 70,
+      "arapca": "الْمُقْتَدِرُ",
+      "okunus": "El-Muktedir",
+      "anlam": "Dilediğini yapmaya kadir",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 71,
+      "arapca": "الْمُقَدِّمُ",
+      "okunus": "El-Mukaddim",
+      "anlam": "Öne alan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 72,
+      "arapca": "الْمُؤَخِّرُ",
+      "okunus": "El-Muahhir",
+      "anlam": "Geri bırakan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 73,
+      "arapca": "الأوَّلُ",
+      "okunus": "El-Evvel",
+      "anlam": "Başlangıcı olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 74,
+      "arapca": "الآخِرُ",
+      "okunus": "El-Âhir",
+      "anlam": "Sonu olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 75,
+      "arapca": "الظَّاهِرُ",
+      "okunus": "Ez-Zâhir",
+      "anlam": "Varlığı apaçık",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 76,
+      "arapca": "الْبَاطِنُ",
+      "okunus": "El-Bâtın",
+      "anlam": "Zatı gizli",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 77,
+      "arapca": "الْوَالِي",
+      "okunus": "El-Vâlî",
+      "anlam": "Yöneten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 78,
+      "arapca": "الْمُتَعَالِي",
+      "okunus": "El-Müteâlî",
+      "anlam": "Son derece yüce",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 79,
+      "arapca": "الْبَرُّ",
+      "okunus": "El-Berr",
+      "anlam": "İyiliği bol",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 80,
+      "arapca": "التَّوَابُ",
+      "okunus": "Et-Tevvâb",
+      "anlam": "Tövbeleri kabul eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 81,
+      "arapca": "الْمُنْتَقِمُ",
+      "okunus": "El-Müntekim",
+      "anlam": "Suçluya karşılık veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 82,
+      "arapca": "العَفُوُّ",
+      "okunus": "El-Afüvv",
+      "anlam": "Affeden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 83,
+      "arapca": "الرَّؤُوفُ",
+      "okunus": "Er-Raûf",
+      "anlam": "Çok şefkatli",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 84,
+      "arapca": "مَالِكُ الْمُلْكِ",
+      "okunus": "Mâlikü’l-Mülk",
+      "anlam": "Mülkün sahibi",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 85,
+      "arapca": "ذُوالْجَلاَلِ وَالإكْرَامِ",
+      "okunus": "Zü’l-Celâli ve’l-İkrâm",
+      "anlam": "Azamet ve ikram sahibi",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 86,
+      "arapca": "الْمُقْسِطُ",
+      "okunus": "El-Muksıt",
+      "anlam": "Adaletle davranan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 87,
+      "arapca": "الْجَامِعُ",
+      "okunus": "El-Câmi’",
+      "anlam": "Toplayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 88,
+      "arapca": "الْغَنِيُّ",
+      "okunus": "El-Ganiyy",
+      "anlam": "Hiçbir şeye muhtaç olmayan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 89,
+      "arapca": "الْمُغْنِي",
+      "okunus": "El-Muğnî",
+      "anlam": "Zengin eden",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 90,
+      "arapca": "اَلْمَانِعُ",
+      "okunus": "El-Mâni’",
+      "anlam": "Engel olan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 91,
+      "arapca": "الضَّارَّ",
+      "okunus": "Ed-Dârr",
+      "anlam": "Elem verici şeyleri de yaratan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 92,
+      "arapca": "النَّافِعُ",
+      "okunus": "En-Nâfi’",
+      "anlam": "Fayda veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 93,
+      "arapca": "النُّورُ",
+      "okunus": "En-Nûr",
+      "anlam": "Nur veren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 94,
+      "arapca": "الْهَادِي",
+      "okunus": "El-Hâdî",
+      "anlam": "Doğru yola ileten",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 95,
+      "arapca": "الْبَدِيعُ",
+      "okunus": "El-Bedî’",
+      "anlam": "Eşsiz yaratan",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 96,
+      "arapca": "اَلْبَاقِي",
+      "okunus": "El-Bâkî",
+      "anlam": "Varlığı sonsuz",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 97,
+      "arapca": "الْوَارِثُ",
+      "okunus": "El-Vâris",
+      "anlam": "Her şeyin son sahibi",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 98,
+      "arapca": "الرَّشِيدُ",
+      "okunus": "Er-Reşîd",
+      "anlam": "Doğru yolu gösteren",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "sira": 99,
+      "arapca": "الصَّبُورُ",
+      "okunus": "Es-Sabûr",
+      "anlam": "Çok sabırlı",
+      "rehber_url": "https://kutsalrehber.com/esmaul-husna/"
+    }
+  ]
+}

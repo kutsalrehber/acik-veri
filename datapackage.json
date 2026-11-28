@@ -1,0 +1,51 @@
+{
+  "profile": "tabular-data-package",
+  "name": "kutsalrehber-islami-acik-veri",
+  "title": "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri (Dini Günler, 81 İl İmsakiye, Fıkıh ve Esmaül Hüsna)",
+  "homepage": "https://kutsalrehber.com/acik-veri/",
+  "version": "2027.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Kutsal Rehber Yayın Ekibi",
+      "path": "https://kutsalrehber.com/hakkimizda/",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dini-gunler-2026-2027",
+      "path": "v1/takvim/dini-gunler-2026-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "imsakiye-2027-81-il-tam",
+      "path": "v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "orucu-bozan-bozmayan-38-durum",
+      "path": "v1/fikih/orucu-bozan-bozmayan-38-durum.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "esmaul-husna-99-isim",
+      "path": "v1/dualar/esmaul-husna-99-isim.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    }
+  ]
+}

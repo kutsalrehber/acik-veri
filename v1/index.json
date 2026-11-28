@@ -1,0 +1,66 @@
+{
+  "name": "Kutsal Rehber Açık İslami Veri ve Statik JSON API",
+  "version": "2027.1.0",
+  "updated_at": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "homepage": "https://kutsalrehber.com/",
+  "open_data_portal": "https://kutsalrehber.com/acik-veri/",
+  "llms_txt": "https://kutsalrehber.com/llms.txt",
+  "base_urls": {
+    "github_pages": "https://kutsalrehber.github.io/acik-veri",
+    "jsdelivr_cdn": "https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main"
+  },
+  "datasets": [
+    {
+      "id": "dini-gunler-2026-2027",
+      "title": "2026-2027 Diyanet Dini Günler, Kandiller ve Bayramlar",
+      "records": 16,
+      "json": "/v1/takvim/dini-gunler-2026-2027.json",
+      "csv": "/v1/takvim/dini-gunler-2026-2027.csv",
+      "markdown": "/v1/takvim/dini-gunler-2026-2027.md",
+      "ics_webcal": "/v1/takvim/dini-gunler.ics",
+      "canonical_url": "https://kutsalrehber.com/2027-dini-gunler/"
+    },
+    {
+      "id": "imsakiye-2027-81-il",
+      "title": "2027 Ramazan İmsakiyesi — 81 İl Tam Veri Seti (Diyanet)",
+      "records": 2349,
+      "summary_json": "/v1/imsakiye/2027/iller-ozet.json",
+      "city_json_pattern": "/v1/imsakiye/2027/iller/{il_slug}.json",
+      "full_csv": "/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv",
+      "canonical_url": "https://kutsalrehber.com/imsakiye/"
+    },
+    {
+      "id": "orucu-bozan-bozmayan-38-durum",
+      "title": "Orucu Bozan ve Bozmayan 38 Tıbbi ve Günlük Durum (Din İşleri Yüksek Kurulu)",
+      "records": 38,
+      "json": "/v1/fikih/orucu-bozan-bozmayan-38-durum.json",
+      "csv": "/v1/fikih/orucu-bozan-bozmayan-38-durum.csv",
+      "markdown": "/v1/fikih/orucu-bozan-bozmayan-38-durum.md",
+      "canonical_url": "https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru"
+    },
+    {
+      "id": "altin-zekati-ayar-milyem",
+      "title": "Altın Zekâtı 80,18 gr Nisap, Ayar Milyem ve Sarrafiye Katsayıları",
+      "records": 8,
+      "json": "/v1/fikih/altin-zekati-ayar-milyem.json",
+      "canonical_url": "https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici"
+    },
+    {
+      "id": "hanefi-safii-ibadet-farklari",
+      "title": "Temel İbadetlerde Hanefî ve Şâfiî Mezhep Farkları Karşılaştırma Matrisi",
+      "records": 14,
+      "json": "/v1/fikih/hanefi-safii-ibadet-farklari.json",
+      "markdown": "/v1/fikih/hanefi-safii-ibadet-farklari.md",
+      "canonical_url": "https://kutsalrehber.com/rehberler/"
+    },
+    {
+      "id": "esmaul-husna-99-isim",
+      "title": "Esmaül Hüsna: Allah'ın 99 İsmi (Arapça, Okunuş, Anlam)",
+      "records": 99,
+      "json": "/v1/dualar/esmaul-husna-99-isim.json",
+      "csv": "/v1/dualar/esmaul-husna-99-isim.csv",
+      "canonical_url": "https://kutsalrehber.com/esmaul-husna/"
+    }
+  ]
+}

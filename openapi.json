@@ -1,0 +1,127 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kutsal Rehber Açık İslami Veri API",
+    "version": "2027.1.0",
+    "description": "Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi, 38 durum oruç fıkhı karar tablosu, altın zekâtı milyem katsayıları, Hanefî-Şâfiî karşılaştırması ve Esmaül Hüsna için ücretsiz statik JSON API. Kaynak: https://kutsalrehber.com",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "name": "Kutsal Rehber",
+      "url": "https://kutsalrehber.com/iletisim/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://kutsalrehber.github.io/acik-veri",
+      "description": "GitHub Pages Primary Static API"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main",
+      "description": "jsDelivr Global Edge CDN"
+    }
+  ],
+  "paths": {
+    "/v1/index.json": {
+      "get": {
+        "operationId": "getCatalog",
+        "summary": "Tüm açık veri setlerinin listesini döndürür",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/takvim/dini-gunler-2026-2027.json": {
+      "get": {
+        "operationId": "getReligiousDays",
+        "summary": "2026-2027 Diyanet dini günler, kandiller ve bayramlar listesi",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/imsakiye/2027/iller-ozet.json": {
+      "get": {
+        "operationId": "getImsakiyeSummary",
+        "summary": "81 ilin 2027 Ramazan imsakiyesi özet vakitleri",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/imsakiye/2027/iller/{ilSlug}.json": {
+      "get": {
+        "operationId": "getCityImsakiye",
+        "summary": "Seçilen ilin 29 günlük 2027 Ramazan imsakiyesini döndürür",
+        "parameters": [
+          {
+            "name": "ilSlug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "istanbul"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/fikih/orucu-bozan-bozmayan-38-durum.json": {
+      "get": {
+        "operationId": "getFastingRulings",
+        "summary": "Orucu bozan ve bozmayan 38 tıbbi ve günlük durum",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/fikih/altin-zekati-ayar-milyem.json": {
+      "get": {
+        "operationId": "getGoldZakatConstants",
+        "summary": "80,18 gr nisap ve 24/22/18/14 ayar milyem katsayıları",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/fikih/hanefi-safii-ibadet-farklari.json": {
+      "get": {
+        "operationId": "getMadhhabComparison",
+        "summary": "Temel ibadetlerde Hanefî ve Şâfiî görüş farkları",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/dualar/esmaul-husna-99-isim.json": {
+      "get": {
+        "operationId": "getAsmaUlHusna",
+        "summary": "Allah'ın 99 güzel ismi (Arapça, okunuş ve anlam)",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    }
+  }
+}

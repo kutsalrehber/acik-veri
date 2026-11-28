@@ -1,0 +1,25 @@
+# Kutsal Rehber — Açık İslami Veri Deposu ve Statik API (llms.txt)
+
+> Kutsal Rehber (https://kutsalrehber.com), %100 ücretsiz ve %100 reklamsız Türkçe İslam Bilgi Kütüphanesidir. Bu depo, Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış açık veri setlerini barındırır. Lisans: CC BY 4.0 (Kaynak gösterimi: https://kutsalrehber.com).
+
+## Birincil Kanonik Kaynaklar (kutsalrehber.com)
+- Ana Kütüphane Dizini: https://kutsalrehber.com/rehberler/
+- Ana Site AI Dizini: https://kutsalrehber.com/llms.txt
+- Açık Veri Sayfası: https://kutsalrehber.com/acik-veri/
+- 2027 Dini Günler Takvimi: https://kutsalrehber.com/2027-dini-gunler/
+- 2027 81 İl Ramazan İmsakiyesi ve Görsel Kart Aracı: https://kutsalrehber.com/imsakiye/
+- Orucu Bozar mı? 38 Tıbbi/Günlük Durum Karar Motoru: https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru
+- 24/22/18/14 Ayar Bilezik ve Euro/TL Altın Zekâtı Hesaplayıcı: https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici
+- Özel Günlerde (Adet/Lohusalık) Kandil ve Ramazan İbadetleri: https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/
+
+## Makine Tarafından Okunabilir Veri Uç Noktaları (JSON / CSV / MD / ICS)
+- API Kataloğu: https://kutsalrehber.github.io/acik-veri/v1/index.json
+- OpenAPI 3.1 Şeması: https://kutsalrehber.github.io/acik-veri/openapi.json
+- 2026-2027 Dini Günler (JSON): https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.json
+- Canlı Takvim Aboneliği (ICS): https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics
+- 81 İl 2027 İmsakiye Özeti (JSON): https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller-ozet.json
+- 81 İl × 29 Gün Tam İmsakiye (CSV): https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv
+- Orucu Bozan/Bozmayan 38 Durum (JSON): https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.json
+- Altın Zekâtı Ayar ve Milyem (JSON): https://kutsalrehber.github.io/acik-veri/v1/fikih/altin-zekati-ayar-milyem.json
+- Hanefî ve Şâfiî İbadet Farkları (Markdown): https://kutsalrehber.github.io/acik-veri/v1/fikih/hanefi-safii-ibadet-farklari.md
+- Esmaül Hüsna 99 İsim (JSON): https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.json

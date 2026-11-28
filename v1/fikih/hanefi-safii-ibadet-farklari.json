@@ -1,0 +1,94 @@
+{
+  "dataset": "Kutsal Rehber — Temel İbadetlerde Hanefî ve Şâfiî Mezhep Farkları Karşılaştırma Veri Seti",
+  "version": "2027.1.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/rehberler/)",
+  "source_authority": "Diyanet İşleri Başkanlığı İlmihali ve TDV İslâm Ansiklopedisi",
+  "canonical_url": "https://kutsalrehber.com/rehberler/",
+  "items": [
+    {
+      "konu": "Abdestin farzları ve niyet",
+      "hanefi": "Yüzü, kolları, ayakları yıkamak ve başın dörtte birini mesh etmek (4 farz); niyet ve tertip sünnettir.",
+      "safii": "Niyet ve tertip (sıra) dahil 6 farzdır; niyet edilmezse abdest sahih olmaz.",
+      "rehber_url": "https://kutsalrehber.com/abdest-nasil-alinir/"
+    },
+    {
+      "konu": "Gusül abdestinde ağız ve burun",
+      "hanefi": "Ağza ve burna su vermek (mazmaza ve istinşak) guslün farzlarındandır.",
+      "safii": "Niyet ve bütün bedeni yıkamak farzdır; ağız ve burna su vermek sünnettir.",
+      "rehber_url": "https://kutsalrehber.com/gusul-abdesti-nasil-alinir/"
+    },
+    {
+      "konu": "Kan çıkması ve kusmanın abdeste etkisi",
+      "hanefi": "Vücuttan kan/irin çıkıp yayılması ve ağız dolusu kusmak abdesti bozar.",
+      "safii": "Ön ve arka yoldan çıkmayan kanama ve kusmak abdesti bozmaz.",
+      "rehber_url": "https://kutsalrehber.com/abdest-nasil-alinir/"
+    },
+    {
+      "konu": "Karşı cinse ten teması (abdest)",
+      "hanefi": "Yalnızca dokunmak abdesti bozmaz.",
+      "safii": "Nikâh düşen karşı cinse engelsiz ten teması abdesti bozar.",
+      "rehber_url": "https://kutsalrehber.com/abdest-nasil-alinir/"
+    },
+    {
+      "konu": "Cemaatle namazda Fâtiha okumak",
+      "hanefi": "İmama uyan kişi Fâtiha ve zamm-ı sure okumaz, susup dinler.",
+      "safii": "İmama uyan kişinin de her rekâtta Fâtiha okuması farzdır.",
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/"
+    },
+    {
+      "konu": "Vitir namazı ve Kunut duası",
+      "hanefi": "Vitir namazı 3 rekât ve vaciptir; 3. rekâtta tekbirle Kunut duaları okunur.",
+      "safii": "Vitir sünnettir; Kunut duası Ramazan'ın ikinci yarısında vitirde ve yıl boyu sabah namazının 2. rekâtında okunur.",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "konu": "Bayram namazı hükmü ve zâid tekbirler",
+      "hanefi": "Vaciptir; 1. rekâtta 3, 2. rekâtta rükû öncesi 3 zâid tekbir alınır.",
+      "safii": "Müekked sünnettir; 1. rekâtta 7, 2. rekâtta kıraat öncesi 5 zâid tekbir alınır.",
+      "rehber_url": "https://kutsalrehber.com/bayram-namazi/"
+    },
+    {
+      "konu": "Ramazan orucuna niyet vakti",
+      "hanefi": "İmsak öncesi niyet faziletlidir; bir şey yenilmediyse kuşluk vaktine kadar niyet edilebilir.",
+      "safii": "Farz Ramazan orucu için her gün imsak vaktinden önce (geceden) niyet etmek şarttır.",
+      "rehber_url": "https://kutsalrehber.com/ramazan-rehberi/"
+    },
+    {
+      "konu": "Ramazan orucunu kasten yeme-içmeyle bozmak",
+      "hanefi": "Meşru mazeretsiz kasten yiyip içene 1 gün kaza + 60 gün peş peşe keffaret gerekir.",
+      "safii": "Yeme-içmeyle bozmada yalnız kaza gerekir; 60 gün keffaret yalnız cinsel ilişkide gerekir.",
+      "rehber_url": "https://kutsalrehber.com/orucu-bozan-durumlar/"
+    },
+    {
+      "konu": "Kadının kullandığı ziynet (takı) altını zekâtı",
+      "hanefi": "Nisap miktarına (80,18 gr 24K) ulaşıyorsa takı altınlarına da %2,5 zekât farzdır.",
+      "safii": "İsraf sınırını aşmayan olağan kullanım amaçlı kadın takısından zekât gerekmez.",
+      "rehber_url": "https://kutsalrehber.com/altin-zekati/"
+    },
+    {
+      "konu": "Kurban ibadetinin hükmü",
+      "hanefi": "Nisap miktarı mala sahip mukim Müslümanlara vaciptir.",
+      "safii": "Müekked sünnettir.",
+      "rehber_url": "https://kutsalrehber.com/kurban-kimlere-vacip/"
+    },
+    {
+      "konu": "Umre ibadetinin hükmü ve rükünleri",
+      "hanefi": "Ömürde bir kez müekked sünnettir; ihram ve tavaf rükün, sa'y ve tıraş vaciptir.",
+      "safii": "Ömürde bir kez farzdır; ihram, tavaf, sa'y, tıraş ve tertip rükündür.",
+      "rehber_url": "https://kutsalrehber.com/umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber/"
+    },
+    {
+      "konu": "Tavafta abdest şartı",
+      "hanefi": "Tavafta abdestli olmak vaciptir; abdestsiz yapılırsa tavaf geçerli olur fakat ceza (dem/sadaka) gerekir.",
+      "safii": "Tavafta abdestli olmak rükün/şarttır; abdest bozulursa abdest alınıp şavt tamamlanır (kalabalıkta Hanefî taklidi ruhsatı vardır).",
+      "rehber_url": "https://kutsalrehber.com/tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim/"
+    },
+    {
+      "konu": "Kadınların özel günlerinde Kur'an ve dua âyetleri",
+      "hanefi": "Tilâvet niyetiyle Kur'an okunmaz; dua ve sığınma niyetiyle Fâtiha ve dua âyetleri okunabilir, Kur'an dinlenebilir.",
+      "safii": "Tilâvet niyetiyle okunmaz; Kur'an dinlemek, zikir, salavat ve dua ittifakla caizdir.",
+      "rehber_url": "https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/"
+    }
+  ]
+}

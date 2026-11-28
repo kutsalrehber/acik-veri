@@ -1,0 +1,68 @@
+{
+  "dataset": "Kutsal Rehber — Altın Zekâtı Nisap, Ayar Milyem ve Sarrafiye Katsayıları Veri Seti",
+  "version": "2027.1.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/altin-zekati/)",
+  "source_authority": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu",
+  "canonical_calculator_url": "https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici",
+  "nisap_24_ayar_saf_gram": 80.18,
+  "zekat_orani": 0.025,
+  "zekat_kesri": "1/40",
+  "kameri_yil_gun": 354,
+  "ayar_milyem_tablosu": [
+    {
+      "ayar": 24,
+      "milyem": 1.0,
+      "saf_altin_orani_yuzde": 100.0,
+      "aciklama": "Külçe / 24 ayar saf gram altın"
+    },
+    {
+      "ayar": 22,
+      "milyem": 0.916,
+      "saf_altin_orani_yuzde": 91.6,
+      "aciklama": "Geleneksel bilezik ve sarrafiye altını (80,18 / 0,916 ≈ 87,53 gr 22 ayar nisap eşdeğeri)"
+    },
+    {
+      "ayar": 18,
+      "milyem": 0.75,
+      "saf_altin_orani_yuzde": 75.0,
+      "aciklama": "18 ayar takı ve mücevherat (80,18 / 0,750 ≈ 106,91 gr 18 ayar nisap eşdeğeri)"
+    },
+    {
+      "ayar": 14,
+      "milyem": 0.585,
+      "saf_altin_orani_yuzde": 58.5,
+      "aciklama": "14 ayar günlük takı altını (80,18 / 0,585 ≈ 137,06 gr 14 ayar nisap eşdeğeri)"
+    }
+  ],
+  "sarrafiye_standart_agirliklar": [
+    {
+      "ad": "Çeyrek Altın (Ziynet)",
+      "ayar": 22,
+      "brut_gram": 1.75,
+      "saf_24k_gram": 1.603
+    },
+    {
+      "ad": "Yarım Altın (Ziynet)",
+      "ayar": 22,
+      "brut_gram": 3.5,
+      "saf_24k_gram": 3.206
+    },
+    {
+      "ad": "Tam / Ziynet Lira",
+      "ayar": 22,
+      "brut_gram": 7.0,
+      "saf_24k_gram": 6.412
+    },
+    {
+      "ad": "Cumhuriyet / Ata Altın (Sikke)",
+      "ayar": 22,
+      "brut_gram": 7.216,
+      "saf_24k_gram": 6.61
+    }
+  ],
+  "mezhep_ziynet_farki": {
+    "hanefi": "Kadının süs ve takı (ziynet) amacıyla kullandığı altın ve bilezikler de nisap hesabına katılır ve toplam birikim 80,18 gr (24K) sınırına ulaşıyorsa %2,5 zekâta tabidir.",
+    "safii": "Kadının israf sınırını aşmayan, mutad (olağan) kullanım amaçlı takı altınlarından zekât gerekmez; yatırım ve biriktirme amaçlı altınlar ise zekâta tabidir."
+  }
+}

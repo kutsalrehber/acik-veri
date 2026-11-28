@@ -1,0 +1,190 @@
+{
+  "dataset": "Kutsal Rehber — Diyanet 2026-2027 Dini Günler, Kandiller ve Bayramlar Veri Seti",
+  "version": "2027.1.0",
+  "updated_at": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/2027-dini-gunler/)",
+  "source_authority": "T.C. Diyanet İşleri Başkanlığı Vakit Hesaplama Dairesi",
+  "canonical_url": "https://kutsalrehber.com/2027-dini-gunler/",
+  "interactive_card_tool": "https://kutsalrehber.com/kandil-karti/",
+  "items": [
+    {
+      "id": "2026-uc-aylar",
+      "ad": "Üç Ayların Başlangıcı (1448)",
+      "miladi_tarih": "2026-12-10",
+      "gun_adi": "Perşembe",
+      "hicri_tarih": "1 Receb 1448",
+      "idrak_zamani": "10 Aralık Perşembe günü",
+      "tur": "uc_aylar",
+      "aciklama": "Receb, Şaban ve Ramazan aylarını kapsayan manevi hazırlık mevsiminin başlangıcı.",
+      "rehber_url": "https://kutsalrehber.com/regaib-kandili/"
+    },
+    {
+      "id": "2026-regaib-kandili",
+      "ad": "Regaib Kandili",
+      "miladi_tarih": "2026-12-10",
+      "gun_adi": "Perşembe",
+      "hicri_tarih": "1 Receb 1448 (Cuma gecesi)",
+      "idrak_zamani": "10 Aralık Perşembe akşamı (Cumaya bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "Receb ayının ilk Cuma gecesi; rahmet, rağbet ve dua gecesi.",
+      "rehber_url": "https://kutsalrehber.com/regaib-kandili/"
+    },
+    {
+      "id": "2027-mirac-kandili-1",
+      "ad": "Miraç Kandili (1448)",
+      "miladi_tarih": "2027-01-04",
+      "gun_adi": "Pazartesi",
+      "hicri_tarih": "26 Receb 1448",
+      "idrak_zamani": "4 Ocak Pazartesi akşamı (Salıya bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "İsrâ ve Miraç mucizesinin gerçekleştiği, beş vakit namazın farz kılındığı gece.",
+      "rehber_url": "https://kutsalrehber.com/mirac-kandili/"
+    },
+    {
+      "id": "2027-berat-kandili",
+      "ad": "Berat Kandili",
+      "miladi_tarih": "2027-01-22",
+      "gun_adi": "Cuma",
+      "hicri_tarih": "14 Şaban 1448",
+      "idrak_zamani": "22 Ocak Cuma akşamı (Cumartesiye bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "Şaban ayının 15. gecesi; Ramazan öncesi tevbe, af ve arınma gecesi.",
+      "rehber_url": "https://kutsalrehber.com/berat-kandili/"
+    },
+    {
+      "id": "2027-ramazan-baslangici",
+      "ad": "Ramazan Ayının Başlangıcı (İlk Oruç)",
+      "miladi_tarih": "2027-02-08",
+      "gun_adi": "Pazartesi",
+      "hicri_tarih": "1 Ramazan 1448",
+      "idrak_zamani": "İlk teravih 7 Şubat Pazar akşamı; ilk sahur 7 Şubat'ı 8 Şubat'a bağlayan gece",
+      "tur": "ramazan",
+      "aciklama": "2027 yılında Ramazan ayı kamerî takvime göre 29 gün sürecektir.",
+      "rehber_url": "https://kutsalrehber.com/ramazan-rehberi/"
+    },
+    {
+      "id": "2027-kadir-gecesi",
+      "ad": "Kadir Gecesi",
+      "miladi_tarih": "2027-03-05",
+      "gun_adi": "Cuma",
+      "hicri_tarih": "26 Ramazan 1448 (27. gece)",
+      "idrak_zamani": "5 Mart Cuma akşamı (Cumartesiye bağlanan gece)",
+      "tur": "kadir_gecesi",
+      "aciklama": "Kur'an-ı Kerim'in indirildiği, bin aydan daha hayırlı mübarek gece.",
+      "rehber_url": "https://kutsalrehber.com/kadir-gecesi/"
+    },
+    {
+      "id": "2027-ramazan-bayrami-arifesi",
+      "ad": "Ramazan Bayramı Arifesi",
+      "miladi_tarih": "2027-03-08",
+      "gun_adi": "Pazartesi",
+      "hicri_tarih": "29 Ramazan 1448",
+      "idrak_zamani": "8 Mart Pazartesi (Yılın son Ramazan orucu)",
+      "tur": "arife",
+      "aciklama": "2027 Ramazan ayının son oruç günü; yarım gün resmi tatil.",
+      "rehber_url": "https://kutsalrehber.com/ramazan-bayrami/"
+    },
+    {
+      "id": "2027-ramazan-bayrami",
+      "ad": "Ramazan Bayramı (1, 2 ve 3. Gün)",
+      "miladi_tarih": "2027-03-09",
+      "bitis_tarihi": "2027-03-11",
+      "gun_adi": "Salı - Perşembe",
+      "hicri_tarih": "1-3 Şevval 1448",
+      "idrak_zamani": "Bayram namazı 9 Mart Salı sabahı; 3 gün bayram",
+      "tur": "bayram",
+      "aciklama": "Fitrenin bayram namazından önce verilmesi gerekir; bayramın 1. günü oruç tutulmaz.",
+      "rehber_url": "https://kutsalrehber.com/ramazan-bayrami/"
+    },
+    {
+      "id": "2027-kurban-bayrami-arifesi",
+      "ad": "Kurban Bayramı Arifesi (Arafat Günü)",
+      "miladi_tarih": "2027-05-15",
+      "gun_adi": "Cumartesi",
+      "hicri_tarih": "9 Zilhicce 1448",
+      "idrak_zamani": "15 Mayıs Cumartesi sabah namazıyla teşrik tekbirleri başlar",
+      "tur": "arife",
+      "aciklama": "Hacıların Arafat vakfesini yaptığı gün; hacda olmayanlar için Arefe orucu müstehaptır.",
+      "rehber_url": "https://kutsalrehber.com/arafat-gunu-nedir-vakfe-ibadeti-fazileti-ve-oruc-tam-rehber/"
+    },
+    {
+      "id": "2027-kurban-bayrami",
+      "ad": "Kurban Bayramı (1, 2, 3 ve 4. Gün)",
+      "miladi_tarih": "2027-05-16",
+      "bitis_tarihi": "2027-05-19",
+      "gun_adi": "Pazar - Çarşamba",
+      "hicri_tarih": "10-13 Zilhicce 1448",
+      "idrak_zamani": "Bayram namazı 16 Mayıs Pazar sabahı; 4 gün bayram",
+      "tur": "bayram",
+      "aciklama": "Kurban kesimi bayram namazından sonra başlar; teşrik tekbirleri 4. gün ikindiye kadar sürer.",
+      "rehber_url": "https://kutsalrehber.com/kurban-nedir-kurban-kesimi-sartlari-ve-kurban-bayrami-rehberi/"
+    },
+    {
+      "id": "2027-hicri-yilbasi",
+      "ad": "Hicri Yılbaşı (1449 Muharrem)",
+      "miladi_tarih": "2027-06-06",
+      "gun_adi": "Pazar",
+      "hicri_tarih": "1 Muharrem 1449",
+      "idrak_zamani": "6 Haziran Pazar",
+      "tur": "ozel_gun",
+      "aciklama": "Hicri 1449 yılının ve Muharrem ayının başlangıcı.",
+      "rehber_url": "https://kutsalrehber.com/2027-dini-gunler/"
+    },
+    {
+      "id": "2027-asure-gunu",
+      "ad": "Aşure Günü",
+      "miladi_tarih": "2027-06-15",
+      "gun_adi": "Salı",
+      "hicri_tarih": "10 Muharrem 1449",
+      "idrak_zamani": "15 Haziran Salı (9-10 veya 10-11 Muharrem orucu sünnettir)",
+      "tur": "ozel_gun",
+      "aciklama": "Muharrem ayının 10. günü; Aşure orucu tek gün değil, bir önceki veya sonraki günle birlikte tutulur.",
+      "rehber_url": "https://kutsalrehber.com/2027-dini-gunler/"
+    },
+    {
+      "id": "2027-mevlid-kandili",
+      "ad": "Mevlid Kandili",
+      "miladi_tarih": "2027-08-13",
+      "gun_adi": "Cuma",
+      "hicri_tarih": "11 Rebiülevvel 1449 (12. gece)",
+      "idrak_zamani": "13 Ağustos Cuma akşamı (Cumartesiye bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "Hz. Muhammed'in (s.a.v.) dünyaya teşrifinin yıl dönümü.",
+      "rehber_url": "https://kutsalrehber.com/2027-dini-gunler/"
+    },
+    {
+      "id": "2027-uc-aylar-1449",
+      "ad": "Üç Ayların Başlangıcı (1449)",
+      "miladi_tarih": "2027-11-29",
+      "gun_adi": "Pazartesi",
+      "hicri_tarih": "1 Receb 1449",
+      "idrak_zamani": "29 Kasım Pazartesi",
+      "tur": "uc_aylar",
+      "aciklama": "Hicri 1449 yılı üç aylar mevsiminin başlangıcı (kamerî yıl 11 gün kısa olduğundan aynı miladi yılda tekrar başlar).",
+      "rehber_url": "https://kutsalrehber.com/2027-dini-gunler/"
+    },
+    {
+      "id": "2027-regaib-kandili-1449",
+      "ad": "Regaib Kandili (1449)",
+      "miladi_tarih": "2027-12-02",
+      "gun_adi": "Perşembe",
+      "hicri_tarih": "4 Receb 1449 (İlk Cuma gecesi)",
+      "idrak_zamani": "2 Aralık Perşembe akşamı (Cumaya bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "1449 Receb ayının ilk Cuma gecesi.",
+      "rehber_url": "https://kutsalrehber.com/regaib-kandili/"
+    },
+    {
+      "id": "2027-mirac-kandili-2",
+      "ad": "Miraç Kandili (1449 — Yılın İkinci Miraç Kandili)",
+      "miladi_tarih": "2027-12-25",
+      "gun_adi": "Cumartesi",
+      "hicri_tarih": "26 Receb 1449",
+      "idrak_zamani": "25 Aralık Cumartesi akşamı (Pazara bağlanan gece)",
+      "tur": "kandil",
+      "aciklama": "Hicri takvim miladi takvimden 10-11 gün kısa olduğu için 2027 miladi yılında hem 4 Ocak hem 25 Aralık'ta Miraç Kandili idrak edilir.",
+      "rehber_url": "https://kutsalrehber.com/mirac-kandili/"
+    }
+  ]
+}
