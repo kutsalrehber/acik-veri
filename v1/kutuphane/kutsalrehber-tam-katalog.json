@@ -1,0 +1,1191 @@
+{
+  "dataset": "Kutsal Rehber — Tam İslam Bilgi Kütüphanesi, İnteraktif Araçlar ve 81 İl İmsakiye Kataloğu",
+  "version": "2027.2.0",
+  "updated_at": "2026-11-28",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/)",
+  "total_records": 168,
+  "counts": {
+    "rehber_yazi": 59,
+    "sayfa_veya_arac": 28,
+    "il_imsakiye_2027": 81
+  },
+  "items": [
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "hac-ve-umre-rehberi",
+      "baslik": "Kutsal Rehber: Namaz, Oruç, Zekat, Hac ve Umre Rehberi",
+      "url": "https://kutsalrehber.com/",
+      "ozet": "İbadetinizi adım adım öğrenin Kutsal Rehber: Namazdan oruca, zekattan umreye; Diyanet kaynaklı, sade ve reklamsız ibadet rehberi. Kutsal Rehber ücretsiz · Reklamsız · Diyanet ve TDV kaynaklı · Hanefî ve Şâfiî ayrı ayrı S"
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "2027-dini-gunler",
+      "baslik": "2027 Dini Günler ve Dini Bayramlar Takvimi",
+      "url": "https://kutsalrehber.com/2027-dini-gunler/",
+      "ozet": "2027 dini günler: Miraç 4 Ocak, Berat 22 Ocak, Ramazan 8 Şubat, Ramazan Bayramı 9-11 Mart, Kurban Bayramı 16-19 Mayıs. Diyanet takvimi ve bayram tatili planı."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "abdest-nasil-alinir",
+      "baslik": "Abdest Nasıl Alınır? 8 Adımda Abdest, Farzları ve Abdesti Bozan Durumlar",
+      "url": "https://kutsalrehber.com/abdest-nasil-alinir/",
+      "ozet": "Abdest nasıl alınır? 8 adımda abdest; Hanefî ve Şâfiî mezheplerine göre abdestin farzları, sünnetleri ve abdesti bozan durumlar."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "acik-veri",
+      "baslik": "İslami Açık Veri Setleri ve Ücretsiz JSON API (2027)",
+      "url": "https://kutsalrehber.com/acik-veri/",
+      "ozet": "Diyanet kaynaklı İslami açık veri setleri: 2026-2027 dini günler takvimi (JSON/CSV/ICS), 81 il 2027 Ramazan imsakiyesi (2.349 satır), 38 durum oruç fıkhı ve Esmaül Hüsna statik API."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "altin-zekati",
+      "baslik": "Altın Zekatı Nasıl Hesaplanır? 80,18 Gram Nisap, Takı ve Döviz",
+      "url": "https://kutsalrehber.com/altin-zekati/",
+      "ozet": "Altın zekatı: 24 ayardan 80,18 gram nisap, kırkta bir oran, farklı ayarlar, takıların zekâtı (Hanefî ve Şâfiî farkı), döviz ve TL, borçlar ve 4 adımda hesap örneği."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "arafat-gunu-nedir-vakfe-ibadeti-fazileti-ve-oruc-tam-rehber",
+      "baslik": "Arafat Günü Nedir? Arafat Vakfesi, Arefe Orucu ve Duası (2027)",
+      "url": "https://kutsalrehber.com/arafat-gunu-nedir-vakfe-ibadeti-fazileti-ve-oruc-tam-rehber/",
+      "ozet": "Arafat günü (Zilhicce 9 — 15 Mayıs 2027) nedir? Arafat vakfesinin vakti ve mezhep farkları, öğle-ikindi cem-i takdim kuralı, Arefe orucu fazileti ve duası."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "avrupadan-umre-ve-hac",
+      "baslik": "Avrupa’dan Umre ve Hac: Almanya, Hollanda, Belçika, Fransa ve Avusturya’dan Gidenler İçin Rehber",
+      "url": "https://kutsalrehber.com/avrupadan-umre-ve-hac/",
+      "ozet": "Avrupa’dan umre ve hac: Almanya, Hollanda, Belçika, Fransa ve Avusturya’da yaşayanlar için vize, direkt uçuşlar, Diyanet’e bağlı kuruluşların hac ve umre kayıtları ve Türkiye üzerinden gitme seçeneği."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ayetel-kursi",
+      "baslik": "Ayetel Kürsi: Arapça, Okunuşu, Anlamı ve Ne Zaman Okunur",
+      "url": "https://kutsalrehber.com/ayetel-kursi/",
+      "ozet": "Ayetel Kürsi nedir, nasıl okunur, anlamı nedir? Arapça metin, satır satır okunuş, Diyanet meali, ne zaman okunacağı ve fazileti hakkında sahih hadisler."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "baglantilar",
+      "baslik": "Kutsal Rehber",
+      "url": "https://kutsalrehber.com/baglantilar/",
+      "ozet": "Kutsal Rehber Videodan mı geldin? Hoş geldin. Burada her videonun devamı, kaynağı ve işine yarayacak rehberler var. Hepsi ücretsiz, reklamsız. ▶ Son videonun devamı Ne arıyorsun? Sen hangisisin? Cennete ağaç dik Biliyor "
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "bayram-namazi",
+      "baslik": "Bayram Namazı Nasıl Kılınır? Tekbirler, Niyet, Vakit ve Mezhep Farkı",
+      "url": "https://kutsalrehber.com/bayram-namazi/",
+      "ozet": "Bayram namazı nasıl kılınır? Adım adım iki rekât, tekbirler ve niyet, vakti, Hanefî ve Şâfiî farkları, kaçırılırsa ne olur, kadınlar kılar mı, bayram sabahı adabı."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "berat-kandili",
+      "baslik": "Berat Kandili 2027: Ne Zaman, Nedir, Ne Yapılır? Namaz ve Oruç",
+      "url": "https://kutsalrehber.com/berat-kandili/",
+      "ozet": "Berat Kandili ne zaman? 2027’de 22 Ocak Cuma akşamı. Berat Kandili nedir, hadisler ne diyor, özel namazı ve orucu var mı, gecede neler yapılır?"
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "dini-gunler",
+      "baslik": "Dini Günler 2026-2027: Kandiller, Ramazan ve Bayramlar",
+      "url": "https://kutsalrehber.com/dini-gunler/",
+      "ozet": "2026 ve 2027 Diyanet dini günler, üç aylar, Regaib, Miraç, Berat, Kadir Gecesi, Ramazan ve Kurban Bayramı tarihleri, canlı geri sayım ve takvime ekleme (.ics)."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "esmaul-husna",
+      "baslik": "Esmaül Hüsna: Allah’ın 99 İsmi, Arapça, Okunuşu ve Anlamları",
+      "url": "https://kutsalrehber.com/esmaul-husna/",
+      "ozet": "Esmaül Hüsna nedir? Allah’ın 99 ismi Arapça, Türkçe okunuş ve kısa anlamlarıyla aranabilir liste. Hadis notu, nasıl ezberlenir ve sık sorulan sorular."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "fitre-ve-fidye",
+      "baslik": "Fitre ve Fidye 2027: Ne Kadar, Kim Verir, Kimlere Verilir?",
+      "url": "https://kutsalrehber.com/fitre-ve-fidye/",
+      "ozet": "Fitre ve fidye 2027 tutarı, son Kurul kararı 240 TL. Fitre kimlere vacip, ne zaman verilir, kimlere verilmez, oruç fidyesini kim öder, Hanefî ve Şâfiî farkları."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "gizlilik-politikasi",
+      "baslik": "Gizlilik Politikası ve Veri İlkelerimiz (2027)",
+      "url": "https://kutsalrehber.com/gizlilik-politikasi/",
+      "ozet": "Kutsal Rehber · Kurumsal · Son güncelleme: 8 Kasım 2026 Gizlilik politikası özeti: Kutsal Rehber reklam göstermez, kişisel verinizi satmaz ve üyelik istemez. Ziyaret istatistikleri için Google Analytics kullanırız; ileti"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "gusul-abdesti-nasil-alinir",
+      "baslik": "Gusül Abdesti Nasıl Alınır? 6 Adım, Farzlar ve Mezhep Farkı",
+      "url": "https://kutsalrehber.com/gusul-abdesti-nasil-alinir/",
+      "ozet": "Gusül abdesti nasıl alınır? 6 adımda sünnete uygun gusül, Hanefî ve Şâfiî farzları, kadınlar için saç, oje, sargı ve cünüpken yapılamayanlar."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "hac-hazirligi-vize-butce-neler-goturulmeli-2026-rehberi",
+      "baslik": "Hac Hazırlığı 2027: Kayıt, Sağlık, Bütçe ve Hacca Giderken Yanınıza Alacaklarınız",
+      "url": "https://kutsalrehber.com/hac-hazirligi-vize-butce-neler-goturulmeli-2026-rehberi/",
+      "ozet": "2027 hac hazırlığı nasıl yapılır? Diyanet kayıt takvimi, pasaport ve menenjit aşısı şartları, bütçe planı, valiz listesi ve manevi hazırlık adımları."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "hac-modu",
+      "baslik": "Hac Modu: Şeytan Taşlama Sayacı, Tavaf Sayacı ve Gün Gün Hac Adımları",
+      "url": "https://kutsalrehber.com/hac-modu/",
+      "ozet": "Hac Modu: şeytan taşlamada taşları cemre cemre sayan sayaç, tavaf ve sa’y sayacı, gün gün hac adımları ve duaları, kıble, vakit ve acil numaralar. İnternetsiz çalışır."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "hac-nedir-islamin-besinci-sarti-hakkinda-bilmeniz-gerekenler",
+      "baslik": "Hac Nedir? Kimlere Farzdır, Nasıl Yapılır? Hac Günleri 2027",
+      "url": "https://kutsalrehber.com/hac-nedir-islamin-besinci-sarti-hakkinda-bilmeniz-gerekenler/",
+      "ozet": "Hac nedir, kimlere farzdır ve 2027’de ne zaman yapılır? Haccın farzları, vacipleri, ifrad-temettu-kırân çeşitleri ve Hanefî-Şâfiî hükümleriyle adım adım rehber."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "hakkimizda",
+      "baslik": "Hakkımızda",
+      "url": "https://kutsalrehber.com/hakkimizda/",
+      "ozet": "Kutsal Rehber · Kurumsal · Son güncelleme: 26 Kasım 2026 Hakkımızda kısaca: Kutsal Rehber, ibadetleri adım adım, kaynak göstererek ve sade bir dille anlatan ücretsiz, reklamsız bir rehberdir. Hac ve umreyle başladık; nam"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "haremeyn-treni",
+      "baslik": "Haremeyn Treni: Bilet Ücretleri, Bagaj Kuralı ve İstasyonlar",
+      "url": "https://kutsalrehber.com/haremeyn-treni/",
+      "ozet": "Haremeyn treni Mekke-Medine bilet ücretleri, bilet nereden alınır, bagaj ve zemzem kuralı, biniş saati, iptal ücretleri. Resmî HHR sayfalarına göre, 1 Kasım 2026."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "hediye",
+      "baslik": "Hediye rehberler",
+      "url": "https://kutsalrehber.com/hediye/",
+      "ozet": "Bu haftanın hediyesi Umre Cep Rehberi Telefonda okunur, 12 sayfa: umrenin adımları, tavafta başına gelebilecek durumlar, dualar ve dokununca aranan acil numaralar. PDF’i indir (ücretsiz) Yazdırmak isteyene A4 üç katlı sü"
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "hikayeler",
+      "baslik": "Hikâyeler: Hac, Umre ve Medine Kıssaları",
+      "url": "https://kutsalrehber.com/hikayeler/",
+      "ozet": "Hikâyeler bazen bir ibadeti en iyi anlatan yoldur. Burada rehberlerimizde geçen kıssaları, hadisleri ve halk arasında anlatılan rivayetleri bir araya topladık. Kimini dinleyebilir, kimini okuyabilirsin; her birinin altın"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "iftar-duasi",
+      "baslik": "İftar Duası: Arapçası, Okunuşu ve Anlamı; Sahur Duası ve Niyeti",
+      "url": "https://kutsalrehber.com/iftar-duasi/",
+      "ozet": "İftar duası Arapça, okunuşu ve anlamıyla. Kısa ve uzun dualar, ne zaman okunur, sahur duası var mı, sahur niyeti Hanefî ve Şâfiî görüşüne göre."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "iftara-ne-kadar-kaldi",
+      "baslik": "İftara Ne Kadar Kaldı? Türkiye ve Dünya İçin Canlı İftar Sayacı, Ramazan 2027",
+      "url": "https://kutsalrehber.com/iftara-ne-kadar-kaldi/",
+      "ozet": "Kutsal Rehber · Ramazan · Vakitler Diyanet hesap yöntemiyle · Canlı sayaç İftara ne kadar kaldı? Şehir📍 Konumumu kullan Dünyada bir şehir arayınAra İftara kalan süre 00:00:00 Vakitler yükleniyor… İmsak%0İftar İmsak (sah"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ihram-nedir-ihram-giyilisi-yasaklari-ve-kurallari-resimli-anlatim",
+      "baslik": "İhram Nedir? Erkek ve Kadın İçin Giyiliş, Yasaklar ve İhramdan Çıkış",
+      "url": "https://kutsalrehber.com/ihram-nedir-ihram-giyilisi-yasaklari-ve-kurallari-resimli-anlatim/",
+      "ozet": "İhram nedir, nasıl giyilir? Erkekler için izar-rida kuşanışı, kadınların ihram tesettürü, ihram yasakları, Hanefî-Şâfiî farkları ve tıraşla ihramdan çıkış rehberi."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "iletisim",
+      "baslik": "İletişim",
+      "url": "https://kutsalrehber.com/iletisim/",
+      "ozet": "Kutsal Rehber · Kurumsal · Son güncelleme: 31 Ekim 2026 İletişim formundan bize yazabilirsiniz: Sorularınızı, önerilerinizi ve gördüğünüz hataları okuyoruz. Kutsal Rehber ücretsiz ve reklamsızdır; tur, otel ya da danışma"
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "ilk-kez-umreye-gidiyorum-hazirlik-rehberi",
+      "baslik": "İlk Kez Umreye Gidiyorum: 8 Adımda Umre Hazırlığı ve Yol Haritası",
+      "url": "https://kutsalrehber.com/ilk-kez-umreye-gidiyorum-hazirlik-rehberi/",
+      "ozet": "Kutsal Rehber · İlk Umrem · Kaynak kontrolü: 27 Ekim 2026 · 8 dk okuma İlk kez umreye gidiyorum: 8 adımda umre hazırlığı İlk kez umreye gidiyorum diyorsanız hazırlık 8 adımdır: tur ve bütçe, belgeler, valiz, mîkat ve ihr"
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "imsakiye",
+      "baslik": "İmsakiye 2027: 81 İl Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/",
+      "ozet": "İmsakiye 2027: Ramazan 8 Şubat’ta başlıyor. 81 ilin imsak ve iftar vakitleri Diyanet verisiyle; ilini seç, yazdır, WhatsApp’tan gönder, hatırlatıcı kur."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "adana",
+      "baslik": "Adana İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/adana/",
+      "ozet": "Adana imsakiye 2027: ilk sahur 06:07, ilk iftar 18:17 (8 Şubat). Adana il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "adiyaman",
+      "baslik": "Adıyaman İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/adiyaman/",
+      "ozet": "Adıyaman imsakiye 2027: ilk sahur 05:56, ilk iftar 18:04 (8 Şubat). Adıyaman il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "afyonkarahisar",
+      "baslik": "Afyonkarahisar İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/afyonkarahisar/",
+      "ozet": "Afyonkarahisar imsakiye 2027: ilk sahur 06:27, ilk iftar 18:33 (8 Şubat). Afyonkarahisar il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "agri",
+      "baslik": "Ağrı İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/agri/",
+      "ozet": "Ağrı imsakiye 2027: ilk sahur 05:38, ilk iftar 17:42 (8 Şubat). Ağrı il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "aksaray",
+      "baslik": "Aksaray İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/aksaray/",
+      "ozet": "Aksaray imsakiye 2027: ilk sahur 06:13, ilk iftar 18:20 (8 Şubat). Aksaray il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "amasya",
+      "baslik": "Amasya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/amasya/",
+      "ozet": "Amasya imsakiye 2027: ilk sahur 06:07, ilk iftar 18:09 (8 Şubat). Amasya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "ankara",
+      "baslik": "Ankara İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/ankara/",
+      "ozet": "Ankara imsakiye 2027: ilk sahur 06:19, ilk iftar 18:22 (8 Şubat). Ankara il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "antalya",
+      "baslik": "Antalya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/antalya/",
+      "ozet": "Antalya imsakiye 2027: ilk sahur 06:26, ilk iftar 18:36 (8 Şubat). Antalya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "ardahan",
+      "baslik": "Ardahan İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/ardahan/",
+      "ozet": "Ardahan imsakiye 2027: ilk sahur 05:40, ilk iftar 17:40 (8 Şubat). Ardahan il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "artvin",
+      "baslik": "Artvin İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/artvin/",
+      "ozet": "Artvin imsakiye 2027: ilk sahur 05:43, ilk iftar 17:44 (8 Şubat). Artvin il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "aydin",
+      "baslik": "Aydın İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/aydin/",
+      "ozet": "Aydın imsakiye 2027: ilk sahur 06:38, ilk iftar 18:46 (8 Şubat). Aydın il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "balikesir",
+      "baslik": "Balıkesir İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/balikesir/",
+      "ozet": "Balıkesir imsakiye 2027: ilk sahur 06:38, ilk iftar 18:42 (8 Şubat). Balıkesir il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bartin",
+      "baslik": "Bartın İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bartin/",
+      "ozet": "Bartın imsakiye 2027: ilk sahur 06:21, ilk iftar 18:21 (8 Şubat). Bartın il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "batman",
+      "baslik": "Batman İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/batman/",
+      "ozet": "Batman imsakiye 2027: ilk sahur 05:45, ilk iftar 17:53 (8 Şubat). Batman il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bayburt",
+      "baslik": "Bayburt İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bayburt/",
+      "ozet": "Bayburt imsakiye 2027: ilk sahur 05:49, ilk iftar 17:52 (8 Şubat). Bayburt il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bilecik",
+      "baslik": "Bilecik İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bilecik/",
+      "ozet": "Bilecik imsakiye 2027: ilk sahur 06:30, ilk iftar 18:33 (8 Şubat). Bilecik il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bingol",
+      "baslik": "Bingöl İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bingol/",
+      "ozet": "Bingöl imsakiye 2027: ilk sahur 05:48, ilk iftar 17:53 (8 Şubat). Bingöl il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bitlis",
+      "baslik": "Bitlis İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bitlis/",
+      "ozet": "Bitlis imsakiye 2027: ilk sahur 05:41, ilk iftar 17:48 (8 Şubat). Bitlis il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bolu",
+      "baslik": "Bolu İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bolu/",
+      "ozet": "Bolu imsakiye 2027: ilk sahur 06:24, ilk iftar 18:26 (8 Şubat). Bolu il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "burdur",
+      "baslik": "Burdur İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/burdur/",
+      "ozet": "Burdur imsakiye 2027: ilk sahur 06:28, ilk iftar 18:36 (8 Şubat). Burdur il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "bursa",
+      "baslik": "Bursa İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/bursa/",
+      "ozet": "Bursa imsakiye 2027: ilk sahur 06:34, ilk iftar 18:37 (8 Şubat). Bursa il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "canakkale",
+      "baslik": "Çanakkale İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/canakkale/",
+      "ozet": "Çanakkale imsakiye 2027: ilk sahur 06:45, ilk iftar 18:47 (8 Şubat). Çanakkale il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "cankiri",
+      "baslik": "Çankırı İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/cankiri/",
+      "ozet": "Çankırı imsakiye 2027: ilk sahur 06:16, ilk iftar 18:18 (8 Şubat). Çankırı il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "corum",
+      "baslik": "Çorum İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/corum/",
+      "ozet": "Çorum imsakiye 2027: ilk sahur 06:11, ilk iftar 18:12 (8 Şubat). Çorum il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "denizli",
+      "baslik": "Denizli İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/denizli/",
+      "ozet": "Denizli imsakiye 2027: ilk sahur 06:33, ilk iftar 18:41 (8 Şubat). Denizli il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "diyarbakir",
+      "baslik": "Diyarbakır İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/diyarbakir/",
+      "ozet": "Diyarbakır imsakiye 2027: ilk sahur 05:48, ilk iftar 17:56 (8 Şubat). Diyarbakır il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "duzce",
+      "baslik": "Düzce İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/duzce/",
+      "ozet": "Düzce imsakiye 2027: ilk sahur 06:26, ilk iftar 18:27 (8 Şubat). Düzce il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "edirne",
+      "baslik": "Edirne İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/edirne/",
+      "ozet": "Edirne imsakiye 2027: ilk sahur 06:45, ilk iftar 18:44 (8 Şubat). Edirne il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "elazig",
+      "baslik": "Elazığ İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/elazig/",
+      "ozet": "Elazığ imsakiye 2027: ilk sahur 05:53, ilk iftar 17:59 (8 Şubat). Elazığ il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "erzincan",
+      "baslik": "Erzincan İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/erzincan/",
+      "ozet": "Erzincan imsakiye 2027: ilk sahur 05:52, ilk iftar 17:56 (8 Şubat). Erzincan il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "erzurum",
+      "baslik": "Erzurum İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/erzurum/",
+      "ozet": "Erzurum imsakiye 2027: ilk sahur 05:45, ilk iftar 17:48 (8 Şubat). Erzurum il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "eskisehir",
+      "baslik": "Eskişehir İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/eskisehir/",
+      "ozet": "Eskişehir imsakiye 2027: ilk sahur 06:28, ilk iftar 18:32 (8 Şubat). Eskişehir il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "gaziantep",
+      "baslik": "Gaziantep İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/gaziantep/",
+      "ozet": "Gaziantep imsakiye 2027: ilk sahur 05:59, ilk iftar 18:09 (8 Şubat). Gaziantep il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "giresun",
+      "baslik": "Giresun İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/giresun/",
+      "ozet": "Giresun imsakiye 2027: ilk sahur 05:57, ilk iftar 17:58 (8 Şubat). Giresun il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "gumushane",
+      "baslik": "Gümüşhane İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/gumushane/",
+      "ozet": "Gümüşhane imsakiye 2027: ilk sahur 05:52, ilk iftar 17:55 (8 Şubat). Gümüşhane il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "hakkari",
+      "baslik": "Hakkari İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/hakkari/",
+      "ozet": "Hakkari imsakiye 2027: ilk sahur 05:34, ilk iftar 17:43 (8 Şubat). Hakkari il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "hatay",
+      "baslik": "Hatay İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/hatay/",
+      "ozet": "Hatay imsakiye 2027: ilk sahur 06:04, ilk iftar 18:15 (8 Şubat). Hatay il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "igdir",
+      "baslik": "Iğdır İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/igdir/",
+      "ozet": "Iğdır imsakiye 2027: ilk sahur 05:34, ilk iftar 17:37 (8 Şubat). Iğdır il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "isparta",
+      "baslik": "Isparta İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/isparta/",
+      "ozet": "Isparta imsakiye 2027: ilk sahur 06:27, ilk iftar 18:35 (8 Şubat). Isparta il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "istanbul",
+      "baslik": "İstanbul İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/istanbul/",
+      "ozet": "İstanbul imsakiye 2027: ilk sahur 06:35, ilk iftar 18:36 (8 Şubat). İstanbul il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "izmir",
+      "baslik": "İzmir İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/izmir/",
+      "ozet": "İzmir imsakiye 2027: ilk sahur 06:41, ilk iftar 18:48 (8 Şubat). İzmir il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kahramanmaras",
+      "baslik": "Kahramanmaraş İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kahramanmaras/",
+      "ozet": "Kahramanmaraş imsakiye 2027: ilk sahur 06:01, ilk iftar 18:10 (8 Şubat). Kahramanmaraş il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "karabuk",
+      "baslik": "Karabük İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/karabuk/",
+      "ozet": "Karabük imsakiye 2027: ilk sahur 06:20, ilk iftar 18:21 (8 Şubat). Karabük il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "karaman",
+      "baslik": "Karaman İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/karaman/",
+      "ozet": "Karaman imsakiye 2027: ilk sahur 06:16, ilk iftar 18:25 (8 Şubat). Karaman il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kars",
+      "baslik": "Kars İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kars/",
+      "ozet": "Kars imsakiye 2027: ilk sahur 05:38, ilk iftar 17:40 (8 Şubat). Kars il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kastamonu",
+      "baslik": "Kastamonu İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kastamonu/",
+      "ozet": "Kastamonu imsakiye 2027: ilk sahur 06:16, ilk iftar 18:16 (8 Şubat). Kastamonu il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kayseri",
+      "baslik": "Kayseri İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kayseri/",
+      "ozet": "Kayseri imsakiye 2027: ilk sahur 06:08, ilk iftar 18:14 (8 Şubat). Kayseri il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kilis",
+      "baslik": "Kilis İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kilis/",
+      "ozet": "Kilis imsakiye 2027: ilk sahur 06:00, ilk iftar 18:11 (8 Şubat). Kilis il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kirikkale",
+      "baslik": "Kırıkkale İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kirikkale/",
+      "ozet": "Kırıkkale imsakiye 2027: ilk sahur 06:16, ilk iftar 18:20 (8 Şubat). Kırıkkale il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kirklareli",
+      "baslik": "Kırklareli İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kirklareli/",
+      "ozet": "Kırklareli imsakiye 2027: ilk sahur 06:42, ilk iftar 18:41 (8 Şubat). Kırklareli il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kirsehir",
+      "baslik": "Kırşehir İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kirsehir/",
+      "ozet": "Kırşehir imsakiye 2027: ilk sahur 06:13, ilk iftar 18:18 (8 Şubat). Kırşehir il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kocaeli",
+      "baslik": "Kocaeli İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kocaeli/",
+      "ozet": "Kocaeli imsakiye 2027: ilk sahur 06:31, ilk iftar 18:32 (8 Şubat). Kocaeli il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "konya",
+      "baslik": "Konya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/konya/",
+      "ozet": "Konya imsakiye 2027: ilk sahur 06:19, ilk iftar 18:27 (8 Şubat). Konya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "kutahya",
+      "baslik": "Kütahya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/kutahya/",
+      "ozet": "Kütahya imsakiye 2027: ilk sahur 06:30, ilk iftar 18:34 (8 Şubat). Kütahya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "malatya",
+      "baslik": "Malatya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/malatya/",
+      "ozet": "Malatya imsakiye 2027: ilk sahur 05:56, ilk iftar 18:03 (8 Şubat). Malatya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "manisa",
+      "baslik": "Manisa İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/manisa/",
+      "ozet": "Manisa imsakiye 2027: ilk sahur 06:40, ilk iftar 18:46 (8 Şubat). Manisa il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "mardin",
+      "baslik": "Mardin İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/mardin/",
+      "ozet": "Mardin imsakiye 2027: ilk sahur 05:46, ilk iftar 17:55 (8 Şubat). Mardin il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "mersin",
+      "baslik": "Mersin İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/mersin/",
+      "ozet": "Mersin imsakiye 2027: ilk sahur 06:10, ilk iftar 18:20 (8 Şubat). Mersin il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "mugla",
+      "baslik": "Muğla İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/mugla/",
+      "ozet": "Muğla imsakiye 2027: ilk sahur 06:35, ilk iftar 18:45 (8 Şubat). Muğla il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "mus",
+      "baslik": "Muş İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/mus/",
+      "ozet": "Muş imsakiye 2027: ilk sahur 05:44, ilk iftar 17:50 (8 Şubat). Muş il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "nevsehir",
+      "baslik": "Nevşehir İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/nevsehir/",
+      "ozet": "Nevşehir imsakiye 2027: ilk sahur 06:11, ilk iftar 18:17 (8 Şubat). Nevşehir il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "nigde",
+      "baslik": "Niğde İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/nigde/",
+      "ozet": "Niğde imsakiye 2027: ilk sahur 06:10, ilk iftar 18:18 (8 Şubat). Niğde il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "ordu",
+      "baslik": "Ordu İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/ordu/",
+      "ozet": "Ordu imsakiye 2027: ilk sahur 05:59, ilk iftar 18:00 (8 Şubat). Ordu il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "osmaniye",
+      "baslik": "Osmaniye İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/osmaniye/",
+      "ozet": "Osmaniye imsakiye 2027: ilk sahur 06:04, ilk iftar 18:13 (8 Şubat). Osmaniye il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "rize",
+      "baslik": "Rize İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/rize/",
+      "ozet": "Rize imsakiye 2027: ilk sahur 05:49, ilk iftar 17:49 (8 Şubat). Rize il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "sakarya",
+      "baslik": "Sakarya İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/sakarya/",
+      "ozet": "Sakarya imsakiye 2027: ilk sahur 06:29, ilk iftar 18:30 (8 Şubat). Sakarya il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "samsun",
+      "baslik": "Samsun İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/samsun/",
+      "ozet": "Samsun imsakiye 2027: ilk sahur 06:05, ilk iftar 18:06 (8 Şubat). Samsun il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "sanliurfa",
+      "baslik": "Şanlıurfa İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/sanliurfa/",
+      "ozet": "Şanlıurfa imsakiye 2027: ilk sahur 05:54, ilk iftar 18:03 (8 Şubat). Şanlıurfa il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "siirt",
+      "baslik": "Siirt İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/siirt/",
+      "ozet": "Siirt imsakiye 2027: ilk sahur 05:41, ilk iftar 17:49 (8 Şubat). Siirt il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "sinop",
+      "baslik": "Sinop İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/sinop/",
+      "ozet": "Sinop imsakiye 2027: ilk sahur 06:10, ilk iftar 18:09 (8 Şubat). Sinop il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "sirnak",
+      "baslik": "Şırnak İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/sirnak/",
+      "ozet": "Şırnak imsakiye 2027: ilk sahur 05:39, ilk iftar 17:48 (8 Şubat). Şırnak il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "sivas",
+      "baslik": "Sivas İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/sivas/",
+      "ozet": "Sivas imsakiye 2027: ilk sahur 06:02, ilk iftar 18:06 (8 Şubat). Sivas il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "tekirdag",
+      "baslik": "Tekirdağ İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/tekirdag/",
+      "ozet": "Tekirdağ imsakiye 2027: ilk sahur 06:40, ilk iftar 18:41 (8 Şubat). Tekirdağ il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "tokat",
+      "baslik": "Tokat İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/tokat/",
+      "ozet": "Tokat imsakiye 2027: ilk sahur 06:04, ilk iftar 18:07 (8 Şubat). Tokat il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "trabzon",
+      "baslik": "Trabzon İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/trabzon/",
+      "ozet": "Trabzon imsakiye 2027: ilk sahur 05:52, ilk iftar 17:53 (8 Şubat). Trabzon il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "tunceli",
+      "baslik": "Tunceli İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/tunceli/",
+      "ozet": "Tunceli imsakiye 2027: ilk sahur 05:52, ilk iftar 17:57 (8 Şubat). Tunceli il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "usak",
+      "baslik": "Uşak İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/usak/",
+      "ozet": "Uşak imsakiye 2027: ilk sahur 06:32, ilk iftar 18:38 (8 Şubat). Uşak il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "van",
+      "baslik": "Van İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/van/",
+      "ozet": "Van imsakiye 2027: ilk sahur 05:36, ilk iftar 17:42 (8 Şubat). Van il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "yalova",
+      "baslik": "Yalova İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/yalova/",
+      "ozet": "Yalova imsakiye 2027: ilk sahur 06:33, ilk iftar 18:35 (8 Şubat). Yalova il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "yozgat",
+      "baslik": "Yozgat İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/yozgat/",
+      "ozet": "Yozgat imsakiye 2027: ilk sahur 06:11, ilk iftar 18:14 (8 Şubat). Yozgat il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "il_imsakiye_2027",
+      "slug": "zonguldak",
+      "baslik": "Zonguldak İmsakiye 2027: Sahur ve İftar Vakitleri",
+      "url": "https://kutsalrehber.com/imsakiye/zonguldak/",
+      "ozet": "Zonguldak imsakiye 2027: ilk sahur 06:24, ilk iftar 18:23 (8 Şubat). Zonguldak il merkezinin 29 günlük imsak ve iftar vakitleri, Diyanet verisiyle."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "kabe-canli",
+      "baslik": "Kâbe Canlı İzle: Mekke ve Medine Resmî Canlı Yayın",
+      "url": "https://kutsalrehber.com/kabe-canli/",
+      "ozet": "Kâbe canlı izle: Mescid-i Haram ve Mescid-i Nebevî’yi Suudi Yayın Kurumu’nun resmî yayınından izleyin. Mekke saati, bugünün namaz vakitleri ve sıradaki vakit aynı sayfada."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kabe-tarihi-insasi-hacerul-esved-ve-kabe-hakkinda-bilinmeyenler",
+      "baslik": "Kâbe Tarihi: Kâbe’yi Kim Yaptı? Hacerü’l-Esved ve Bilinmeyenler",
+      "url": "https://kutsalrehber.com/kabe-tarihi-insasi-hacerul-esved-ve-kabe-hakkinda-bilinmeyenler/",
+      "ozet": "Kâbe tarihi ve bölümleri: Hz. İbrâhim ve Hz. İsmâil’in inşası, Hacerü’l-Esved, Hatîm (Hicr-i İsmâil), Mültezem, Makam-ı İbrâhim, kisve ve Osmanlı onarımları."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kadinlar-icin-umre",
+      "baslik": "Kadınlar İçin Umre: Kıyafet, Mahrem, Âdet Hâli ve Geciktirici İlaç",
+      "url": "https://kutsalrehber.com/kadinlar-icin-umre/",
+      "ozet": "Kadınlar için umre rehberi: ihram kıyafeti, mahrem ve eş izni, âdet hâlinde tavaf, geciktirici ilaç, kafile ayrılırsa ne yapılır, saç kesme, Hanefî ve Şâfiî görüşleri."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kadir-gecesi",
+      "baslik": "Kadir Gecesi 2027 Ne Zaman? Duası, Kadir Suresi ve Yapılacaklar",
+      "url": "https://kutsalrehber.com/kadir-gecesi/",
+      "ozet": "Kadir Gecesi 2027 ne zaman, nedir, ne yapılır? Kadir Gecesi duası ve Kadir suresi Arapça, okunuş ve mealiyle; özel namaz var mı, hadisler ve kaynaklar."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "kandil-karti",
+      "baslik": "Kandil Mesajları ve Kandil Kartı: İsimli Kart Hazırlayın, Gönderin",
+      "url": "https://kutsalrehber.com/kandil-karti/",
+      "ozet": "Kandil mesajları ve kandil kartı: Regaib, Miraç, Berat, Kadir ve Mevlid için hazır mesajlar; ismi yazın, kartı hazırlayın, WhatsApp ile gönderin ya da indirin."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kaza-namazi-nasil-kilinir",
+      "baslik": "Kaza Namazı Nasıl Kılınır? Niyet, Vakit ve Hesaplama Aracı",
+      "url": "https://kutsalrehber.com/kaza-namazi-nasil-kilinir/",
+      "ozet": "Kaza namazı nasıl kılınır? Niyet örnekleri, kılınma vakti, sıra kuralı, Hanefî ve Şâfiî farkları ve borcunuzu tahmin eden kaza namazı hesaplama aracı."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kaza-orucu-keffaret",
+      "baslik": "Kaza Orucu Nasıl Tutulur? Keffaret ile Farkı ve Hesaplama",
+      "url": "https://kutsalrehber.com/kaza-orucu-keffaret/",
+      "ozet": "Kaza orucu nasıl tutulur, ne zaman tutulur, keffaret ile farkı nedir? Hanefî ve Şâfiî görüşü, borcunu bilmeyenler için hesap yöntemi ve sık sorular."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kurban-kimlere-vacip",
+      "baslik": "Kurban Kimlere Vaciptir? Nisap, Yolcu, Kadın ve Borçlu İçin Hüküm",
+      "url": "https://kutsalrehber.com/kurban-kimlere-vacip/",
+      "ozet": "Kurban kimlere vaciptir? Nisap ölçüsü, mukim şartı, kadın, öğrenci, borçlu ve yolcu için cevaplar; Hanefî vacip, Şâfiî sünnet görüşü, 5 soruluk karar testi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "kurban-nedir-kurban-kesimi-sartlari-ve-kurban-bayrami-rehberi",
+      "baslik": "Kurban Nedir? Kimlere Vaciptir, Ne Zaman Kesilir? (2027 Rehberi)",
+      "url": "https://kutsalrehber.com/kurban-nedir-kurban-kesimi-sartlari-ve-kurban-bayrami-rehberi/",
+      "ozet": "Kurban nedir, kimlere vaciptir? 2027 Kurban Bayramı kesim günleri (16–19 Mayıs), 80,18 gr altın nisap şartı, hayvan yaşları, Hanefî-Şâfiî farkı ve pay taksimi."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "listeler",
+      "baslik": "Umre Hazırlık Listeleri",
+      "url": "https://kutsalrehber.com/listeler/",
+      "ozet": "Kutsal Rehber · Hazırlık masanız · Son güncelleme: 31 Ekim 2026 Bu listeler, umre yolculuğunda yanınıza alacaklarınızı, belgelerinizi ve son kontrolleri tek yerde toplar. İhtiyacınız olan listeyi açın, size uyan maddeler"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "medine-ziyareti-mescid-i-nebevi-ravza-i-mutahhara-ve-ziyaret-yerleri-rehberi",
+      "baslik": "Medine Ziyareti: Mescid-i Nebevî, Ravza ve Medine’de Gezilecek Yerler",
+      "url": "https://kutsalrehber.com/medine-ziyareti-mescid-i-nebevi-ravza-i-mutahhara-ve-ziyaret-yerleri-rehberi/",
+      "ozet": "Medine ziyareti rehberi: Mescid-i Nebevî adabı, Nusuk Ravza randevusu, Hücre-i Saadet selamı, Kuba Mescidi, Uhud Şehitliği ve Cennetü’l-Bakî ziyaret kuralları."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "mikat-nedir-cidde-medine-ihram-plani",
+      "baslik": "Mîkat Nedir? 5 Mîkat Noktası, Cidde ve Medine Rotasında İhram Planı",
+      "url": "https://kutsalrehber.com/mikat-nedir-cidde-medine-ihram-plani/",
+      "ozet": "Cidde’ye doğrudan uçuş ve Medine’den Mekke’ye geçiş için iki ayrı hazırlık akışı. Mikat sınırını ve ihram planını yolculuktan önce netleştirin."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "mirac-kandili",
+      "baslik": "Miraç Kandili 2027: Ne Zaman, Nedir, Ne Yapılır? İsrâ ve Miraç",
+      "url": "https://kutsalrehber.com/mirac-kandili/",
+      "ozet": "Miraç Kandili ne zaman? 2027’de 4 Ocak Pazartesi akşamı. İsrâ ve Miraç farkı, gecenin hikâyesi, 3 armağan ve gecede neler yapılacağı."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "namaz-dualari",
+      "baslik": "Namaz Duaları: Sırası, Okunuşu ve Anlamı (Arapça ve Türkçe)",
+      "url": "https://kutsalrehber.com/namaz-dualari/",
+      "ozet": "Namaz duaları sırasıyla: Sübhâneke, Fatiha, Tahiyyât, Salli, Bârik, Rabbenâ, kunut ve tesbihat. Arapça, okunuş, anlam ve Hanefî-Şâfiî farkları."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "namaz-kac-rekat",
+      "baslik": "Namaz Kaç Rekât? Beş Vakit Namazın Rekât Tablosu",
+      "url": "https://kutsalrehber.com/namaz-kac-rekat/",
+      "ozet": "Namaz kaç rekat? Sabah 4, öğle 10, ikindi 8, akşam 5, yatsı 13 rekât: günde 40 rekât. Farz, sünnet ve vitir tek tabloda, kılınış sırası, Şâfiî farkı ve yazdırılabilir kart."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "namaz-nasil-kilinir-erkek",
+      "baslik": "Namaz Nasıl Kılınır Erkek İçin? 2 Rekât Adım Adım, Dualar ve Mezhep Farkları",
+      "url": "https://kutsalrehber.com/namaz-nasil-kilinir-erkek/",
+      "ozet": "Namaz nasıl kılınır erkek için? Diyanet ilmihaline göre 2 rekât adım adım, okunan dualar, beş vaktin rekât sayıları ve Hanefî-Şâfiî farkları."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "namaz-nasil-kilinir-kadin",
+      "baslik": "Namaz Nasıl Kılınır Kadın İçin? 2 Rekât Adım Adım, Örtünme ve Âdet Hükümleri",
+      "url": "https://kutsalrehber.com/namaz-nasil-kilinir-kadin/",
+      "ozet": "Namaz nasıl kılınır kadın için? 2 rekât adım adım, erkek namazından 5 fark, örtünme, âdet ve lohusalık hükümleri; Hanefî ve Şâfiî görüşleriyle."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "namaz-rehberi",
+      "baslik": "Namaz Rehberi: Namaz Nasıl Kılınır, Kaç Rekât, Vakitler ve Farzlar",
+      "url": "https://kutsalrehber.com/namaz-rehberi/",
+      "ozet": "Namaz rehberi: abdestten kazaya bütün yazılar öğrenme sırasıyla. Beş vaktin rekâtları, vakitler, 12 farz ve namazı bozan durumlar."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "nusuk-ravza-randevusu",
+      "baslik": "Ravza Randevusu Nasıl Alınır? Nusuk ile 5 Adımda Ravza Ziyareti (2026)",
+      "url": "https://kutsalrehber.com/nusuk-ravza-randevusu/",
+      "ozet": "Nusuk ile Ravza randevusu almadan önce hazırlık, beş adımlı işlem sırası ve ziyaret öncesi son kontroller. Medine programınızı güvenle sıraya koyun."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "oruc-tutamayanlar",
+      "baslik": "Kimler Oruç Tutmayabilir? Hamile, Emziren, Hasta, Yaşlı ve Yolcu",
+      "url": "https://kutsalrehber.com/oruc-tutamayanlar/",
+      "ozet": "Kimler oruç tutmayabilir? Hamile ve emziren kadın, hasta, yaşlı, yolcu ve ağır işte çalışan için hüküm; kaza mı fidye mi? Hanefî ve Şâfiî görüşleriyle rehber."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "orucu-bozan-durumlar",
+      "baslik": "Orucu Bozan Durumlar ve Bozmayanlar: Liste, Kaza ve Kefaret",
+      "url": "https://kutsalrehber.com/orucu-bozan-durumlar/",
+      "ozet": "Orucu bozan durumlar: bilerek yemek içmek, sigara, ağızdan ilaç, serum, isteyerek kusmak. Bozmayanlar, Hanefî ve Şâfiî farkı, kaza ve kefaret."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ozel-gunlerde-kandil-ve-ibadet",
+      "baslik": "Özel Günlerde Kandil İbadetleri: Adetliyken Dua, Zikir ve Ramazan (2027)",
+      "url": "https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/",
+      "ozet": "Adet ve lohusalık günlerinde Regaib, Miraç, Berat, Kadir Gecesi ve Ramazan’da yapılabilecek zikir, dua, istiğfar, Kur’an dinleme ve mezhep hükümleri tam rehberi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ramazan-bayrami",
+      "baslik": "Ramazan Bayramı 2027 Ne Zaman? Bayramda Ne Yapılır, Oruç ve Tebrik",
+      "url": "https://kutsalrehber.com/ramazan-bayrami/",
+      "ozet": "Ramazan Bayramı 2027 ne zaman, nedir, bayramda ne yapılır? Oruç hükmü, fitre, bayram namazı, tebrik sözü, Şevval orucu ve Hanefî ile Şâfiî görüşleri."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "ramazan-rehberi",
+      "baslik": "Ramazan Rehberi 2027: Ne Zaman Başlıyor, Kaç Gün, Oruç ve Hazırlık",
+      "url": "https://kutsalrehber.com/ramazan-rehberi/",
+      "ozet": "Ramazan rehberi: Ramazan 2027, 8 Şubat Pazartesi başlıyor, 29 gün sürüyor. Tarihler, oruç hükümleri, ruhsatlar ve hazırlık listesi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ramazan-umresi",
+      "baslik": "Ramazan Umresi 2027: Fazileti, Hangi Dönem, Oruç ve Hazırlık",
+      "url": "https://kutsalrehber.com/ramazan-umresi/",
+      "ozet": "Ramazan umresi hacca denk mi? 2027 dönemleri, umrede oruç ruhsatı, tavaf planı, vize, otel ve Nusuk hazırlığı, son tarihler ve bayrama kalma."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ramazana-hazirlik",
+      "baslik": "Ramazan’a Nasıl Hazırlanılır? 5 Haftalık Kolay Plan ve Liste",
+      "url": "https://kutsalrehber.com/ramazana-hazirlik/",
+      "ozet": "Ramazan’a nasıl hazırlanılır? 5 hafta önceden başlayan plan: kaza, sağlık, sahur uyku düzeni, Kur’an hedefi, mutfak ve aile listesi. Yazdırılabilir kontrol listesi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "ramazanda-yapilacak-ibadetler",
+      "baslik": "Ramazan’da Yapılacak İbadetler: Mukabele, Hatim, İtikâf ve 30 Günlük Plan",
+      "url": "https://kutsalrehber.com/ramazanda-yapilacak-ibadetler/",
+      "ozet": "Ramazan ibadetleri neler? Oruç, teravih, mukabele, hatim, itikâf, sadaka ve dua. Cami ve ev için kolay 30 günlük plan, çalışanlar ve anneler için pratik öneriler."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "regaib-kandili",
+      "baslik": "Regaib Kandili 2026: Ne Zaman, Nedir, Ne Yapılır? Üç Aylar Duası",
+      "url": "https://kutsalrehber.com/regaib-kandili/",
+      "ozet": "Regaib Kandili ne zaman? 2026’da 10 Aralık Perşembe akşamı. Anlamı, gecede yapılacak 5 ibadet, Regaib namazı gerçeği, üç aylar duası ve orucu."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "rehberler",
+      "baslik": "Rehberler ve İslam Bilgi Kütüphanesi: Tüm Kılavuzlar (2027)",
+      "url": "https://kutsalrehber.com/rehberler/",
+      "ozet": "Namaz, abdest, gusül, oruç, 81 il imsakiye, zekat hesaplama, sureler, kandiller, hac ve umre konularında Diyanet kaynaklı tüm ücretsiz rehberler ve araçlar."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "say-nasil-yapilir",
+      "baslik": "Sa’y Nasıl Yapılır? 7 Şavtın Sırası, Dualar ve Hz. Hâcer’in Hikâyesi",
+      "url": "https://kutsalrehber.com/say-nasil-yapilir/",
+      "ozet": "Sa‘y nerede başlar, kaç şavt yapılır ve nerede biter? Safâ–Merve arasındaki yedi geçişi yön şemasıyla öğrenin; sayım ve dua sorularının cevaplarını bulun."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "sevval-orucu",
+      "baslik": "Şevval Orucu: 6 Gün Nasıl Tutulur, Kaza ile Birleşir mi?",
+      "url": "https://kutsalrehber.com/sevval-orucu/",
+      "ozet": "Şevval orucu nedir, 6 gün nasıl tutulur? Peş peşe şart mı, kaza orucu ile birleşir mi? 2027 tarihleri, Diyanet görüşü, Hanefî ve Şâfiî notları ve plan."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "suudi-arabistan-sim-kart",
+      "baslik": "Suudi Arabistan SIM Kart: Umrede İnternet, eSIM ve Paketler",
+      "url": "https://kutsalrehber.com/suudi-arabistan-sim-kart/",
+      "ozet": "Suudi Arabistan SIM kart nereden alınır? stc, Zain ve Mobily ziyaretçi paketleri, eSIM, Türk hattıyla dolaşım ve umre öncesi internet hazırlığı, resmî sayfalara göre."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim",
+      "baslik": "Tavaf Nasıl Yapılır? 7 Şavt, Tavaf Namazı ve Dualar (Resimli Anlatım)",
+      "url": "https://kutsalrehber.com/tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim/",
+      "ozet": "Tavaf nasıl yapılır? Hacerü’l-Esved başlangıcı, 7 şavt kuralı, Hicr-i İsmâil sınırı, tavaf namazı, dualar ve Hanefî-Şâfiî abdest hükümleriyle şemalı rehber."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "tavaf-say-sayaci",
+      "baslik": "Tavaf ve sa’y sayacı",
+      "url": "https://kutsalrehber.com/tavaf-say-sayaci/",
+      "ozet": "Bu tavaf sayacı ve sa’y sayacı, kaçıncı şavtta olduğunuzu tek dokunuşla tutar. Kalabalıkta rahat basabilmeniz için düğme ekranın yarısına yakınını kaplar. Altında umrenin sekiz adımını, her adımın duasını büyük yazıyla v"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "telbiye-duasi",
+      "baslik": "Telbiye Duası: Arapçası, Okunuşu, Anlamı ve Umreye Niyet",
+      "url": "https://kutsalrehber.com/telbiye-duasi/",
+      "ozet": "Telbiye duası Arapça, okunuş ve anlamıyla. Umreye nasıl niyet edilir, telbiye ne zaman okunur ve bırakılır, Hanefî ve Şâfiî farkları, sık yapılan hatalar."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "teravih-namazi",
+      "baslik": "Teravih Namazı Nasıl Kılınır? Kaç Rekât, Evde Kılınır mı?",
+      "url": "https://kutsalrehber.com/teravih-namazi/",
+      "ozet": "Teravih namazı nasıl kılınır, kaç rekât, farz mı sünnet mi, evde kılınır mı? Adım adım kılınışı, Hanefî ve Şâfiî farkları, 2027 tarihleri."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "tesbihat-nasil-yapilir",
+      "baslik": "Tesbihat Nasıl Yapılır? Namaz Sonrası Sıra, Okunuş ve Anlam",
+      "url": "https://kutsalrehber.com/tesbihat-nasil-yapilir/",
+      "ozet": "Tesbihat nasıl yapılır? Selamdan sonra istiğfar, Âyetü’l-Kürsî, 33-33-33 tesbih ve dua. Okunuş, anlam, hüküm ve tespih kullanımı."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "turkiyeden-umre-ucuslari",
+      "baslik": "Türkiye’den Umre Uçuşları: Hangi Şehirden Cidde ve Medine’ye Direkt Uçuş Var?",
+      "url": "https://kutsalrehber.com/turkiyeden-umre-ucuslari/",
+      "ozet": "Türkiye’den umre uçuşları: İstanbul, Ankara ve Trabzon’dan Cidde ve Medine’ye aktarmasız seferler, havayolları ve süreler. Cidde mi Medine mi, ihram nerede giyilir?"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "turlu-mu-bireysel-umre-mi",
+      "baslik": "Bireysel Umre mi, Turlu Umre mi? Sorumluluk, Maliyet ve 6 Soruda Karar",
+      "url": "https://kutsalrehber.com/turlu-mu-bireysel-umre-mi/",
+      "ozet": "Yalnız ilk fiyatı değil, yolculuktaki işleri kimin takip edeceğini karşılaştırın. Sorumluluk tablosu, maliyet yöntemi ve altı soruluk karar listesi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-butcesi",
+      "baslik": "Umre Bütçesi Nasıl Hesaplanır? 4 Adım, Hesaplayıcı ve Tur Dışı Masraflar",
+      "url": "https://kutsalrehber.com/umre-butcesi/",
+      "ozet": "Tur ücretine dahil olmayan giderleri dört adımda ayırın. Masraf tablosu ve indirilebilir boş şablonla kendi umre bütçenizi hazırlayın."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-dolandiriciligi",
+      "baslik": "Umre Dolandırıcılığı: 9 Uyarı İşareti, Acente Sorgulama ve Sözleşme Listesi",
+      "url": "https://kutsalrehber.com/umre-dolandiriciligi/",
+      "ozet": "Umre dolandırıcılığından nasıl korunulur? 9 uyarı işareti, Diyanet yetkili acente listesi ve e-Devlet kafile sorgulama, sözleşmede kontrol edilecek 10 madde ve dolandırıldıysanız ilk adımlar."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-dualari-tavaf-say-ihram-ve-zemzem-dualari-tam-liste",
+      "baslik": "Umre Duaları: Telbiye, Tavaf, Sa’y ve Zemzem Duaları (Arapça, Okunuş, Anlam)",
+      "url": "https://kutsalrehber.com/umre-dualari-tavaf-say-ihram-ve-zemzem-dualari-tam-liste/",
+      "ozet": "Umre duaları tam listesi: İhram niyeti, telbiye, Mescid-i Haram’a giriş, Hacerü’l-Esved selamı, Rabbenâ âtinâ, zemzem ve Safâ-Merve duaları (Arapça ve Türkçe)."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-icin-gerekli-belgeler",
+      "baslik": "Umre İçin Gerekli Belgeler: Pasaport, Vize, Aşı ve 7 Maddelik Kontrol Listesi",
+      "url": "https://kutsalrehber.com/umre-icin-gerekli-belgeler/",
+      "ozet": "Pasaport, vize, rezervasyon ve sağlık belgelerini hangi sırayla kontrol etmelisiniz? Kaynak bağlantıları ve işaretlenebilir listeyle umre evraklarınızı düzenleyin."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-kac-gun-surer",
+      "baslik": "Umre Kaç Gün Sürer? İbadet Süresi ve 7 Günlük Örnek Program",
+      "url": "https://kutsalrehber.com/umre-kac-gun-surer/",
+      "ozet": "İbadetin süresiyle yolculuğun gün sayısı aynı değil. Dört zaman kalemi, süre karşılaştırması ve yedi günlük örnekle kendi programınızı kurun."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber",
+      "baslik": "Umre Nedir? Umre Nasıl Yapılır? 4 Adımda Rehber (Hanefî ve Şâfiî)",
+      "url": "https://kutsalrehber.com/umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber/",
+      "ozet": "Umre nedir, nasıl yapılır? Mîkatta ihram, 7 şavt Kâbe tavafı, Safâ-Merve sa’yi ve tıraş adımları; Hanefî ve Şâfiî mezhep farklarıyla sade uygulama rehberi."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-nerede-yapilir",
+      "baslik": "Umre Nerede Yapılır? Mekke ve Medine’de Gezilecek Yerler",
+      "url": "https://kutsalrehber.com/umre-nerede-yapilir/",
+      "ozet": "Umre nerede yapılır? Mîkat, Kâbe ve Safâ-Merve; Hira, Sevr, Arafat, Kuba ve Uhud gibi gezilecek yerler ve ziyaretleri programa sığdırma yolları."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "umre-planlayici",
+      "baslik": "Umre Planlayıcı: Gidiş Tarihine Göre Hazırlık Takvimi ve Gün Gün Program",
+      "url": "https://kutsalrehber.com/umre-planlayici/",
+      "ozet": "Umre planlayıcı: gidiş tarihinizi ve gün sayınızı seçin; pasaport, vize, aşı, Nusuk ve valiz için tarihli hazırlık listesi ile gün gün Mekke-Medine programı çıksın. Takvime ekleyin, yazdırın."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "umre-turu-secimi-teklifleri-nasil-karsilastirmali",
+      "baslik": "Umre Turu Seçimi: Teklifler Nasıl Karşılaştırılır? 4 Kontrol ve Yetkili Acente Listesi",
+      "url": "https://kutsalrehber.com/umre-turu-secimi-teklifleri-nasil-karsilastirmali/",
+      "ozet": "Kutsal Rehber · İlk Umrem · Kaynak kontrolü: 27 Ekim 2026 · 6 dk okuma Umre turu seçerken önce acentenin Diyanet’in yetkili umre acenteleri listesinde olup olmadığına bakın. Sonra teklifleri aynı tarih, aynı oda düzeni v"
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-valiz-listesi",
+      "baslik": "Umre Valiz Listesi: 3 Çantada İşaretlenebilir Liste ve Kadın-Erkek Hazırlığı",
+      "url": "https://kutsalrehber.com/umre-valiz-listesi/",
+      "ozet": "El çantasına, ana valize ve günlük çantaya neler koymalı? İşaretlenebilir umre valiz listesiyle eşyalarınızı ayırın, gereksiz yükleri azaltın ve son kontrolleri tamamlayın."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umre-vizesi-nasil-alinir",
+      "baslik": "Umre Vizesi Nasıl Alınır? eVisa, Nusuk İzni ve 2027 Son Tarihleri",
+      "url": "https://kutsalrehber.com/umre-vizesi-nasil-alinir/",
+      "ozet": "Umre vizesi nasıl alınır? Türk vatandaşları için eVisa, Nusuk ve acente yolları, umre izni adımları, 2027 son tarihleri ve sık yapılan 5 hata."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umrede-otel-secimi",
+      "baslik": "Umrede Otel Seçimi: Harem’e Mesafe mi, Ulaşım mı? 4 Ölçüt ve 8 Soru",
+      "url": "https://kutsalrehber.com/umrede-otel-secimi/",
+      "ozet": "Yakın otel ile servisli oteli yalnız metreyle karşılaştırmayın. Dört ölçüt, karar tablosu ve sekiz soruluk listeyle kendi ihtiyaçlarınıza göre seçin."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umrede-para-ve-kart",
+      "baslik": "Umrede Para ve Kart: Riyal, Kartla Ödeme ve Nakit Beyanı",
+      "url": "https://kutsalrehber.com/umrede-para-ve-kart/",
+      "ozet": "Umrede para ve kart: Suudi riyali ve kur, Visa ve Mastercard, dijital ödeme, ziyaretçi kartı, 60 bin riyal nakit beyanı ve sık yapılan hatalar, resmî kaynaklara göre."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umrede-sik-yapilan-hatalar",
+      "baslik": "Umrede Sık Yapılan 15 Hata ve Doğrusu: İlk Kez Gidenler İçin",
+      "url": "https://kutsalrehber.com/umrede-sik-yapilan-hatalar/",
+      "ozet": "Umrede sık yapılan hatalar: ihram, tavaf, sa’y, tıraş, Ravza ve kalabalıkta en çok karşılaşılan 15 yanlış ile doğrusu. Hanefî ve Şâfiî notlarıyla."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "umreye-ne-zaman-gidilir",
+      "baslik": "Umreye Ne Zaman Gidilir? Aylara Göre Hava, Ramazan ve 2027 Son Tarihleri",
+      "url": "https://kutsalrehber.com/umreye-ne-zaman-gidilir/",
+      "ozet": "Umreye ne zaman gidilir? Aylara göre Mekke’nin havası, Ramazan umresi, mekruh günler (Hanefî/Şâfiî) ve 2027 son vize, giriş ve çıkış tarihleri."
+    },
+    {
+      "tur": "sayfa_veya_arac",
+      "slug": "yasin-suresi",
+      "baslik": "Yasin Suresi: Arapça, Okunuşu ve Meali (83 Ayet, Ayet Ayet)",
+      "url": "https://kutsalrehber.com/yasin-suresi/",
+      "ozet": "Yasin Suresi 83 ayetin tamamı: Arapça metin, Türkçe okunuş ve Diyanet Vakfı meali, ayet ayet ve büyük yazıyla. Kaldığınız yeri kaydedin. Yasin ne zaman okunur, fazileti hakkındaki rivayetlerin durumu."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "zekat-hesaplama",
+      "baslik": "Zekat Hesaplama Aracı: Nisap Kaç Gram, Altın ve Borç Nasıl Hesaplanır?",
+      "url": "https://kutsalrehber.com/zekat-hesaplama/",
+      "ozet": "Zekat hesaplama aracı: mallarınızı girin, Hanefî ve Şâfiî görüşe göre zekatınızı görün. Nisap 80,18 gram altın, oran %2,5, takı, borç ve alacak."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "zekat-kimlere-verilir",
+      "baslik": "Zekat Kimlere Verilir, Kimlere Verilmez? Şartlar ve Mezhep Farkı",
+      "url": "https://kutsalrehber.com/zekat-kimlere-verilir/",
+      "ozet": "Zekat kimlere verilir, kimlere verilmez? Tevbe 60’taki gruplar, akrabaya zekat, kimlere farzdır, ne zaman verilir, Hanefî ve Şâfiî farkları."
+    },
+    {
+      "tur": "rehber_yazi",
+      "slug": "zemzem-suyu-nedir-faydalari-hikayesi-ve-zemzem-duasi-rehber",
+      "baslik": "Zemzem Suyu Nedir? Hikâyesi, Fazileti ve Zemzem Duası",
+      "url": "https://kutsalrehber.com/zemzem-suyu-nedir-faydalari-hikayesi-ve-zemzem-duasi-rehber/",
+      "ozet": "Zemzem suyu nedir, nasıl ortaya çıktı? Hz. Hâcer ve Hz. İsmâil’in kıssası, sahih hadislerde zemzemin fazileti, içme adabı, Arapça-Türkçe zemzem duası ve hükümleri."
+    }
+  ]
+}

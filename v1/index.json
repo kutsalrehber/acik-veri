@@ -1,6 +1,6 @@
 {
   "name": "Kutsal Rehber Açık İslami Veri ve Statik JSON API",
-  "version": "2027.1.0",
+  "version": "2027.2.0",
   "updated_at": "2026-11-28",
   "license": "CC-BY-4.0",
   "homepage": "https://kutsalrehber.com/",
@@ -61,6 +61,36 @@
       "json": "/v1/dualar/esmaul-husna-99-isim.json",
       "csv": "/v1/dualar/esmaul-husna-99-isim.csv",
       "canonical_url": "https://kutsalrehber.com/esmaul-husna/"
+    },
+    {
+      "id": "bes-vakit-namaz-rekat-tablosu",
+      "title": "Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât ve Kılınış Tablosu",
+      "records": 8,
+      "json": "/v1/namaz/bes-vakit-namaz-rekat-tablosu.json",
+      "csv": "/v1/namaz/bes-vakit-namaz-rekat-tablosu.csv",
+      "markdown": "/v1/namaz/bes-vakit-namaz-rekat-tablosu.md",
+      "canonical_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "id": "umre-ve-hac-rehberi-veri-seti",
+      "title": "Hac ve Umre Rükünleri, Mîkat Sınırları ve Şeytan Taşlama Taş Sayıları",
+      "records": 14,
+      "json": "/v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json",
+      "markdown": "/v1/hac-umre/umre-ve-hac-rehberi-veri-seti.md",
+      "canonical_url": "https://kutsalrehber.com/ilk-kez-umreye-gidiyorum-hazirlik-rehberi/"
+    },
+    {
+      "id": "kutsalrehber-tam-katalog",
+      "title": "Kutsal Rehber Tam Kütüphane, İnteraktif Araçlar ve 81 İl İmsakiye Kataloğu",
+      "records": 168,
+      "json": "/v1/kutuphane/kutsalrehber-tam-katalog.json",
+      "csv": "/v1/kutuphane/kutsalrehber-tam-katalog.csv",
+      "markdown": "/v1/kutuphane/kutsalrehber-tam-katalog.md",
+      "canonical_url": "https://kutsalrehber.com/rehberler/"
     }
+  ],
+  "widgets": [
+    "/widgets/siradaki-dini-gun-widget.js",
+    "/widgets/imsakiye-2027-il-widget.js"
   ]
 }

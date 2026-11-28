@@ -1,0 +1,97 @@
+{
+  "dataset": "Kutsal Rehber — Hac ve Umre Rükünleri, Mîkat Sınırları ve Şeytan Taşlama Sayıları Veri Seti",
+  "version": "2027.2.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/ilk-kez-umreye-gidiyorum-hazirlik-rehberi/)",
+  "source_authority": "Diyanet İşleri Başkanlığı Hac ve Umre Rehberi",
+  "interaktif_araclar": {
+    "umre_modu_tavaf_say_sayaci": "https://kutsalrehber.com/tavaf-say-sayaci/",
+    "hac_modu_seytan_taslama_sayaci": "https://kutsalrehber.com/hac-modu/",
+    "umre_planlayici": "https://kutsalrehber.com/umre-planlayici/",
+    "umre_butce_hesaplayici": "https://kutsalrehber.com/umre-butcesi/"
+  },
+  "mikat_sinirlari": [
+    {
+      "ad": "Zülhuleyfe (Ebyâr-ı Ali)",
+      "yon": "Medine yönünden Mekke'ye gidenler",
+      "mekkeye_uzaklik_km": 420
+    },
+    {
+      "ad": "Cuhfe (Râbiğ)",
+      "yon": "Türkiye, Avrupa, Mısır, Suriye yönünden (Cidde uçuşları dahil) gelenler",
+      "mekkeye_uzaklik_km": 187
+    },
+    {
+      "ad": "Karnülmenâzil (Seylülkebîr)",
+      "yon": "Necid, Riyad ve Körfez yönünden gelenler",
+      "mekkeye_uzaklik_km": 78
+    },
+    {
+      "ad": "Yelemlem (Sa'diye)",
+      "yon": "Yemen ve Güney Asya yönünden gelenler",
+      "mekkeye_uzaklik_km": 120
+    },
+    {
+      "ad": "Zâtüırk",
+      "yon": "Irak ve İran yönünden gelenler",
+      "mekkeye_uzaklik_km": 100
+    },
+    {
+      "ad": "Ten'îm (Hz. Âişe Mescidi) ve Cirâne",
+      "yon": "Mekke (Harem) içinde bulunanların yeni umre ihramı noktaları",
+      "mekkeye_uzaklik_km": 7.5
+    }
+  ],
+  "umre_ibadet_adimlari": [
+    {
+      "adim": 1,
+      "baslik": "İhram ve Niyet (Telbiye)",
+      "hanefi_hukmu": "Şart / Rükün",
+      "safii_hukmu": "Rükün",
+      "detay_url": "https://kutsalrehber.com/ihram-nedir-ihrama-nasil-girilir-ve-ihram-yasaklari-nelerdir/"
+    },
+    {
+      "adim": 2,
+      "baslik": "Kâbe Tavafı (7 Şavt)",
+      "hanefi_hukmu": "Rükün (4 şavtı farz, 3 şavtı vacip)",
+      "safii_hukmu": "Rükün (7 şavtın tamamı ve abdestli olmak şart)",
+      "detay_url": "https://kutsalrehber.com/tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim/"
+    },
+    {
+      "adim": 3,
+      "baslik": "Safâ ile Merve Arasında Sa'y (7 Şavt)",
+      "hanefi_hukmu": "Vacip",
+      "safii_hukmu": "Rükün",
+      "detay_url": "https://kutsalrehber.com/say-nedir-safa-ve-merve-arasinda-say-nasil-yapilir-adim-adim/"
+    },
+    {
+      "adim": 4,
+      "baslik": "Halk veya Taksîr (Saç Tıraşıyla İhramdan Çıkış)",
+      "hanefi_hukmu": "Vacip",
+      "safii_hukmu": "Rükün (En az 3 tel saçın kesilmesi rükündür)",
+      "detay_url": "https://kutsalrehber.com/umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber/"
+    }
+  ],
+  "hac_seytan_taslama_sayilari": [
+    {
+      "gun": "Bayramın 1. Günü (10 Zilhicce)",
+      "cemreler": "Yalnız Büyük Şeytan (Akabe Cemresi)",
+      "tas_sayisi": 7
+    },
+    {
+      "gun": "Bayramın 2. Günü (11 Zilhicce)",
+      "cemreler": "Küçük (7) + Orta (7) + Büyük (7)",
+      "tas_sayisi": 21
+    },
+    {
+      "gun": "Bayramın 3. Günü (12 Zilhicce)",
+      "cemreler": "Küçük (7) + Orta (7) + Büyük (7)",
+      "tas_sayisi": 21
+    },
+    {
+      "gun": "Bayramın 4. Günü (13 Zilhicce — Mina'da kalınırsa)",
+      "cemreler": "Küçük (7) + Orta (7) + Büyük (7)",
+      "tas_sayisi": 21
+    }
+  ]
+}

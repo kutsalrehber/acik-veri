@@ -1,0 +1,100 @@
+{
+  "dataset": "Kutsal Rehber — Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât ve Kılınış Veri Seti",
+  "version": "2027.2.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/namaz-rehberi/)",
+  "source_authority": "Diyanet İşleri Başkanlığı İlmihali",
+  "canonical_url": "https://kutsalrehber.com/namaz-kac-rekat/",
+  "gunluk_toplam_rekat": 40,
+  "gunluk_farz_toplam": 17,
+  "items": [
+    {
+      "namaz": "Sabah Namazı",
+      "ilk_sunnet": 2,
+      "farz": 2,
+      "son_sunnet": 0,
+      "vitir": 0,
+      "toplam_rekat": 4,
+      "kilinis_sirasi": "2 rekât sünnet + 2 rekât farz",
+      "safii_notu": "Şâfiî'de farzın 2. rekâtında rükûdan kalkınca Kunut okunur.",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "namaz": "Öğle Namazı",
+      "ilk_sunnet": 4,
+      "farz": 4,
+      "son_sunnet": 2,
+      "vitir": 0,
+      "toplam_rekat": 10,
+      "kilinis_sirasi": "4 ilk sünnet + 4 farz + 2 son sünnet",
+      "safii_notu": "Revâtib sünnetler 2'şer rekât hâlinde selam verilerek kılınabilir.",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "namaz": "İkindi Namazı",
+      "ilk_sunnet": 4,
+      "farz": 4,
+      "son_sunnet": 0,
+      "vitir": 0,
+      "toplam_rekat": 8,
+      "kilinis_sirasi": "4 gayr-i müekked sünnet + 4 farz",
+      "safii_notu": "İlk sünnetin ilk oturuşunda Salli-Bârik okunur, 3. rekâta kalkınca Sübhâneke okunur.",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "namaz": "Akşam Namazı",
+      "ilk_sunnet": 0,
+      "farz": 3,
+      "son_sunnet": 2,
+      "vitir": 0,
+      "toplam_rekat": 5,
+      "kilinis_sirasi": "Önce 3 farz + ardından 2 sünnet",
+      "safii_notu": "Farzdan önce de 2 rekât nafile kılınması Şâfiî'de müstehaptır.",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "namaz": "Yatsı ve Vitir Namazı",
+      "ilk_sunnet": 4,
+      "farz": 4,
+      "son_sunnet": 2,
+      "vitir": 3,
+      "toplam_rekat": 13,
+      "kilinis_sirasi": "4 ilk sünnet + 4 farz + 2 son sünnet + 3 vitir",
+      "safii_notu": "Hanefî'de vitir 3 rekât vaciptir; Şâfiî'de müekked sünnettir (2+1 şeklinde selamla kılınır).",
+      "rehber_url": "https://kutsalrehber.com/namaz-kac-rekat/"
+    },
+    {
+      "namaz": "Cuma Namazı",
+      "ilk_sunnet": 4,
+      "farz": 2,
+      "son_sunnet": 4,
+      "vitir": 0,
+      "toplam_rekat": 10,
+      "kilinis_sirasi": "4 ilk sünnet + Hutbe + 2 cemaatle farz + 4 son sünnet",
+      "safii_notu": "Şâfiî'de Cuma'nın ilk ve son sünnetleri 2'şer rekâtla kılınır.",
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/"
+    },
+    {
+      "namaz": "Teravih Namazı",
+      "ilk_sunnet": 0,
+      "farz": 0,
+      "son_sunnet": 20,
+      "vitir": 0,
+      "toplam_rekat": 20,
+      "kilinis_sirasi": "Yatsının son sünnetinden sonra, vitirden önce 2 veya 4 rekâtta bir selamla 20 rekât sünnet-i müekkede",
+      "safii_notu": "Şâfiî mezhebinde teravihin her 2 rekâtta bir selam verilerek kılınması şarttır.",
+      "rehber_url": "https://kutsalrehber.com/teravih-namazi/"
+    },
+    {
+      "namaz": "Bayram Namazı",
+      "ilk_sunnet": 0,
+      "farz": 0,
+      "son_sunnet": 2,
+      "vitir": 0,
+      "toplam_rekat": 2,
+      "kilinis_sirasi": "Cemaatle 2 rekât + bayram hutbesi (Hanefî'de 3+3 zâid tekbir, vacip)",
+      "safii_notu": "Şâfiî'de müekked sünnettir; 1. rekâtta 7, 2. rekâtta 5 zâid tekbir alınır.",
+      "rehber_url": "https://kutsalrehber.com/bayram-namazi/"
+    }
+  ]
+}

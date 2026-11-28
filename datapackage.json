@@ -3,7 +3,7 @@
   "name": "kutsalrehber-islami-acik-veri",
   "title": "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri (Dini Günler, 81 İl İmsakiye, Fıkıh ve Esmaül Hüsna)",
   "homepage": "https://kutsalrehber.com/acik-veri/",
-  "version": "2027.1.0",
+  "version": "2027.2.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -43,6 +43,20 @@
     {
       "name": "esmaul-husna-99-isim",
       "path": "v1/dualar/esmaul-husna-99-isim.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "bes-vakit-namaz-rekat-tablosu",
+      "path": "v1/namaz/bes-vakit-namaz-rekat-tablosu.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "kutsalrehber-tam-katalog",
+      "path": "v1/kutuphane/kutsalrehber-tam-katalog.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8"

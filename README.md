@@ -1,4 +1,4 @@
-# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.1`)
+# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.2`)
 
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-244c40.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Ana Kütüphane](https://img.shields.io/badge/Web-kutsalrehber.com-92743d.svg)](https://kutsalrehber.com/)
@@ -20,6 +20,9 @@ Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TD
 | **4. Altın Zekâtı Nisap (80,18 gr) & Ayar Milyem** | 4 ayar + 4 sarrafiye | [JSON](./v1/fikih/altin-zekati-ayar-milyem.json) | [24/22/18/14 Ayar & Euro/TL Hesaplayıcı](https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici) |
 | **5. Hanefî ve Şâfiî İbadet Farkları Matrisi** | 14 temel konu | [JSON](./v1/fikih/hanefi-safii-ibadet-farklari.json) · [MD](./v1/fikih/hanefi-safii-ibadet-farklari.md) | [İslam Bilgi Kütüphanesi](https://kutsalrehber.com/rehberler/) |
 | **6. Esmaül Hüsna (Allah'ın 99 Güzel İsmi)** | 99 isim | [JSON](./v1/dualar/esmaul-husna-99-isim.json) · [CSV](./v1/dualar/esmaul-husna-99-isim.csv) | [Esmaül Hüsna Tam Rehberi](https://kutsalrehber.com/esmaul-husna/) |
+| **7. Beş Vakit, Cuma, Teravih & Bayram Namazı Rekâtları** | 8 namaz tablosu (40 rekât) | [JSON](./v1/namaz/bes-vakit-namaz-rekat-tablosu.json) · [CSV](./v1/namaz/bes-vakit-namaz-rekat-tablosu.csv) · [MD](./v1/namaz/bes-vakit-namaz-rekat-tablosu.md) | [Namaz Kaç Rekât?](https://kutsalrehber.com/namaz-kac-rekat/) · [Namaz Rehberi](https://kutsalrehber.com/namaz-rehberi/) |
+| **8. Hac ve Umre Rükünleri, Mîkat & Şeytan Taşlama** | 6 mîkat + 4 adım + 4 cemre | [JSON](./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json) · [MD](./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.md) | [Umre Sayacı](https://kutsalrehber.com/tavaf-say-sayaci/) · [Hac Modu](https://kutsalrehber.com/hac-modu/) |
+| **9. Kutsal Rehber Tam Kütüphane Kataloğu (Tüm Site)** | **168 sayfa & rehber** | [JSON](./v1/kutuphane/kutsalrehber-tam-katalog.json) · [CSV](./v1/kutuphane/kutsalrehber-tam-katalog.csv) · [MD](./v1/kutuphane/kutsalrehber-tam-katalog.md) | [Tüm Rehberler Dizini](https://kutsalrehber.com/rehberler/) |
 
 ---
 
@@ -56,6 +59,10 @@ console.log(data.ozet);
 ```html
 <div id="kutsalrehber-dini-gun-widget"></div>
 <script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/siradaki-dini-gun-widget.js" defer></script>
+
+<!-- 81 İl 2027 Ramazan İmsakiyesi Kartı (data-il="ankara", "izmir", "bursa" vb. değiştirilebilir) -->
+<div id="kutsalrehber-imsakiye-widget" data-il="istanbul"></div>
+<script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/imsakiye-2027-il-widget.js" defer></script>
 ```
 
 ### ChatGPT (Custom GPT) ve Yapay Zekâ Ajanları (OpenAPI 3.1 & `llms.txt`)

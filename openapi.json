@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Kutsal Rehber Açık İslami Veri API",
-    "version": "2027.1.0",
+    "version": "2027.2.0",
     "description": "Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi, 38 durum oruç fıkhı karar tablosu, altın zekâtı milyem katsayıları, Hanefî-Şâfiî karşılaştırması ve Esmaül Hüsna için ücretsiz statik JSON API. Kaynak: https://kutsalrehber.com",
     "license": {
       "name": "CC BY 4.0",
@@ -116,6 +116,39 @@
       "get": {
         "operationId": "getAsmaUlHusna",
         "summary": "Allah'ın 99 güzel ismi (Arapça, okunuş ve anlam)",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/namaz/bes-vakit-namaz-rekat-tablosu.json": {
+      "get": {
+        "operationId": "getPrayerRakatTable",
+        "summary": "Beş vakit, Cuma, teravih ve bayram namazları rekât tablosu",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json": {
+      "get": {
+        "operationId": "getUmrahHajjGuideData",
+        "summary": "Mîkat sınırları, umre rükünleri ve cemre taş sayıları",
+        "responses": {
+          "200": {
+            "description": "Başarılı"
+          }
+        }
+      }
+    },
+    "/v1/kutuphane/kutsalrehber-tam-katalog.json": {
+      "get": {
+        "operationId": "getFullLibraryCatalog",
+        "summary": "Kutsal Rehber üzerindeki 168 rehber, araç ve sayfanın tam kataloğu",
         "responses": {
           "200": {
             "description": "Başarılı"

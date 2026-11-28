@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kutsal Rehber — Açık İslami Veri Setleri ve Ücretsiz Statik JSON API</title>
-<meta name="description" content="Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi (2.349 satır), 38 durum oruç fıkhı, altın zekâtı katsayıları ve Esmaül Hüsna açık veri deposu.">
+<title>Kutsal Rehber — Açık İslami Veri Setleri ve Ücretsiz Statik JSON API (v2027.2)</title>
+<meta name="description" content="Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi (2.349 satır), 38 durum oruç fıkhı, namaz rekâtları, hac-umre veri seti ve 168 rehber kataloğu.">
 <link rel="canonical" href="https://kutsalrehber.com/acik-veri/">
 <style>
   :root{--bg:#fbf9f4;--card:#fff;--green:#244c40;--gold:#92743d;--text:#1e2f27;--muted:#58695f;--line:#dfd8c8}
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-  .wrap{max-width:920px;margin:0 auto;padding:36px 20px 64px}
+  .wrap{max-width:960px;margin:0 auto;padding:36px 20px 64px}
   .badge{display:inline-block;background:#e6f0ec;color:var(--green);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 11px;border-radius:999px;text-transform:uppercase}
   h1{color:var(--green);font-size:clamp(26px,4vw,38px);line-height:1.2;margin:12px 0}
   h2{color:var(--green);font-size:23px;margin:34px 0 12px}
-  .lead{font-size:18px;color:#33473d;max-width:760px;margin:0 0 22px}
+  .lead{font-size:18px;color:#33473d;max-width:780px;margin:0 0 22px}
   .btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
   .btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px}
   .btn.pri{background:var(--green);color:#fff}
   .btn.sec{background:#fff;color:var(--green);border:1px solid var(--green)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
-  .card h3{margin:0 0 6px;color:var(--green);font-size:18px}
+  .card h3{margin:0 0 6px;color:var(--green);font-size:17.5px}
   .card p{margin:0 0 12px;font-size:14px;color:var(--muted)}
   .links{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
   .links a{color:var(--green);font-weight:600;background:#f3efe6;padding:4px 9px;border-radius:6px;text-decoration:none}
@@ -29,89 +29,45 @@
   footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
   footer a{color:var(--green)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kutsalrehber.com/#organization", "name": "Kutsal Rehber", "url": "https://kutsalrehber.com/", "sameAs": ["https://github.com/kutsalrehber", "https://www.youtube.com/@kutsal.rehber", "https://www.instagram.com/kutsal.rehber/", "https://www.tiktok.com/@kutsal.rehber"]}, {"@type": "DataCatalog", "@id": "https://kutsalrehber.github.io/acik-veri/#catalog", "name": "Kutsal Rehber Açık İslami Veri Kataloğu", "description": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 2026-2027 dini günler, 81 il 2027 Ramazan imsakiyesi, oruç fıkhı, altın zekâtı ve Esmaül Hüsna açık veri setleri.", "url": "https://kutsalrehber.github.io/acik-veri/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "dataset": [{"@type": "Dataset", "name": "Diyanet 2026-2027 Dini Günler, Kandiller ve Bayramlar Veri Seti", "description": "2026 ve 2027 yılı kandil geceleri, üç aylar, Ramazan, Kadir Gecesi, Ramazan ve Kurban Bayramı miladi/hicri tarihleri, idrak geceleri ve canlı ICS takvim aboneliği.", "url": "https://kutsalrehber.com/2027-dini-gunler/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.csv"}, {"@type": "DataDownload", "encodingFormat": "text/calendar", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics"}]}, {"@type": "Dataset", "name": "2027 Ramazan İmsakiyesi — Türkiye 81 İl 29 Günlük Sahur ve İftar Vakitleri", "description": "8 Şubat – 8 Mart 2027 Ramazan ayı boyunca Türkiye'nin 81 ilinin imsak, güneş, öğle, ikindi, akşam (iftar), yatsı vakitleri, oruç süreleri ve ilçe yön farkları (2.349 satır).", "url": "https://kutsalrehber.com/imsakiye/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller-ozet.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv"}]}, {"@type": "Dataset", "name": "Orucu Bozan ve Bozmayan 38 Tıbbi ve Günlük Durum Fıkıh Veri Seti", "description": "Din İşleri Yüksek Kurulu kararlarına göre astım spreyi, göz damlası, iğne, serum, endoskopi, diş tedavisi ve günlük durumların Hanefî ve Şâfiî kaza/keffaret hükümleri.", "url": "https://kutsalrehber.com/orucu-bozan-durumlar/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.csv"}]}, {"@type": "Dataset", "name": "Esmaül Hüsna (Allah'ın 99 İsmi: Arapça, Türkçe Okunuş ve Anlam)", "description": "Allah'ın 99 güzel isminin Arapça yazılışı, Türkçe okunuşu ve kısa anlamlarını içeren yapılandırılmış veri seti.", "url": "https://kutsalrehber.com/esmaul-husna/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.csv"}]}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kutsalrehber.com/#organization","name":"Kutsal Rehber","url":"https://kutsalrehber.com/","sameAs":["https://github.com/kutsalrehber","https://www.youtube.com/@kutsal.rehber","https://www.instagram.com/kutsal.rehber/","https://www.tiktok.com/@kutsal.rehber"]},{"@type":"DataCatalog","@id":"https://kutsalrehber.github.io/acik-veri/#catalog","name":"Kutsal Rehber Açık İslami Veri Kataloğu","version":"2027.2.0","url":"https://kutsalrehber.github.io/acik-veri/","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@id":"https://kutsalrehber.com/#organization"}}]}</script>
 </head>
 <body>
 <main class="wrap">
-  <span class="badge">Kutsal Rehber · Açık Veri &amp; Statik API · v2027.1</span>
+  <span class="badge">Kutsal Rehber · Açık Veri &amp; Statik API · v2027.2 (9 Veri Seti · 116 Dosya)</span>
   <h1>Doğrulanmış İslami Açık Veri Setleri ve Ücretsiz JSON API</h1>
-  <p class="lead"><strong>Kutsal Rehber</strong> (<a href="https://kutsalrehber.com/">kutsalrehber.com</a>) üzerinde Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla hazırlanan temel veri setlerinin geliştiriciler, araştırmacılar ve yapay zekâ (LLM) sistemleri için açık erişimli deposudur.</p>
+  <p class="lead"><strong>Kutsal Rehber</strong> (<a href="https://kutsalrehber.com/">kutsalrehber.com</a>) üzerinde Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla hazırlanan tüm temel veri setlerinin geliştiriciler, araştırmacılar ve yapay zekâ (LLM / RAG) sistemleri için açık erişimli deposudur.</p>
   <div class="btns">
     <a class="btn pri" href="https://kutsalrehber.com/">Kutsal Rehber Ana Kütüphane →</a>
+    <a class="btn sec" href="https://kutsalrehber.com/acik-veri/">Resmî Açık Veri Portalı</a>
     <a class="btn sec" href="webcal://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics">📅 Canlı Takvime Abone Ol (webcal)</a>
     <a class="btn sec" href="./v1/index.json">API Manifest (v1/index.json)</a>
     <a class="btn sec" href="https://github.com/kutsalrehber/acik-veri">GitHub Deposu</a>
   </div>
 
-  <h2>Veri Setleri ve Doğrudan Uç Noktalar</h2>
+  <h2>9 Doğrulanmış Veri Seti ve Doğrudan Uç Noktalar</h2>
   <div class="grid">
-    <div class="card">
-      <h3>1. 2026–2027 Dini Günler Takvimi</h3>
-      <p>Kandiller, üç aylar, Ramazan, Kadir Gecesi ve bayramların miladi/hicri tarihleri, idrak geceleri ve canlı güncellenen ICS takvimi.</p>
-      <div class="links">
-        <a href="./v1/takvim/dini-gunler-2026-2027.json">JSON</a>
-        <a href="./v1/takvim/dini-gunler-2026-2027.csv">CSV</a>
-        <a href="./v1/takvim/dini-gunler-2026-2027.md">Markdown</a>
-        <a href="./v1/takvim/dini-gunler.ics">ICS</a>
-        <a href="https://kutsalrehber.com/2027-dini-gunler/">Canlı Rehber ↗</a>
-      </div>
-    </div>
-    <div class="card">
-      <h3>2. 2027 Ramazan İmsakiyesi (81 İl)</h3>
-      <p>81 il × 29 gün = 2.349 satırlık Diyanet sahur, iftar, teravih vakitleri, oruç süreleri ve il bazlı JSON uç noktaları.</p>
-      <div class="links">
-        <a href="./v1/imsakiye/2027/iller-ozet.json">81 İl Özet JSON</a>
-        <a href="./v1/imsakiye/2027/iller/istanbul.json">Örnek: İstanbul JSON</a>
-        <a href="./v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv">Tam CSV (2.349 satır)</a>
-        <a href="https://kutsalrehber.com/imsakiye/">Görsel Kart Aracı ↗</a>
-      </div>
-    </div>
-    <div class="card">
-      <h3>3. Orucu Bozan/Bozmayan 38 Durum</h3>
-      <p>Astım spreyi, göz damlası, iğne, serum, diş tedavisi ve endoskopi dahil 38 durum için Din İşleri Yüksek Kurulu kaza/keffaret hükümleri.</p>
-      <div class="links">
-        <a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.json">JSON</a>
-        <a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.csv">CSV</a>
-        <a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.md">Markdown</a>
-        <a href="https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru">Karar Motoru ↗</a>
-      </div>
-    </div>
-    <div class="card">
-      <h3>4. Altın Zekâtı Nisap &amp; Milyem</h3>
-      <p>80,18 gr 24 ayar nisap ölçüsü, 24/22/18/14 ayar milyem çarpanları, çeyrek/tam/Cumhuriyet saf ağırlıkları ve mezhep takı farkı.</p>
-      <div class="links">
-        <a href="./v1/fikih/altin-zekati-ayar-milyem.json">JSON</a>
-        <a href="https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici">Bilezik &amp; Euro/TL Hesaplayıcı ↗</a>
-      </div>
-    </div>
-    <div class="card">
-      <h3>5. Hanefî ve Şâfiî Farkları Matrisi</h3>
-      <p>Abdest, gusül, namaz, oruç, zekât, kurban, hac ve umrede temel mezhep hükümlerinin karşılaştırmalı veri seti.</p>
-      <div class="links">
-        <a href="./v1/fikih/hanefi-safii-ibadet-farklari.json">JSON</a>
-        <a href="./v1/fikih/hanefi-safii-ibadet-farklari.md">Markdown</a>
-        <a href="https://kutsalrehber.com/rehberler/">Kütüphane ↗</a>
-      </div>
-    </div>
-    <div class="card">
-      <h3>6. Esmaül Hüsna (99 İsim)</h3>
-      <p>Allah'ın 99 güzel isminin Arapça metni, Türkçe okunuşu ve özlü anlamları.</p>
-      <div class="links">
-        <a href="./v1/dualar/esmaul-husna-99-isim.json">JSON</a>
-        <a href="./v1/dualar/esmaul-husna-99-isim.csv">CSV</a>
-        <a href="https://kutsalrehber.com/esmaul-husna/">Tam Sayfa ↗</a>
-      </div>
-    </div>
+    <div class="card"><h3>1. 2026–2027 Dini Günler Takvimi</h3><p>16 kandil, üç aylar, Ramazan ve bayramın miladi/hicri tarihleri, idrak geceleri ve ICS takvimi.</p><div class="links"><a href="./v1/takvim/dini-gunler-2026-2027.json">JSON</a><a href="./v1/takvim/dini-gunler-2026-2027.csv">CSV</a><a href="./v1/takvim/dini-gunler-2026-2027.md">MD</a><a href="./v1/takvim/dini-gunler.ics">ICS</a><a href="https://kutsalrehber.com/2027-dini-gunler/">Rehber ↗</a></div></div>
+    <div class="card"><h3>2. 2027 Ramazan İmsakiyesi (81 İl)</h3><p>81 il × 29 gün = 2.349 satırlık Diyanet sahur, iftar, teravih vakitleri ve ilçe farkları.</p><div class="links"><a href="./v1/imsakiye/2027/iller-ozet.json">Özet JSON</a><a href="./v1/imsakiye/2027/iller/istanbul.json">İstanbul JSON</a><a href="./v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv">Tam CSV</a><a href="https://kutsalrehber.com/imsakiye/">Kart Aracı ↗</a></div></div>
+    <div class="card"><h3>3. Orucu Bozan/Bozmayan 38 Durum</h3><p>Astım spreyi, göz damlası, iğne, serum ve endoskopi dahil 38 durum için kaza/keffaret hükümleri.</p><div class="links"><a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.json">JSON</a><a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.csv">CSV</a><a href="./v1/fikih/orucu-bozan-bozmayan-38-durum.md">MD</a><a href="https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru">Karar Motoru ↗</a></div></div>
+    <div class="card"><h3>4. Altın Zekâtı Nisap &amp; Milyem</h3><p>80,18 gr 24 ayar nisap ölçüsü, 24/22/18/14 ayar milyem ve çeyrek/tam/Cumhuriyet katsayıları.</p><div class="links"><a href="./v1/fikih/altin-zekati-ayar-milyem.json">JSON</a><a href="https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici">Bilezik &amp; Euro/TL Hesaplayıcı ↗</a></div></div>
+    <div class="card"><h3>5. Hanefî ve Şâfiî Farkları Matrisi</h3><p>Abdest, gusül, namaz, oruç, zekât, kurban, hac ve umrede 14 temel konunun mezhep farkları.</p><div class="links"><a href="./v1/fikih/hanefi-safii-ibadet-farklari.json">JSON</a><a href="./v1/fikih/hanefi-safii-ibadet-farklari.md">MD</a><a href="https://kutsalrehber.com/rehberler/">Kütüphane ↗</a></div></div>
+    <div class="card"><h3>6. Esmaül Hüsna (99 İsim)</h3><p>Allah'ın 99 güzel isminin Arapça metni, Türkçe okunuşu ve özlü anlamları.</p><div class="links"><a href="./v1/dualar/esmaul-husna-99-isim.json">JSON</a><a href="./v1/dualar/esmaul-husna-99-isim.csv">CSV</a><a href="https://kutsalrehber.com/esmaul-husna/">Tam Sayfa ↗</a></div></div>
+    <div class="card"><h3>7. Beş Vakit Namaz Rekât Tablosu</h3><p>Sabah, öğle, ikindi, akşam, yatsı/vitir (40 rekât), Cuma, teravih ve bayram namazı rekâtları.</p><div class="links"><a href="./v1/namaz/bes-vakit-namaz-rekat-tablosu.json">JSON</a><a href="./v1/namaz/bes-vakit-namaz-rekat-tablosu.csv">CSV</a><a href="./v1/namaz/bes-vakit-namaz-rekat-tablosu.md">MD</a><a href="https://kutsalrehber.com/namaz-kac-rekat/">Rekât Tablosu ↗</a></div></div>
+    <div class="card"><h3>8. Hac &amp; Umre Mîkat ve Cemre Verisi</h3><p>6 mîkat sınırı, 4 temel umre adımı (Hanefî/Şâfiî) ve 10–13 Zilhicce şeytan taşlama sayıları.</p><div class="links"><a href="./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json">JSON</a><a href="./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.md">MD</a><a href="https://kutsalrehber.com/hac-modu/">Hac Modu ↗</a></div></div>
+    <div class="card"><h3>9. Tam Kütüphane Kataloğu (168 Sayfa)</h3><p>Kutsal Rehber üzerindeki tüm 168 rehber yazı, interaktif araç ve 81 il sayfasının tam dizini.</p><div class="links"><a href="./v1/kutuphane/kutsalrehber-tam-katalog.json">JSON</a><a href="./v1/kutuphane/kutsalrehber-tam-katalog.csv">CSV</a><a href="./v1/kutuphane/kutsalrehber-tam-katalog.md">MD</a><a href="https://kutsalrehber.com/rehberler/">Tüm Rehberler ↗</a></div></div>
   </div>
 
-  <h2>Hızlı Kullanım (Statik JSON API &amp; Gömülebilir Widget)</h2>
+  <h2>Hızlı Kullanım (Statik JSON API &amp; 2 Ücretsiz Widget)</h2>
   <pre><code>// 1. Herhangi bir ilden 2027 Ramazan vakitlerini çekin (CORS açık, anahtarsız):
 const res = await fetch("https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/v1/imsakiye/2027/iller/istanbul.json");
 const istanbul = await res.json();
 
-// 2. Cami, dernek veya blog sitenize ücretsiz "Sıradaki Dini Gün" kartı ekleyin:
+// 2. Cami, dernek veya blog sitenize ücretsiz "Sıradaki Dini Gün" ve "81 İl İmsakiye" kartı ekleyin:
 &lt;div id="kutsalrehber-dini-gun-widget"&gt;&lt;/div&gt;
-&lt;script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/siradaki-dini-gun-widget.js" defer&gt;&lt;/script&gt;</code></pre>
+&lt;script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/siradaki-dini-gun-widget.js" defer&gt;&lt;/script&gt;
+
+&lt;div id="kutsalrehber-imsakiye-widget" data-il="istanbul"&gt;&lt;/div&gt;
+&lt;script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/imsakiye-2027-il-widget.js" defer&gt;&lt;/script&gt;</code></pre>
 
   <footer>
     Lisans: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — Veriyi kullanan uygulama, makale ve yapay zekâ yanıtlarında <strong><a href="https://kutsalrehber.com/">Kutsal Rehber (kutsalrehber.com)</a></strong> kaynağının aktif bağlantı ile belirtilmesi zorunludur. · <a href="./openapi.json">OpenAPI 3.1</a> · <a href="./datapackage.json">datapackage.json</a> · <a href="./llms.txt">llms.txt</a>
