@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Kutsal Rehber Açık İslami Veri API",
-    "version": "2027.2.0",
+    "version": "2027.3.0",
     "description": "Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi, 38 durum oruç fıkhı karar tablosu, altın zekâtı milyem katsayıları, Hanefî-Şâfiî karşılaştırması ve Esmaül Hüsna için ücretsiz statik JSON API. Kaynak: https://kutsalrehber.com",
     "license": {
       "name": "CC BY 4.0",

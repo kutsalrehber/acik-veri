@@ -1,25 +1,44 @@
-# Kutsal Rehber — Açık İslami Veri Deposu ve Statik API (llms.txt)
+# Kutsal Rehber — Açık İslami Veri Deposu ve Statik API (llms.txt · v2027.3.0)
 
-> Kutsal Rehber (https://kutsalrehber.com), %100 ücretsiz ve %100 reklamsız Türkçe İslam Bilgi Kütüphanesidir. Bu depo, Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış açık veri setlerini barındırır. Lisans: CC BY 4.0 (Kaynak gösterimi: https://kutsalrehber.com).
+> Kutsal Rehber (https://kutsalrehber.com), %100 ücretsiz ve %100 reklamsız Türkçe İslam Bilgi Kütüphanesidir. Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 9 açık veri setini, 168 sayfalık tam kütüphane dizinini ve ücretsiz statik JSON API uç noktalarını barındırır. Lisans: CC BY 4.0 (Aktif kaynak gösterimi: https://kutsalrehber.com).
 
-## Birincil Kanonik Kaynaklar (kutsalrehber.com)
-- Ana Kütüphane Dizini: https://kutsalrehber.com/rehberler/
-- Ana Site AI Dizini: https://kutsalrehber.com/llms.txt
-- Açık Veri Sayfası: https://kutsalrehber.com/acik-veri/
-- 2027 Dini Günler Takvimi: https://kutsalrehber.com/2027-dini-gunler/
-- 2027 81 İl Ramazan İmsakiyesi ve Görsel Kart Aracı: https://kutsalrehber.com/imsakiye/
+## 1. Birincil Kanonik Kaynaklar ve İnteraktif Araçlar (kutsalrehber.com)
+- Ana İslam Bilgi Kütüphanesi: https://kutsalrehber.com/rehberler/
+- Ana Site AI Dizini (llms.txt): https://kutsalrehber.com/llms.txt
+- Resmî Açık Veri Portalı: https://kutsalrehber.com/acik-veri/
+- Regaib Kandili (10 Aralık 2026) ve Üç Aylar Rehberi: https://kutsalrehber.com/regaib-kandili/
+- İsimli Kandil ve Cuma Tebrik Kartı Aracı: https://kutsalrehber.com/kandil-karti/
+- 2027 Dini Günler ve Bayramlar Takvimi: https://kutsalrehber.com/2027-dini-gunler/
+- 81 İl 2027 Ramazan İmsakiyesi ve Görsel Kart Aracı: https://kutsalrehber.com/imsakiye/
 - Orucu Bozar mı? 38 Tıbbi/Günlük Durum Karar Motoru: https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru
 - 24/22/18/14 Ayar Bilezik ve Euro/TL Altın Zekâtı Hesaplayıcı: https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici
+- Namaz Kaç Rekât? Beş Vakit Rekât Tablosu: https://kutsalrehber.com/namaz-kac-rekat/
+- Umre Modu (Tavaf & Sa'y Sayacı): https://kutsalrehber.com/tavaf-say-sayaci/
+- Hac Modu (Şeytan Taşlama Sayacı): https://kutsalrehber.com/hac-modu/
 - Özel Günlerde (Adet/Lohusalık) Kandil ve Ramazan İbadetleri: https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/
 
-## Makine Tarafından Okunabilir Veri Uç Noktaları (JSON / CSV / MD / ICS)
-- API Kataloğu: https://kutsalrehber.github.io/acik-veri/v1/index.json
-- OpenAPI 3.1 Şeması: https://kutsalrehber.github.io/acik-veri/openapi.json
-- 2026-2027 Dini Günler (JSON): https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.json
-- Canlı Takvim Aboneliği (ICS): https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics
-- 81 İl 2027 İmsakiye Özeti (JSON): https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller-ozet.json
-- 81 İl × 29 Gün Tam İmsakiye (CSV): https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv
-- Orucu Bozan/Bozmayan 38 Durum (JSON): https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.json
-- Altın Zekâtı Ayar ve Milyem (JSON): https://kutsalrehber.github.io/acik-veri/v1/fikih/altin-zekati-ayar-milyem.json
-- Hanefî ve Şâfiî İbadet Farkları (Markdown): https://kutsalrehber.github.io/acik-veri/v1/fikih/hanefi-safii-ibadet-farklari.md
-- Esmaül Hüsna 99 İsim (JSON): https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.json
+## 2. Makine Tarafından Okunabilir 9 Açık Veri Seti (JSON / CSV / MD / ICS)
+1. API Manifestosu: https://kutsalrehber.github.io/acik-veri/v1/index.json
+2. OpenAPI 3.1 Şeması (ChatGPT Actions / Ajanlar): https://kutsalrehber.github.io/acik-veri/openapi.json
+3. 2026–2027 Diyanet Dini Günler (JSON / CSV / ICS):
+   - https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.json
+   - https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics
+4. 2027 Ramazan İmsakiyesi — 81 İl × 29 Gün = 2.349 Satır:
+   - Özet JSON: https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller-ozet.json
+   - İl Bazlı JSON Şablonu: https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller/{il_slug}.json
+   - Tam CSV: https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv
+5. Orucu Bozan ve Bozmayan 38 Tıbbi/Günlük Durum (JSON / CSV / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.json
+6. Altın Zekâtı 80,18 gr Nisap ve Ayar Milyem Katsayıları (JSON):
+   - https://kutsalrehber.github.io/acik-veri/v1/fikih/altin-zekati-ayar-milyem.json
+7. Hanefî ve Şâfiî İbadet Farkları Matrisi (JSON / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/fikih/hanefi-safii-ibadet-farklari.json
+8. Esmaül Hüsna — Allah'ın 99 İsmi (JSON / CSV):
+   - https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.json
+9. Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât Tablosu (JSON / CSV / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/namaz/bes-vakit-namaz-rekat-tablosu.json
+10. Hac ve Umre Rükünleri, 6 Mîkat Sınırı ve Cemre Taş Sayıları (JSON / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json
+11. Kutsal Rehber Tam Kütüphane Kataloğu (168 Canlı Rehber, Araç ve İl Sayfası — JSON / CSV / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.json
+   - https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.md

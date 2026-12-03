@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kutsalrehber.github.io/acik-veri/sitemap.xml

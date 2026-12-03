@@ -1,4 +1,4 @@
-# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.2`)
+# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.3`)
 
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-244c40.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Ana Kütüphane](https://img.shields.io/badge/Web-kutsalrehber.com-92743d.svg)](https://kutsalrehber.com/)
@@ -77,4 +77,4 @@ Bu veri setleri **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**
 
 ---
 
-*English Summary: Verified Turkish Islamic open datasets (2026–2027 Diyanet Hijri/Gregorian religious dates, 2027 81-province Ramadan timetable with 2,349 daily rows, 38 medical/daily fasting fiqh rulings, 24K/22K/18K/14K gold zakat constants, Hanafi/Shafi'i comparison matrix, and 99 Names of Allah) curated by [Kutsal Rehber](https://kutsalrehber.com/). Licensed under CC BY 4.0.*
+*English Summary: 9 verified Turkish Islamic open datasets (2026–2027 Diyanet Hijri/Gregorian religious calendar, 2027 81-province Ramadan timetable with 2,349 daily rows, 38 medical/daily fasting fiqh rulings, 24K/22K/18K/14K gold zakat constants, Hanafi/Shafi'i comparison matrix, 99 Names of Allah, 5 daily prayers rak'ah table, Hajj/Umrah miqat & jamarat dataset, and complete 168-page library catalog) + 2 embeddable JS widgets curated by [Kutsal Rehber](https://kutsalrehber.com/). Licensed under CC BY 4.0.*

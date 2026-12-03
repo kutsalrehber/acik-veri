@@ -3,23 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kutsal Rehber — Açık İslami Veri Setleri ve Ücretsiz Statik JSON API (v2027.2)</title>
+<title>Kutsal Rehber — Açık İslami Veri Setleri ve Ücretsiz Statik JSON API (v2027.3)</title>
 <meta name="description" content="Diyanet kaynaklı 2026-2027 dini günler takvimi, 81 il 2027 Ramazan imsakiyesi (2.349 satır), 38 durum oruç fıkhı, namaz rekâtları, hac-umre veri seti ve 168 rehber kataloğu.">
 <link rel="canonical" href="https://kutsalrehber.com/acik-veri/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kutsal Rehber — Açık İslami Veri Setleri ve Ücretsiz Statik JSON API">
+<meta property="og:description" content="9 doğrulanmış açık İslami veri seti (JSON, CSV, Markdown, ICS, OpenAPI 3.1) ve cami/dernek siteleri için 2 ücretsiz gömülebilir widget.">
+<meta property="og:url" content="https://kutsalrehber.github.io/acik-veri/">
+<meta property="og:image" content="https://repository-images.githubusercontent.com/1475012818/c1c24994-0fa9-4a61-ac93-182152b1b0b4">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{--bg:#fbf9f4;--card:#fff;--green:#244c40;--gold:#92743d;--text:#1e2f27;--muted:#58695f;--line:#dfd8c8}
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-  .wrap{max-width:960px;margin:0 auto;padding:36px 20px 64px}
+  .wrap{max-width:980px;margin:0 auto;padding:36px 20px 64px}
   .badge{display:inline-block;background:#e6f0ec;color:var(--green);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 11px;border-radius:999px;text-transform:uppercase}
   h1{color:var(--green);font-size:clamp(26px,4vw,38px);line-height:1.2;margin:12px 0}
-  h2{color:var(--green);font-size:23px;margin:34px 0 12px}
+  h2{color:var(--green);font-size:23px;margin:36px 0 12px}
   .lead{font-size:18px;color:#33473d;max-width:780px;margin:0 0 22px}
   .btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
   .btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px}
   .btn.pri{background:var(--green);color:#fff}
   .btn.sec{background:#fff;color:var(--green);border:1px solid var(--green)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:14px}
+  .demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;align-items:start;margin:14px 0 24px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
   .card h3{margin:0 0 6px;color:var(--green);font-size:17.5px}
   .card p{margin:0 0 12px;font-size:14px;color:var(--muted)}
@@ -29,13 +36,13 @@
   footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
   footer a{color:var(--green)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kutsalrehber.com/#organization","name":"Kutsal Rehber","url":"https://kutsalrehber.com/","sameAs":["https://github.com/kutsalrehber","https://www.youtube.com/@kutsal.rehber","https://www.instagram.com/kutsal.rehber/","https://www.tiktok.com/@kutsal.rehber"]},{"@type":"DataCatalog","@id":"https://kutsalrehber.github.io/acik-veri/#catalog","name":"Kutsal Rehber Açık İslami Veri Kataloğu","version":"2027.2.0","url":"https://kutsalrehber.github.io/acik-veri/","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@id":"https://kutsalrehber.com/#organization"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kutsalrehber.com/#organization", "name": "Kutsal Rehber", "url": "https://kutsalrehber.com/", "logo": "https://kutsalrehber.com/wp-content/uploads/2026/02/cropped-kutsalrehber_logo-e1770409086338.png", "sameAs": ["https://github.com/kutsalrehber", "https://www.youtube.com/@kutsal.rehber", "https://www.instagram.com/kutsal.rehber/", "https://www.tiktok.com/@kutsal.rehber"]}, {"@type": "DataCatalog", "@id": "https://kutsalrehber.github.io/acik-veri/#catalog", "name": "Kutsal Rehber Açık İslami Veri Kataloğu", "description": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 9 açık İslami veri seti ve ücretsiz statik JSON API.", "version": "2027.3.0", "url": "https://kutsalrehber.github.io/acik-veri/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "dataset": [{"@type": "Dataset", "name": "Diyanet 2026-2027 Dini Günler, Kandiller ve Bayramlar Veri Seti", "description": "2026 ve 2027 yılı kandil geceleri, üç aylar, Ramazan, Kadir Gecesi ve bayramların miladi/hicri tarihleri, idrak geceleri ve canlı ICS takvimi.", "url": "https://kutsalrehber.com/2027-dini-gunler/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler-2026-2027.csv"}, {"@type": "DataDownload", "encodingFormat": "text/calendar", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/takvim/dini-gunler.ics"}]}, {"@type": "Dataset", "name": "2027 Ramazan İmsakiyesi — Türkiye 81 İl 29 Günlük Sahur ve İftar Vakitleri", "description": "8 Şubat – 8 Mart 2027 Ramazan ayı boyunca Türkiye'nin 81 ilinin imsak, güneş, öğle, ikindi, akşam, yatsı vakitleri ve ilçe farkları (2.349 satır).", "url": "https://kutsalrehber.com/imsakiye/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/iller-ozet.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/imsakiye/2027/imsakiye-2027-81-il-tam.csv"}]}, {"@type": "Dataset", "name": "Orucu Bozan ve Bozmayan 38 Tıbbi ve Günlük Durum Fıkıh Veri Seti", "description": "Din İşleri Yüksek Kurulu kararlarına göre astım spreyi, göz damlası, iğne, serum ve endoskopi dahil 38 durumun Hanefî ve Şâfiî kaza/keffaret hükümleri.", "url": "https://kutsalrehber.com/orucu-bozan-durumlar/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/orucu-bozan-bozmayan-38-durum.csv"}]}, {"@type": "Dataset", "name": "Altın Zekâtı 80,18 gr Nisap ve 24/22/18/14 Ayar Milyem Katsayıları Veri Seti", "description": "80,18 gr 24 ayar altın nisap ölçüsü, bilezik ayar milyem çarpanları ve sarrafiye saf altın ağırlıkları.", "url": "https://kutsalrehber.com/altin-zekati/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/altin-zekati-ayar-milyem.json"}]}, {"@type": "Dataset", "name": "Hanefî ve Şâfiî İbadet Farkları Karşılaştırma Matrisi", "description": "Abdest, gusül, namaz, oruç, zekât, kurban, hac ve umrede 14 temel konunun mezhep hükümleri karşılaştırması.", "url": "https://kutsalrehber.com/rehberler/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/fikih/hanefi-safii-ibadet-farklari.json"}]}, {"@type": "Dataset", "name": "Esmaül Hüsna (Allah'ın 99 İsmi: Arapça, Türkçe Okunuş ve Anlam)", "description": "Allah'ın 99 güzel isminin Arapça yazılışı, Türkçe okunuşu ve kısa anlamları.", "url": "https://kutsalrehber.com/esmaul-husna/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/dualar/esmaul-husna-99-isim.csv"}]}, {"@type": "Dataset", "name": "Beş Vakit, Cuma, Teravih ve Bayram Namazları Rekât Tablosu", "description": "Sabah, öğle, ikindi, akşam, yatsı/vitir (40 rekât), Cuma, teravih ve bayram namazları rekât sayıları ve kılınış sırası.", "url": "https://kutsalrehber.com/namaz-kac-rekat/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/namaz/bes-vakit-namaz-rekat-tablosu.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/namaz/bes-vakit-namaz-rekat-tablosu.csv"}]}, {"@type": "Dataset", "name": "Hac ve Umre Rükünleri, 6 Mîkat Sınırı ve Cemre Taş Sayıları Veri Seti", "description": "Mîkat noktaları ve Mekke'ye uzaklıkları, 4 temel umre adımı ve 10–13 Zilhicce şeytan taşlama sayıları.", "url": "https://kutsalrehber.com/ilk-kez-umreye-gidiyorum-hazirlik-rehberi/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json"}]}, {"@type": "Dataset", "name": "Kutsal Rehber Tam İslam Bilgi Kütüphanesi ve Araçlar Kataloğu (168 Sayfa)", "description": "Kutsal Rehber üzerindeki tüm 168 rehber yazı, interaktif ibadet aracı ve 81 il imsakiye sayfasının tam dizini.", "url": "https://kutsalrehber.com/rehberler/", "license": "https://creativecommons.org/licenses/by/4.0/", "inLanguage": "tr-TR", "creator": {"@id": "https://kutsalrehber.com/#organization"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.csv"}]}]}]}</script>
 </head>
 <body>
 <main class="wrap">
-  <span class="badge">Kutsal Rehber · Açık Veri &amp; Statik API · v2027.2 (9 Veri Seti · 116 Dosya)</span>
+  <span class="badge">Kutsal Rehber · Açık Veri &amp; Statik API · v2027.3 (9 Veri Seti · 2 Canlı Widget)</span>
   <h1>Doğrulanmış İslami Açık Veri Setleri ve Ücretsiz JSON API</h1>
-  <p class="lead"><strong>Kutsal Rehber</strong> (<a href="https://kutsalrehber.com/">kutsalrehber.com</a>) üzerinde Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla hazırlanan tüm temel veri setlerinin geliştiriciler, araştırmacılar ve yapay zekâ (LLM / RAG) sistemleri için açık erişimli deposudur.</p>
+  <p class="lead"><strong>Kutsal Rehber</strong> (<a href="https://kutsalrehber.com/">kutsalrehber.com</a>) üzerinde Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla hazırlanan temel veri setlerinin geliştiriciler, araştırmacılar, cami/dernek siteleri ve yapay zekâ (LLM / RAG) sistemleri için açık erişimli deposudur.</p>
   <div class="btns">
     <a class="btn pri" href="https://kutsalrehber.com/">Kutsal Rehber Ana Kütüphane →</a>
     <a class="btn sec" href="https://kutsalrehber.com/acik-veri/">Resmî Açık Veri Portalı</a>
@@ -43,6 +50,15 @@
     <a class="btn sec" href="./v1/index.json">API Manifest (v1/index.json)</a>
     <a class="btn sec" href="https://github.com/kutsalrehber/acik-veri">GitHub Deposu</a>
   </div>
+
+  <h2>Canlı Önizleme: Siteler İçin Ücretsiz Gömülebilir Widget'lar</h2>
+  <p style="margin:0 0 12px;color:var(--muted);font-size:15px">Cami, dernek, öğrenci kulübü veya yerel haber sitelerine tek satır kodla eklenebilen reklamsız kartların canlı çalışan görünümü:</p>
+  <div class="demo-grid">
+    <div id="kutsalrehber-dini-gun-widget"></div>
+    <div id="kutsalrehber-imsakiye-widget" data-il="istanbul"></div>
+  </div>
+  <script src="./widgets/siradaki-dini-gun-widget.js" defer></script>
+  <script src="./widgets/imsakiye-2027-il-widget.js" defer></script>
 
   <h2>9 Doğrulanmış Veri Seti ve Doğrudan Uç Noktalar</h2>
   <div class="grid">
@@ -57,12 +73,12 @@
     <div class="card"><h3>9. Tam Kütüphane Kataloğu (168 Sayfa)</h3><p>Kutsal Rehber üzerindeki tüm 168 rehber yazı, interaktif araç ve 81 il sayfasının tam dizini.</p><div class="links"><a href="./v1/kutuphane/kutsalrehber-tam-katalog.json">JSON</a><a href="./v1/kutuphane/kutsalrehber-tam-katalog.csv">CSV</a><a href="./v1/kutuphane/kutsalrehber-tam-katalog.md">MD</a><a href="https://kutsalrehber.com/rehberler/">Tüm Rehberler ↗</a></div></div>
   </div>
 
-  <h2>Hızlı Kullanım (Statik JSON API &amp; 2 Ücretsiz Widget)</h2>
+  <h2>Hızlı Kullanım Kodu (Statik JSON API &amp; 2 Ücretsiz Widget)</h2>
   <pre><code>// 1. Herhangi bir ilden 2027 Ramazan vakitlerini çekin (CORS açık, anahtarsız):
 const res = await fetch("https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/v1/imsakiye/2027/iller/istanbul.json");
 const istanbul = await res.json();
 
-// 2. Cami, dernek veya blog sitenize ücretsiz "Sıradaki Dini Gün" ve "81 İl İmsakiye" kartı ekleyin:
+// 2. Cami, dernek veya blog sitenize ücretsiz "Sıradaki Dini Gün" ve "81 İl Seçilebilir İmsakiye" ekleyin:
 &lt;div id="kutsalrehber-dini-gun-widget"&gt;&lt;/div&gt;
 &lt;script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/siradaki-dini-gun-widget.js" defer&gt;&lt;/script&gt;
 
@@ -70,7 +86,7 @@ const istanbul = await res.json();
 &lt;script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/imsakiye-2027-il-widget.js" defer&gt;&lt;/script&gt;</code></pre>
 
   <footer>
-    Lisans: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — Veriyi kullanan uygulama, makale ve yapay zekâ yanıtlarında <strong><a href="https://kutsalrehber.com/">Kutsal Rehber (kutsalrehber.com)</a></strong> kaynağının aktif bağlantı ile belirtilmesi zorunludur. · <a href="./openapi.json">OpenAPI 3.1</a> · <a href="./datapackage.json">datapackage.json</a> · <a href="./llms.txt">llms.txt</a>
+    Lisans: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> — Veriyi kullanan uygulama, makale ve yapay zekâ yanıtlarında <strong><a href="https://kutsalrehber.com/">Kutsal Rehber (kutsalrehber.com)</a></strong> kaynağının aktif bağlantı ile belirtilmesi zorunludur. · <a href="./openapi.json">OpenAPI 3.1</a> · <a href="./datapackage.json">datapackage.json</a> · <a href="./CITATION.cff">CITATION.cff</a> · <a href="./llms.txt">llms.txt</a>
   </footer>
 </main>
 </body>

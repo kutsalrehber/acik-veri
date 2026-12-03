@@ -1,6 +1,6 @@
 {
   "dataset": "Kutsal Rehber — Hac ve Umre Rükünleri, Mîkat Sınırları ve Şeytan Taşlama Sayıları Veri Seti",
-  "version": "2027.2.0",
+  "version": "2027.3.0",
   "license": "CC-BY-4.0",
   "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/ilk-kez-umreye-gidiyorum-hazirlik-rehberi/)",
   "source_authority": "Diyanet İşleri Başkanlığı Hac ve Umre Rehberi",
@@ -48,7 +48,7 @@
       "baslik": "İhram ve Niyet (Telbiye)",
       "hanefi_hukmu": "Şart / Rükün",
       "safii_hukmu": "Rükün",
-      "detay_url": "https://kutsalrehber.com/ihram-nedir-ihrama-nasil-girilir-ve-ihram-yasaklari-nelerdir/"
+      "detay_url": "https://kutsalrehber.com/ihram-nedir-ihram-giyilisi-yasaklari-ve-kurallari-resimli-anlatim/"
     },
     {
       "adim": 2,
@@ -62,7 +62,7 @@
       "baslik": "Safâ ile Merve Arasında Sa'y (7 Şavt)",
       "hanefi_hukmu": "Vacip",
       "safii_hukmu": "Rükün",
-      "detay_url": "https://kutsalrehber.com/say-nedir-safa-ve-merve-arasinda-say-nasil-yapilir-adim-adim/"
+      "detay_url": "https://kutsalrehber.com/say-nasil-yapilir/"
     },
     {
       "adim": 4,

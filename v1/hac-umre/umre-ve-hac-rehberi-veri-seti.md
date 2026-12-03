@@ -15,9 +15,9 @@
 ## 2. Umre İbadetinin 4 Temel Adımı (Hanefî ve Şâfiî)
 | Adım | İbadet | Hanefî Hükmü | Şâfiî Hükmü | Rehber |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **İhram, Niyet ve Telbiye** | Şart | Rükün | [Detay](https://kutsalrehber.com/ihram-nedir-ihrama-nasil-girilir-ve-ihram-yasaklari-nelerdir/) |
+| 1 | **İhram, Niyet ve Telbiye** | Şart | Rükün | [Detay](https://kutsalrehber.com/ihram-nedir-ihram-giyilisi-yasaklari-ve-kurallari-resimli-anlatim/) |
 | 2 | **Kâbe Tavafı (7 Şavt)** | Rükün | Rükün (Abdest şart) | [Detay](https://kutsalrehber.com/tavaf-nasil-yapilir-tavaf-adimlari-kurallari-ve-dualari-resimli-anlatim/) |
-| 3 | **Safâ – Merve Sa'y (7 Şavt)** | Vacip | Rükün | [Detay](https://kutsalrehber.com/say-nedir-safa-ve-merve-arasinda-say-nasil-yapilir-adim-adim/) |
+| 3 | **Safâ – Merve Sa'y (7 Şavt)** | Vacip | Rükün | [Detay](https://kutsalrehber.com/say-nasil-yapilir/) |
 | 4 | **Saç Tıraşı (Halk / Taksîr)** | Vacip | Rükün | [Detay](https://kutsalrehber.com/umre-nedir-umre-ibadeti-nasil-yapilir-adim-adim-rehber/) |
 
 ## 3. Hacda Şeytan Taşlama (Remy-i Cimâr) Taş Sayıları
