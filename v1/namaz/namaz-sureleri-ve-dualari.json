@@ -1,0 +1,669 @@
+{
+  "dataset": "Kutsal Rehber — Namaz Sureleri (Fâtiha ve Fîl'den Nâs'a) ve Namaz Duaları Tam Ezber Veri Seti",
+  "version": "2027.4.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/namaz-rehberi/)",
+  "source_authority": "T.C. Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali ve İlmihal",
+  "toplam_kayit": 17,
+  "items": [
+    {
+      "sira": 1,
+      "kategori": "dua",
+      "slug": "subhaneke",
+      "ad": "Sübhaneke Duası",
+      "kullanim_yeri": "Her namazın ilk rekâtında iftitah tekbirinden sonra, ikindi ve yatsının ilk sünnetlerinde 3. rekât başında ve cenaze namazında («ve celle senâük» ilavesiyle) okunur.",
+      "ayet_veya_cumle_sayisi": 5,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ",
+          "okunus": "Sübhâneke Allâhümme ve bihamdik",
+          "anlam": "Allah'ım! Sen eksik sıfatlardan pak ve uzaksın. Seni daima böyle tenzih eder ve överim."
+        },
+        {
+          "no": 2,
+          "arapca": "وَتَبَارَكَ اسْمُكَ",
+          "okunus": "Ve tebârekesmük",
+          "anlam": "Senin adın mübarektir."
+        },
+        {
+          "no": 3,
+          "arapca": "وَتَعَالٰى جَدُّكَ",
+          "okunus": "Ve teâlâ ceddük",
+          "anlam": "Varlığın ve şanın her şeyden yücedir."
+        },
+        {
+          "no": 4,
+          "arapca": "وَجَلَّ ثَنَاؤُكَ",
+          "okunus": "(Ve celle senâük — yalnız cenaze namazında eklenir)",
+          "anlam": "Senin övgün yücedir."
+        },
+        {
+          "no": 5,
+          "arapca": "وَلَا اِلٰهَ غَيْرُكَ",
+          "okunus": "Ve lâ ilâhe gayrük.",
+          "anlam": "Senden başka ilâh yoktur."
+        }
+      ]
+    },
+    {
+      "sira": 2,
+      "kategori": "sure",
+      "slug": "fatiha-suresi",
+      "mushaf_no": 1,
+      "donem": "Mekkî",
+      "ad": "Fâtiha Suresi",
+      "kullanim_yeri": "Farz, vacip ve sünnet her namazın her rekâtında okunması gereken temel suredir.",
+      "ayet_veya_cumle_sayisi": 7,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ",
+          "okunus": "Bismillâhirrahmânirrahîm",
+          "anlam": "Rahmân ve Rahîm olan Allah'ın adıyla."
+        },
+        {
+          "no": 2,
+          "arapca": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ",
+          "okunus": "Elhamdü lillâhi rabbil'âlemîn",
+          "anlam": "Hamd, âlemlerin Rabbi olan Allah'a mahsustur."
+        },
+        {
+          "no": 3,
+          "arapca": "اَلرَّحْمٰنِ الرَّح۪يمِ",
+          "okunus": "Errahmânirrahîm",
+          "anlam": "O, Rahmân ve Rahîm'dir."
+        },
+        {
+          "no": 4,
+          "arapca": "مَالِكِ يَوْمِ الدّ۪ينِ",
+          "okunus": "Mâliki yevmiddîn",
+          "anlam": "Hesap ve ceza gününün (ahiretin) malikidir."
+        },
+        {
+          "no": 5,
+          "arapca": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَع۪ينُ",
+          "okunus": "İyyâke na'büdü ve iyyâke nesta'în",
+          "anlam": "(Allah'ım!) Yalnız sana ibadet ederiz ve yalnız senden yardım dileriz."
+        },
+        {
+          "no": 6,
+          "arapca": "اِهْدِنَا الصِّرَاطَ الْمُسْتَق۪يمَ",
+          "okunus": "İhdinas-sırâtal müstakîm",
+          "anlam": "Bizi dosdoğru yola ilet;"
+        },
+        {
+          "no": 7,
+          "arapca": "صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّآلّ۪ينَ",
+          "okunus": "Sırâtallezîne en'amte aleyhim gayrilmağdûbi aleyhim ve leddâllîn.",
+          "anlam": "Kendilerine nimet verdiklerinin yoluna; gazaba uğrayanların ve sapıtanların yoluna değil."
+        }
+      ]
+    },
+    {
+      "sira": 3,
+      "kategori": "sure",
+      "slug": "fil-suresi",
+      "mushaf_no": 105,
+      "donem": "Mekkî",
+      "ad": "Fîl Suresi",
+      "kullanim_yeri": "Namazda Fâtiha'dan sonra zamm-ı sure olarak okunur; tertip sırasına göre Kureyş suresinden önce gelir.",
+      "ayet_veya_cumle_sayisi": 5,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحَابِ الْف۪يلِ",
+          "okunus": "Elem tera keyfe fe'ale rabbüke bi-ashâbil fîl",
+          "anlam": "Rabbinin, fil sahiplerine ne yaptığını görmedin mi?"
+        },
+        {
+          "no": 2,
+          "arapca": "اَلَمْ يَجْعَلْ كَيْدَهُمْ ف۪ي تَضْل۪يلٍ",
+          "okunus": "Elem yec'al keydehüm fî tadlîl",
+          "anlam": "Onların tuzaklarını boşa çıkarmadı mı?"
+        },
+        {
+          "no": 3,
+          "arapca": "وَاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَاب۪يلَ",
+          "okunus": "Ve ersele aleyhim tayran ebâbîl",
+          "anlam": "Üzerlerine sürü sürü kuşlar gönderdi."
+        },
+        {
+          "no": 4,
+          "arapca": "تَرْم۪يهِمْ بِحِجَارَةٍ مِنْ سِجّ۪يلٍ",
+          "okunus": "Termîhim bihicâratin min siccîl",
+          "anlam": "Onlara pişkin tuğladan yapılmış taşlar atıyorlardı."
+        },
+        {
+          "no": 5,
+          "arapca": "فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ",
+          "okunus": "Fece'alehüm ke'asfin me'kûl.",
+          "anlam": "Sonunda Allah onları yenilmiş ekin yaprağı gibi yaptı."
+        }
+      ]
+    },
+    {
+      "sira": 4,
+      "kategori": "sure",
+      "slug": "kureys-suresi",
+      "mushaf_no": 106,
+      "donem": "Mekkî",
+      "ad": "Kureyş Suresi",
+      "kullanim_yeri": "Namazda zamm-ı sure olarak okunur; Fîl suresinden sonra, Mâûn suresinden önce gelir.",
+      "ayet_veya_cumle_sayisi": 4,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "لِا۪يلَافِ قُرَيْشٍ",
+          "okunus": "Li'îlâfi Kurayş",
+          "anlam": "Kureyş'e kolaylaştırıldığı,"
+        },
+        {
+          "no": 2,
+          "arapca": "ا۪يلَافِهِمْ رِحْلَةَ الشِّتَآءِ وَالصَّيْفِ",
+          "okunus": "Îlâfihim rıhleteş-şitâi vessayf",
+          "anlam": "Kış ve yaz seyahatleri onlara kolaylaştırıldığı için,"
+        },
+        {
+          "no": 3,
+          "arapca": "فَلْيَعْبُدُوا رَبَّ هٰذَا الْبَيْتِ",
+          "okunus": "Felya'büdû rabbe hâzel beyt",
+          "anlam": "Onlar da bu Beyt'in (Kâbe'nin) Rabbine kulluk etsinler;"
+        },
+        {
+          "no": 4,
+          "arapca": "اَلَّذ۪ٓي اَطْعَمَهُمْ مِنْ جُوعٍ وَاٰمَنَهُمْ مِنْ خَوْفٍ",
+          "okunus": "Ellezî et'amehüm min cû'in ve âmenehüm min havf.",
+          "anlam": "O ki kendilerini açlıktan doyurdu ve korkudan emin kıldı."
+        }
+      ]
+    },
+    {
+      "sira": 5,
+      "kategori": "sure",
+      "slug": "maun-suresi",
+      "mushaf_no": 107,
+      "donem": "Mekkî",
+      "ad": "Mâûn Suresi",
+      "kullanim_yeri": "Namazda zamm-ı sure olarak okunur; Kureyş suresinden sonra, Kevser suresinden önce gelir.",
+      "ayet_veya_cumle_sayisi": 7,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَرَاَيْتَ الَّذ۪ي يُكَذِّبُ بِالدّ۪ينِ",
+          "okunus": "Era'eytellezî yükezzibü biddîn",
+          "anlam": "Hesap ve ceza gününü yalanlayanı gördün mü?"
+        },
+        {
+          "no": 2,
+          "arapca": "فَذٰلِكَ الَّذ۪ي يَدُعُّ الْيَت۪يمَ",
+          "okunus": "Fezâlikellezî yedü''ul yetîm",
+          "anlam": "İşte o, yetimi itip kakan,"
+        },
+        {
+          "no": 3,
+          "arapca": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْك۪ينِ",
+          "okunus": "Ve lâ yehuddu alâ ta'âmil miskîn",
+          "anlam": "Yoksulu doyurmaya teşvik etmeyen kimsedir."
+        },
+        {
+          "no": 4,
+          "arapca": "فَوَيْلٌ لِلْمُصَلّ۪ينَ",
+          "okunus": "Feveylün lil-musallîn",
+          "anlam": "Yazıklar olsun o namaz kılanlara ki,"
+        },
+        {
+          "no": 5,
+          "arapca": "اَلَّذ۪ينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ",
+          "okunus": "Ellezîne hüm an salâtihim sâhûn",
+          "anlam": "Onlar namazlarını ciddiye almazlar (gaflet içindedirler);"
+        },
+        {
+          "no": 6,
+          "arapca": "اَلَّذ۪ينَ هُمْ يُرَآؤُ۫نَ",
+          "okunus": "Ellezîne hüm yürâûn",
+          "anlam": "Onlar (namazlarıyla) gösteriş yaparlar;"
+        },
+        {
+          "no": 7,
+          "arapca": "وَيَمْنَعُونَ الْمَاعُونَ",
+          "okunus": "Ve yemne'ûnel mâ'ûn.",
+          "anlam": "Ufacık bir yardımı (komşuluk eşyasını) bile esirgerler."
+        }
+      ]
+    },
+    {
+      "sira": 6,
+      "kategori": "sure",
+      "slug": "kevser-suresi",
+      "mushaf_no": 108,
+      "donem": "Mekkî",
+      "ad": "Kevser Suresi",
+      "kullanim_yeri": "Kur'an-ı Kerim'in en kısa suresidir; namazda kolay ezberlenen zamm-ı surelerin başında gelir.",
+      "ayet_veya_cumle_sayisi": 3,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اِنَّآ اَعْطَيْنَاكَ الْكَوْثَرَ",
+          "okunus": "İnnâ a'taynâkel kevser",
+          "anlam": "Şüphesiz biz sana Kevser'i (bol nimeti) verdik."
+        },
+        {
+          "no": 2,
+          "arapca": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+          "okunus": "Fesalli lirabbike venhar",
+          "anlam": "O hâlde Rabbin için namaz kıl ve kurban kes."
+        },
+        {
+          "no": 3,
+          "arapca": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ",
+          "okunus": "İnne şâni'eke hüvel ebter.",
+          "anlam": "Doğrusu sana buğzeden, soyu kesik olanın ta kendisidir."
+        }
+      ]
+    },
+    {
+      "sira": 7,
+      "kategori": "sure",
+      "slug": "kafirun-suresi",
+      "mushaf_no": 109,
+      "donem": "Mekkî",
+      "ad": "Kâfirûn Suresi",
+      "kullanim_yeri": "Sabah ve akşam namazlarının sünnetlerinde ilk rekâtta okunması sünnettir.",
+      "ayet_veya_cumle_sayisi": 6,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "قُلْ يَآ اَيُّهَا الْكَافِرُونَ",
+          "okunus": "Kul yâ eyyühel kâfirûn",
+          "anlam": "De ki: Ey inkârcılar!"
+        },
+        {
+          "no": 2,
+          "arapca": "لَآ اَعْبُدُ مَا تَعْبُدُونَ",
+          "okunus": "Lâ a'büdü mâ ta'büdûn",
+          "anlam": "Ben sizin kulluk ettiklerinize kulluk etmem."
+        },
+        {
+          "no": 3,
+          "arapca": "وَلَآ اَنْتُمْ عَابِدُونَ مَآ اَعْبُدُ",
+          "okunus": "Ve lâ entüm âbidûne mâ a'büd",
+          "anlam": "Siz de benim kulluk ettiğime kulluk edecek değilsiniz."
+        },
+        {
+          "no": 4,
+          "arapca": "وَلَآ اَنَا۠ عَابِدٌ مَا عَبَدْتُمْ",
+          "okunus": "Ve lâ ene âbidün mâ abedtüm",
+          "anlam": "Ben sizin kulluk ettiklerinize kulluk edecek değilim."
+        },
+        {
+          "no": 5,
+          "arapca": "وَلَآ اَنْتُمْ عَابِدُونَ مَآ اَعْبُدُ",
+          "okunus": "Ve lâ entüm âbidûne mâ a'büd",
+          "anlam": "Siz de benim kulluk ettiğime kulluk etmezsiniz."
+        },
+        {
+          "no": 6,
+          "arapca": "لَكُمْ د۪ينُكُمْ وَلِيَ د۪ينِ",
+          "okunus": "Leküm dînüküm veliye dîn.",
+          "anlam": "Sizin dininiz size, benim dinim banadır."
+        }
+      ]
+    },
+    {
+      "sira": 8,
+      "kategori": "sure",
+      "slug": "nasr-suresi",
+      "mushaf_no": 110,
+      "donem": "Medenî",
+      "ad": "Nasr Suresi",
+      "kullanim_yeri": "Namazda zamm-ı sure olarak okunur; Kâfirûn suresinden sonra, Tebbet suresinden önce gelir.",
+      "ayet_veya_cumle_sayisi": 3,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اِذَا جَآءَ نَصْرُ اللّٰهِ وَالْفَتْحُ",
+          "okunus": "İzâ câe nasrullâhi velfeth",
+          "anlam": "Allah'ın yardımı ve fetih geldiğinde,"
+        },
+        {
+          "no": 2,
+          "arapca": "وَرَاَيْتَ النَّاسَ يَدْخُلُونَ ف۪ي د۪ينِ اللّٰهِ اَفْوَاجًا",
+          "okunus": "Ve ra'eyten-nâse yedhulûne fî dînillâhi efvâcâ",
+          "anlam": "Ve insanların bölük bölük Allah'ın dinine girdiğini gördüğünde,"
+        },
+        {
+          "no": 3,
+          "arapca": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ اِنَّهُ كَانَ تَوَّابًا",
+          "okunus": "Fesebbih bihamdi rabbike vestağfirh, innehû kâne tevvâbâ.",
+          "anlam": "Rabbini hamd ile tesbih et ve O'ndan bağışlanma dile. Şüphesiz O, tövbeleri çok kabul edendir."
+        }
+      ]
+    },
+    {
+      "sira": 9,
+      "kategori": "sure",
+      "slug": "tebbet-suresi",
+      "mushaf_no": 111,
+      "donem": "Mekkî",
+      "ad": "Tebbet (Mesed) Suresi",
+      "kullanim_yeri": "Namazda zamm-ı sure olarak okunur; Nasr suresinden sonra, İhlâs suresinden önce gelir.",
+      "ayet_veya_cumle_sayisi": 5,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "تَبَّتْ يَدَآ اَب۪ي لَهَبٍ وَتَبَّ",
+          "okunus": "Tebbet yedâ ebî lehebin ve tebb",
+          "anlam": "Ebû Leheb'in iki eli kurusun! Kurudu da."
+        },
+        {
+          "no": 2,
+          "arapca": "مَآ اَغْنٰى عَنْهُ مَالُهُ وَمَا كَسَبَ",
+          "okunus": "Mâ ağnâ anhü mâlühû ve mâ keseb",
+          "anlam": "Malı ve kazandıkları ona fayda vermedi."
+        },
+        {
+          "no": 3,
+          "arapca": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍ",
+          "okunus": "Seyaslâ nâran zâte leheb",
+          "anlam": "O, alevli bir ateşe girecektir;"
+        },
+        {
+          "no": 4,
+          "arapca": "وَامْرَاَتُهُ حَمَّالَةَ الْحَطَبِ",
+          "okunus": "Vemra'etühû hammâletel hatab",
+          "anlam": "Odun taşıyıcı olarak karısı da."
+        },
+        {
+          "no": 5,
+          "arapca": "ف۪ي ج۪يدِهَا حَبْلٌ مِنْ مَسَدٍ",
+          "okunus": "Fî cîdihâ hablün min mesed.",
+          "anlam": "Boynunda bükülmüş hurma lifinden bir ip olduğu hâlde."
+        }
+      ]
+    },
+    {
+      "sira": 10,
+      "kategori": "sure",
+      "slug": "ihlas-suresi",
+      "mushaf_no": 112,
+      "donem": "Mekkî",
+      "ad": "İhlâs Suresi",
+      "kullanim_yeri": "Tevhid akidesini özetleyen suredir; namazların ikinci rekâtlarında ve vitir namazının 3. rekâtında sıkça okunur.",
+      "ayet_veya_cumle_sayisi": 4,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "قُلْ هُوَ اللّٰهُ اَحَدٌ",
+          "okunus": "Kul hüvallâhü ehad",
+          "anlam": "De ki: O, Allah'tır, bir tektir."
+        },
+        {
+          "no": 2,
+          "arapca": "اَللّٰهُ الصَّمَدُ",
+          "okunus": "Allâhüssamed",
+          "anlam": "Allah Samed'dir (Her şey O'na muhtaçtır; O, hiçbir şeye muhtaç değildir)."
+        },
+        {
+          "no": 3,
+          "arapca": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "okunus": "Lem yelid ve lem yûled",
+          "anlam": "O'ndan çocuk olmamıştır (Kimsenin babası değildir); kendisi de doğmamıştır."
+        },
+        {
+          "no": 4,
+          "arapca": "وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ",
+          "okunus": "Ve lem yekün lehû küfüven ehad.",
+          "anlam": "Hiçbir şey O'na denk ve benzer değildir."
+        }
+      ]
+    },
+    {
+      "sira": 11,
+      "kategori": "sure",
+      "slug": "felak-suresi",
+      "mushaf_no": 113,
+      "donem": "Mekkî",
+      "ad": "Felak Suresi",
+      "kullanim_yeri": "Muavvizeteyn (iki koruyucu sure) ilkidir; namazda ve yatmadan önce korunma duası olarak okunur.",
+      "ayet_veya_cumle_sayisi": 5,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "قُلْ اَعُوذُ بِرَبِّ الْفَلَقِ",
+          "okunus": "Kul e'ûzü birabbil felak",
+          "anlam": "De ki: Sabahın Rabbine sığınırım;"
+        },
+        {
+          "no": 2,
+          "arapca": "مِنْ شَرِّ مَا خَلَقَ",
+          "okunus": "Min şerri mâ halak",
+          "anlam": "Yarattığı şeylerin şerrinden,"
+        },
+        {
+          "no": 3,
+          "arapca": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَ",
+          "okunus": "Ve min şerri gâsikın izâ vekab",
+          "anlam": "Karanlığı çöktüğü zaman gecenin şerrinden,"
+        },
+        {
+          "no": 4,
+          "arapca": "وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ",
+          "okunus": "Ve min şerrin-neffâsâti fil ukad",
+          "anlam": "Düğümlere üfleyen büyücülerin şerrinden,"
+        },
+        {
+          "no": 5,
+          "arapca": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ",
+          "okunus": "Ve min şerri hâsidin izâ hased.",
+          "anlam": "Ve kıskandığı vakit kıskanç kişinin şerrinden."
+        }
+      ]
+    },
+    {
+      "sira": 12,
+      "kategori": "sure",
+      "slug": "nas-suresi",
+      "mushaf_no": 114,
+      "donem": "Mekkî",
+      "ad": "Nâs Suresi",
+      "kullanim_yeri": "Kur'an-ı Kerim'in son (114.) suresidir; namazların son rekâtında ve Felak suresinin ardından okunur.",
+      "ayet_veya_cumle_sayisi": 6,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "قُلْ اَعُوذُ بِرَبِّ النَّاسِ",
+          "okunus": "Kul e'ûzü birabbin-nâs",
+          "anlam": "De ki: İnsanların Rabbine sığınırım;"
+        },
+        {
+          "no": 2,
+          "arapca": "مَلِكِ النَّاسِ",
+          "okunus": "Melikin-nâs",
+          "anlam": "İnsanların Melikine (mutlak hükümdarına),"
+        },
+        {
+          "no": 3,
+          "arapca": "اِلٰهِ النَّاسِ",
+          "okunus": "İlâhin-nâs",
+          "anlam": "İnsanların İlâhına;"
+        },
+        {
+          "no": 4,
+          "arapca": "مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
+          "okunus": "Min şerril vesvâsil hannâs",
+          "anlam": "Sinsi vesvesecinin şerrinden,"
+        },
+        {
+          "no": 5,
+          "arapca": "اَلَّذ۪ي يُوَسْوِسُ ف۪ي صُدُورِ النَّاسِ",
+          "okunus": "Ellezî yüvesvisü fî sudûrin-nâs",
+          "anlam": "O ki insanların göğüslerine (kalplerine) vesvese verir;"
+        },
+        {
+          "no": 6,
+          "arapca": "مِنَ الْجِنَّةِ وَالنَّاسِ",
+          "okunus": "Minel cinneti vennâs.",
+          "anlam": "Gerek cinlerden, gerek insanlardan."
+        }
+      ]
+    },
+    {
+      "sira": 13,
+      "kategori": "dua",
+      "slug": "ettehiyyatu",
+      "ad": "Ettehiyyâtü (Tahiyyat) Duası",
+      "kullanim_yeri": "Bütün namazların ilk ve son oturuşlarında (ka'de) okunması vacip (Şâfiî'de son oturuşta farz) olan duadır.",
+      "ayet_veya_cumle_sayisi": 5,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
+          "okunus": "Ettehiyyâtü lillâhi vessalevâtü vettayyibât",
+          "anlam": "Dil ile, beden ve mal ile yapılan bütün ibadetler Allah'a dır."
+        },
+        {
+          "no": 2,
+          "arapca": "اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ",
+          "okunus": "Esselâmü aleyke eyyühen-nebiyyü ve rahmetullâhi ve berekâtüh",
+          "anlam": "Ey Peygamber! Allah'ın selâmı, rahmet ve bereketleri senin üzerine olsun."
+        },
+        {
+          "no": 3,
+          "arapca": "اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ",
+          "okunus": "Esselâmü aleynâ ve alâ ibâdillâhis-sâlihîn",
+          "anlam": "Selâm bizim üzerimize ve Allah'ın bütün salih kullarının üzerine olsun."
+        },
+        {
+          "no": 4,
+          "arapca": "اَشْهَدُ اَنْ لَآ اِلٰهَ اِلَّا اللّٰهُ",
+          "okunus": "Eşhedü en lâ ilâhe illallâh",
+          "anlam": "Şahitlik ederim ki Allah'tan başka ilâh yoktur."
+        },
+        {
+          "no": 5,
+          "arapca": "وَاَشْهَدُ اَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+          "okunus": "Ve eşhedü enne Muhammeden abdühû ve rasûlüh.",
+          "anlam": "Ve yine şahitlik ederim ki Muhammed, O'nun kulu ve elçisidir."
+        }
+      ]
+    },
+    {
+      "sira": 14,
+      "kategori": "dua",
+      "slug": "allahumme-salli",
+      "ad": "Allahümme Salli Duası",
+      "kullanim_yeri": "Tüm namazların son oturuşunda Ettehiyyâtü'den sonra, ikindi/yatsı ilk sünnetlerinin ilk oturuşunda ve cenaze namazında 2. tekbirden sonra okunur.",
+      "ayet_veya_cumle_sayisi": 2,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰٓى اٰلِ مُحَمَّدٍ",
+          "okunus": "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed",
+          "anlam": "Allah'ım! Muhammed'e ve Muhammed'in ümmetine rahmet eyle; şerefini yücelt."
+        },
+        {
+          "no": 2,
+          "arapca": "كَمَا صَلَّيْتَ عَلٰٓى اِبْرٰه۪يمَ وَعَلٰٓى اٰلِ اِبْرٰه۪يمَ اِنَّكَ حَم۪يدٌ مَج۪يدٌ",
+          "okunus": "Kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd.",
+          "anlam": "İbrahim'e ve İbrahim'in ailesine rahmet ettiğin gibi. Şüphesiz Sen övgüye layık ve şanı yüce olansın."
+        }
+      ]
+    },
+    {
+      "sira": 15,
+      "kategori": "dua",
+      "slug": "allahumme-barik",
+      "ad": "Allahümme Bârik Duası",
+      "kullanim_yeri": "Namazların son oturuşunda ve cenaze namazında Allahümme Salli duasının hemen ardından okunur.",
+      "ayet_veya_cumle_sayisi": 2,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰٓى اٰلِ مُحَمَّدٍ",
+          "okunus": "Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed",
+          "anlam": "Allah'ım! Muhammed'e ve Muhammed'in ümmetine hayır ve bereket ver."
+        },
+        {
+          "no": 2,
+          "arapca": "كَمَا بَارَكْتَ عَلٰٓى اِبْرٰه۪يمَ وَعَلٰٓى اٰلِ اِبْرٰه۪يمَ اِنَّكَ حَم۪يدٌ مَج۪يدٌ",
+          "okunus": "Kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm, inneke hamîdün mecîd.",
+          "anlam": "İbrahim'e ve İbrahim'in ailesine bereket verdiğin gibi. Şüphesiz Sen övgüye layık ve şanı yüce olansın."
+        }
+      ]
+    },
+    {
+      "sira": 16,
+      "kategori": "dua",
+      "slug": "rabbena-atina-rabbenagfirli",
+      "ad": "Rabbenâ Âtinâ ve Rabbenâğfirlî Duaları",
+      "kullanim_yeri": "Namazların son oturuşunda Salli-Bârik dualarından sonra, selâm vermeden hemen önce okunur (Bakara 201 ve İbrâhîm 41).",
+      "ayet_veya_cumle_sayisi": 2,
+      "rehber_url": "https://kutsalrehber.com/namaz-rehberi/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "رَبَّنَآ اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+          "okunus": "Rabbenâ âtinâ fiddünyâ haseneten ve fil âhirati haseneten ve kınâ azâbennâr",
+          "anlam": "Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru."
+        },
+        {
+          "no": 2,
+          "arapca": "رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ",
+          "okunus": "Rabbenağfirlî ve li-vâlideyye ve lil-mü'minîne yevme yekûmül hisâb.",
+          "anlam": "Rabbimiz! Hesap kurulacağı gün beni, anamı-babamı ve bütün müminleri bağışla."
+        }
+      ]
+    },
+    {
+      "sira": 17,
+      "kategori": "dua",
+      "slug": "kunut-dualari",
+      "ad": "Kunut Duaları (1 ve 2)",
+      "kullanim_yeri": "Hanefî mezhebinde vitir namazının 3. rekâtında zamm-ı sureden sonra tekbir alınarak okunur; Şâfiî mezhebinde sabah namazının 2. rekâtında rükûdan kalkınca Kunut okunur.",
+      "ayet_veya_cumle_sayisi": 4,
+      "rehber_url": "https://kutsalrehber.com/vitir-namazi-nasil-kilinir/",
+      "satirlar": [
+        {
+          "no": 1,
+          "arapca": "اَللّٰهُمَّ اِنَّا نَسْتَع۪ينُكَ وَنَسْتَغْفِرُكَ وَنَسْتَهْد۪يكَ وَنُؤْمِنُ بِكَ وَنَتُوبُ اِلَيْكَ",
+          "okunus": "Allâhümme innâ neste'înüke ve nestağfirüke ve nestehdîk, ve nü'minü bike ve netûbü ileyk",
+          "anlam": "Allah'ım! Senden yardım isteriz, günahlarımızı bağışlamanı isteriz, razı olduğun şeylere hidayet etmeni isteriz. Sana inanır ve sana tövbe ederiz."
+        },
+        {
+          "no": 2,
+          "arapca": "وَنَتَوَكَّلُ عَلَيْكَ وَنُثْن۪ي عَلَيْكَ الْخَيْرَ كُلَّهُ نَشْكُرُكَ وَلَا نَكْفُرُكَ وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ",
+          "okunus": "Ve netevekkelü aleyk, ve nüsnî aleykel hayra küllehû neşkürüke ve lâ nekfürük, ve nahle'u ve netrükü men yefcürük",
+          "anlam": "Sana güveniriz. Bize verdiğin bütün nimetleri bilerek seni hayır ile överiz. Sana şükrederiz, nankörlük etmeyiz; sana isyan edenleri bırakırız."
+        },
+        {
+          "no": 3,
+          "arapca": "اَللّٰهُمَّ اِيَّاكَ نَعْبُدُ وَلَكَ نُصَلّ۪ي وَنَسْجُدُ وَاِلَيْكَ نَسْعٰى وَنَحْفِدُ",
+          "okunus": "Allâhümme iyyâke na'büdü ve leke nusallî ve nescüd, ve ileyke nes'â ve nahfid",
+          "anlam": "Allah'ım! Biz yalnız sana kulluk ederiz. Namazı yalnız senin için kılar ve sana secde ederiz. Yalnız sana koşarız."
+        },
+        {
+          "no": 4,
+          "arapca": "نَرْجُو رَحْمَتَكَ وَنَخْشٰى عَذَابَكَ اِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+          "okunus": "Nercû rahmeteke ve nahşâ azâbek, inne azâbeke bilküffâri mülhık.",
+          "anlam": "İbadetlerini sevinçle yapar, rahmetini umar ve azabından korkarız. Şüphesiz senin azabın kâfirlere ulaşır."
+        }
+      ]
+    }
+  ]
+}

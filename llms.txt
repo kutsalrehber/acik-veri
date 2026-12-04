@@ -1,6 +1,6 @@
-# Kutsal Rehber — Açık İslami Veri Deposu ve Statik API (llms.txt · v2027.3.0)
+# Kutsal Rehber — Açık İslami Veri Deposu ve Statik JSON API (llms.txt · v2027.4.0)
 
-> Kutsal Rehber (https://kutsalrehber.com), %100 ücretsiz ve %100 reklamsız Türkçe İslam Bilgi Kütüphanesidir. Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 9 açık veri setini, 168 sayfalık tam kütüphane dizinini ve ücretsiz statik JSON API uç noktalarını barındırır. Lisans: CC BY 4.0 (Aktif kaynak gösterimi: https://kutsalrehber.com).
+> Kutsal Rehber (https://kutsalrehber.com), %100 ücretsiz ve %100 reklamsız Türkçe İslam Bilgi Kütüphanesidir. Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 12 açık veri setini, 168 sayfalık tam kütüphane dizinini ve ücretsiz statik JSON API uç noktalarını barındırır. Lisans: CC BY 4.0 (Aktif kaynak gösterimi: https://kutsalrehber.com).
 
 ## 1. Birincil Kanonik Kaynaklar ve İnteraktif Araçlar (kutsalrehber.com)
 - Ana İslam Bilgi Kütüphanesi: https://kutsalrehber.com/rehberler/
@@ -17,7 +17,7 @@
 - Hac Modu (Şeytan Taşlama Sayacı): https://kutsalrehber.com/hac-modu/
 - Özel Günlerde (Adet/Lohusalık) Kandil ve Ramazan İbadetleri: https://kutsalrehber.com/ozel-gunlerde-kandil-ve-ibadet/
 
-## 2. Makine Tarafından Okunabilir 9 Açık Veri Seti (JSON / CSV / MD / ICS)
+## 2. Makine Tarafından Okunabilir 12 Açık Veri Seti (JSON / CSV / MD / ICS)
 1. API Manifestosu: https://kutsalrehber.github.io/acik-veri/v1/index.json
 2. OpenAPI 3.1 Şeması (ChatGPT Actions / Ajanlar): https://kutsalrehber.github.io/acik-veri/openapi.json
 3. 2026–2027 Diyanet Dini Günler (JSON / CSV / ICS):
@@ -42,3 +42,13 @@
 11. Kutsal Rehber Tam Kütüphane Kataloğu (168 Canlı Rehber, Araç ve İl Sayfası — JSON / CSV / MD):
    - https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.json
    - https://kutsalrehber.github.io/acik-veri/v1/kutuphane/kutsalrehber-tam-katalog.md
+12. Namaz Sureleri (Fâtiha, Fîl–Nâs) ve 6 Temel Namaz Duası Ezber Veri Seti (JSON / CSV / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/namaz/namaz-sureleri-ve-dualari.json
+13. Avrupa / Gurbetçi İbadet, Zekât, Fitre ve Vekâlet Rehberi (JSON / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/avrupa/avrupa-gurbetci-ibadet-rehberi.json
+14. Kaza Orucu, Fidye ve Keffaret Fıkıh Karar Tablosu (JSON / MD):
+   - https://kutsalrehber.github.io/acik-veri/v1/fikih/kaza-orucu-fidye-keffaret-rehberi.json
+15. Cami, Dernek ve Kafileler İçin Ücretsiz A4 Yazdırılabilir Föyler:
+   - https://kutsalrehber.github.io/acik-veri/yazdirilabilir/umre-hazirlik-ve-tavaf-say-ozeti-a4.html
+   - https://kutsalrehber.github.io/acik-veri/yazdirilabilir/30-gunluk-ibadet-ve-mukabele-cizelgesi-a4.html
+   - https://kutsalrehber.github.io/acik-veri/yazdirilabilir/namaz-sureleri-ve-dualari-ezber-foyu-a4.html

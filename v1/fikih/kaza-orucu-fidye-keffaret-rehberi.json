@@ -1,0 +1,44 @@
+{
+  "dataset": "Kutsal Rehber — Kaza Orucu, Fidye ve Keffaret Fıkıh Karar Tablosu",
+  "version": "2027.4.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/orucu-bozan-durumlar/)",
+  "source_authority": "Din İşleri Yüksek Kurulu Oruç Fetvaları",
+  "durumlar": [
+    {
+      "id": "gecici-hastalik-yolculuk",
+      "durum": "Geçici hastalık, yolculuk (seferîlik), hamilelik, emzirme veya özel hâl (hayız/lohusalık) nedeniyle tutulamayan Ramazan oruçları",
+      "gereken_hukum": "Yalnızca KAZA (gününe gün oruç)",
+      "fidye_gecerli_mi": false,
+      "aciklama": "İyileşme imkânı olan hastalıklarda veya geçici mazeretlerde para (fidye) vererek oruç borcu düşmez; mazeret kalktığında tutulamayan gün sayısınca kaza orucu tutulması farzdır."
+    },
+    {
+      "id": "kronik-hastalik-yaslilik",
+      "durum": "İyileşme ümidi olmayan kronik hastalık (uzman hekim tespitiyle) veya oruç tutmaya güç yetiremeyen ileri yaşlılık",
+      "gereken_hukum": "Her gün için 1 FİDYE (1 fitre tutarı)",
+      "fidye_gecerli_mi": true,
+      "aciklama": "Yılın hiçbir mevsiminde oruç tutamayacak derecede yaşlı veya sürekli ilaç/beslenme gerektiren kronik hastalar tutamadıkları her Ramazan günü için bir fakiri doyuracak miktarda (1 fitre bedeli) fidye verirler. Maddi gücü yoksa istiğfar eder, borçlu olmaz."
+    },
+    {
+      "id": "diger-ramazana-geciktirme",
+      "durum": "Mazeretsiz olarak kaza orucunu bir sonraki Ramazan ayına kadar geciktirmek",
+      "gereken_hukum": "Hanefî: Yalnız Kaza · Şâfiî: Kaza + Geciken Her Gün İçin 1 Müd Fidye",
+      "fidye_gecerli_mi": false,
+      "aciklama": "Hanefî mezhebine göre kaza orucu vakit darlığı olmaksızın tutulabilir, geciktirildiği için ayrıca fidye gerekmez. Şâfiî mezhebine göre ise geçerli bir mazeret olmadan ertesi Ramazan girinceye kadar kaza edilmezse kaza orucunun yanında her gün için 1 fidye (1 müd gıda bedeli) gerekir."
+    },
+    {
+      "id": "kasten-oruc-bozma",
+      "durum": "Başlanmış Ramazan orucunu hiçbir meşru mazeret yokken bilerek ve isteyerek yeme-içme veya cinsel ilişki ile bozmak",
+      "gereken_hukum": "1 Gün Kaza + 60 Gün Aralıksız KEFFARET Orucu (Şâfiî'de yalnız cinsel ilişkide keffaret, yeme-içmede kaza + tövbe)",
+      "fidye_gecerli_mi": false,
+      "aciklama": "Ramazan ayının hürmetini mazeretsiz bozmak büyük günahtır; tövbe ile birlikte Hanefî'de peş peşe 60 gün keffaret + bozulan günün kazası gerekir. Unutarak yiyip içmek ise hiçbir mezhepte orucu bozmaz."
+    },
+    {
+      "id": "fidye-kimlere-verilir",
+      "durum": "Oruç fidyesi ve fitre kimlere verilebilir, kimlere verilemez?",
+      "gereken_hukum": "Zekât alabilen fakirlere verilir; Usûl, Fürû ve Eşe VERİLMEZ",
+      "fidye_gecerli_mi": true,
+      "aciklama": "Fidye; kişinin anne, baba, dede, ninesine (usûl), çocuklarına ve torunlarına (fürû) ve eşine verilemez. Fakir olan kardeş, yeğen, teyze, hala, amca, dayı, gelin, damat veya ihtiyaç sahibi öğrencilere topluca ya da ayrı ayrı verilebilir."
+    }
+  ]
+}

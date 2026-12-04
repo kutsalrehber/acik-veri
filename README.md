@@ -1,4 +1,4 @@
-# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.3`)
+# 🕌 Kutsal Rehber — Açık İslami Veri Setleri ve Statik JSON API (`v2027.4`)
 
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-244c40.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Ana Kütüphane](https://img.shields.io/badge/Web-kutsalrehber.com-92743d.svg)](https://kutsalrehber.com/)
@@ -10,7 +10,7 @@ Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TD
 
 ---
 
-## 📦 Veri Setleri Kataloğu
+## 📦 Veri Setleri Kataloğu (12 Doğrulanmış Veri Seti)
 
 | Veri Seti | Kayıt Sayısı | Formatlar | İnteraktif Araç & Kanonik Kaynak |
 | :--- | :--- | :--- | :--- |
@@ -23,51 +23,34 @@ Bu depo; T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TD
 | **7. Beş Vakit, Cuma, Teravih & Bayram Namazı Rekâtları** | 8 namaz tablosu (40 rekât) | [JSON](./v1/namaz/bes-vakit-namaz-rekat-tablosu.json) · [CSV](./v1/namaz/bes-vakit-namaz-rekat-tablosu.csv) · [MD](./v1/namaz/bes-vakit-namaz-rekat-tablosu.md) | [Namaz Kaç Rekât?](https://kutsalrehber.com/namaz-kac-rekat/) · [Namaz Rehberi](https://kutsalrehber.com/namaz-rehberi/) |
 | **8. Hac ve Umre Rükünleri, Mîkat & Şeytan Taşlama** | 6 mîkat + 4 adım + 4 cemre | [JSON](./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.json) · [MD](./v1/hac-umre/umre-ve-hac-rehberi-veri-seti.md) | [Umre Sayacı](https://kutsalrehber.com/tavaf-say-sayaci/) · [Hac Modu](https://kutsalrehber.com/hac-modu/) |
 | **9. Kutsal Rehber Tam Kütüphane Kataloğu (Tüm Site)** | **168 sayfa & rehber** | [JSON](./v1/kutuphane/kutsalrehber-tam-katalog.json) · [CSV](./v1/kutuphane/kutsalrehber-tam-katalog.csv) · [MD](./v1/kutuphane/kutsalrehber-tam-katalog.md) | [Tüm Rehberler Dizini](https://kutsalrehber.com/rehberler/) |
+| **10. Namaz Sureleri (Fâtiha, Fîl–Nâs) ve Namaz Duaları** | **17 sure & dua** (satır satır) | [JSON](./v1/namaz/namaz-sureleri-ve-dualari.json) · [CSV](./v1/namaz/namaz-sureleri-ve-dualari.csv) · [MD](./v1/namaz/namaz-sureleri-ve-dualari.md) | [A4 Ezber Föyü](https://kutsalrehber.github.io/acik-veri/yazdirilabilir/namaz-sureleri-ve-dualari-ezber-foyu-a4.html) · [Namaz Rehberi](https://kutsalrehber.com/namaz-rehberi/) |
+| **11. Avrupa / Gurbetçi İbadet, Zekât & Fitre Rehberi** | 7 ülke (`€ / CHF / £`) + 5 fıkıh kuralı | [JSON](./v1/avrupa/avrupa-gurbetci-ibadet-rehberi.json) · [MD](./v1/avrupa/avrupa-gurbetci-ibadet-rehberi.md) | [Euro/TL Altın Zekâtı Aracı](https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici) |
+| **12. Kaza Orucu, Fidye ve Keffaret Karar Tablosu** | 5 temel fıkhî hüküm | [JSON](./v1/fikih/kaza-orucu-fidye-keffaret-rehberi.json) · [MD](./v1/fikih/kaza-orucu-fidye-keffaret-rehberi.md) | [Oruç Karar Motoru](https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru) |
 
 ---
 
-## 🗓️ 2026–2027 Özet Dini Günler Tablosu (Diyanet)
-
-| Dini Gün | Miladi Tarih | Hicri Tarih | İdrak Zamanı | Rehber |
-| :--- | :--- | :--- | :--- | :--- |
-| **Regaib Kandili & Üç Aylar** | 10 Aralık 2026 Perşembe | 1 Receb 1448 | Perşembe akşamı | [Oku](https://kutsalrehber.com/regaib-kandili/) |
-| **Miraç Kandili** | 4 Ocak 2027 Pazartesi | 26 Receb 1448 | Pazartesi akşamı | [Oku](https://kutsalrehber.com/mirac-kandili/) |
-| **Berat Kandili** | 22 Ocak 2027 Cuma | 14 Şaban 1448 | Cuma akşamı | [Oku](https://kutsalrehber.com/berat-kandili/) |
-| **Ramazan Başlangıcı** | 8 Şubat 2027 Pazartesi | 1 Ramazan 1448 | İlk sahur 7 Şubat'ı 8 Şubat'a bağlayan gece | [Oku](https://kutsalrehber.com/ramazan-rehberi/) |
-| **Kadir Gecesi** | 5 Mart 2027 Cuma | 26 Ramazan 1448 | Cuma akşamı | [Oku](https://kutsalrehber.com/kadir-gecesi/) |
-| **Ramazan Bayramı** | 9–11 Mart 2027 (Salı–Perşembe) | 1–3 Şevval 1448 | Bayram namazı 9 Mart sabahı | [Oku](https://kutsalrehber.com/ramazan-bayrami/) |
-| **Kurban Bayramı Arifesi (Arafat)** | 15 Mayıs 2027 Cumartesi | 9 Zilhicce 1448 | Gün boyu | [Oku](https://kutsalrehber.com/arafat-gunu-nedir-vakfe-ibadeti-fazileti-ve-oruc-tam-rehber/) |
-| **Kurban Bayramı** | 16–19 Mayıs 2027 (Pazar–Çarşamba) | 10–13 Zilhicce 1448 | Bayram namazı 16 Mayıs sabahı | [Oku](https://kutsalrehber.com/kurban-nedir-kurban-kesimi-sartlari-ve-kurban-bayrami-rehberi/) |
-| **Hicri Yılbaşı (1449)** | 6 Haziran 2027 Pazar | 1 Muharrem 1449 | Gün boyu | [Oku](https://kutsalrehber.com/2027-dini-gunler/) |
-| **Aşure Günü** | 15 Haziran 2027 Salı | 10 Muharrem 1449 | Gün boyu | [Oku](https://kutsalrehber.com/2027-dini-gunler/) |
-| **Mevlid Kandili** | 13 Ağustos 2027 Cuma | 11 Rebiülevvel 1449 | Cuma akşamı | [Oku](https://kutsalrehber.com/2027-dini-gunler/) |
+## 🖨️ Cami, Dernek, Kur'an Kursu ve Umre Kafileleri İçin Ücretsiz A4 Baskı Föyleri
+- 🕋 **[İlk Kez Umreye Gidenler İçin Evrak, Valiz ve 7 Şavt Özeti (A4)](https://kutsalrehber.github.io/acik-veri/yazdirilabilir/umre-hazirlik-ve-tavaf-say-ozeti-a4.html)**
+- 🌙 **[Üç Aylar & Ramazan 30 Günlük İbadet ve Mukabele Çizelgesi (A4)](https://kutsalrehber.github.io/acik-veri/yazdirilabilir/30-gunluk-ibadet-ve-mukabele-cizelgesi-a4.html)**
+- 📖 **[Namaz Duaları ve Kısa Sureler Okunuş/Meal Ezber Föyü (A4)](https://kutsalrehber.github.io/acik-veri/yazdirilabilir/namaz-sureleri-ve-dualari-ezber-foyu-a4.html)**
 
 ---
 
-## ⚡ Ücretsiz Statik JSON API & Widget Kullanımı
+## ⚡ Ücretsiz Statik JSON API & 3 Gömülebilir Widget
 
-Sunucu anahtarı (API Key) gerektirmez; hem **GitHub Pages** hem **jsDelivr Global Edge CDN** üzerinden CORS açık olarak çağrılabilir:
-
-```javascript
-// İstanbul 2027 Ramazan İmsakiyesi (29 gün + ilçe farkları)
-const res = await fetch("https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/v1/imsakiye/2027/iller/istanbul.json");
-const data = await res.json();
-console.log(data.ozet);
-```
-
-### Cami, Dernek ve Blog Siteleri İçin Tek Satırlık Ücretsiz Widget
 ```html
+<!-- 1. Sıradaki Mübarek Gün & Kandil Kartı -->
 <div id="kutsalrehber-dini-gun-widget"></div>
 <script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/siradaki-dini-gun-widget.js" defer></script>
 
-<!-- 81 İl 2027 Ramazan İmsakiyesi Kartı (data-il="ankara", "izmir", "bursa" vb. değiştirilebilir) -->
+<!-- 2. 81 İl Seçilebilir 2027 Ramazan İmsakiyesi Kartı -->
 <div id="kutsalrehber-imsakiye-widget" data-il="istanbul"></div>
 <script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/imsakiye-2027-il-widget.js" defer></script>
-```
 
-### ChatGPT (Custom GPT) ve Yapay Zekâ Ajanları (OpenAPI 3.1 & `llms.txt`)
-- **OpenAPI 3.1 Şeması:** [`openapi.json`](./openapi.json) dosyasını doğrudan ChatGPT *Actions* veya ajan araçlarınıza bağlayabilirsiniz.
-- **LLM Dizin Haritası:** [`https://kutsalrehber.com/llms.txt`](https://kutsalrehber.com/llms.txt)
+<!-- 3. Dokun & Ezberle: 17 Namaz Suresi ve Duası Kartı -->
+<div id="kutsalrehber-sure-ezber-widget"></div>
+<script src="https://cdn.jsdelivr.net/gh/kutsalrehber/acik-veri@main/widgets/gunun-namaz-suresi-ezber-widget.js" defer></script>
+```
 
 ---
 
@@ -77,4 +60,4 @@ Bu veri setleri **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**
 
 ---
 
-*English Summary: 9 verified Turkish Islamic open datasets (2026–2027 Diyanet Hijri/Gregorian religious calendar, 2027 81-province Ramadan timetable with 2,349 daily rows, 38 medical/daily fasting fiqh rulings, 24K/22K/18K/14K gold zakat constants, Hanafi/Shafi'i comparison matrix, 99 Names of Allah, 5 daily prayers rak'ah table, Hajj/Umrah miqat & jamarat dataset, and complete 168-page library catalog) + 2 embeddable JS widgets curated by [Kutsal Rehber](https://kutsalrehber.com/). Licensed under CC BY 4.0.*
+*English Summary: 12 verified Turkish Islamic open datasets (2026–2027 Diyanet Hijri/Gregorian religious calendar, 2027 81-province Ramadan timetable with 2,349 daily rows, 38 medical/daily fasting fiqh rulings, 24K/22K/18K/14K gold zakat constants, Hanafi/Shafi'i comparison matrix, 99 Names of Allah, 5 daily prayers rak'ah table, Hajj/Umrah miqat & jamarat dataset, complete 168-page library catalog, 17 prayer surahs & duas line-by-line dataset, European diaspora fiqh/zakat dataset, and Qada/Fidyah/Kaffarah rulings) + 3 embeddable JS widgets + 3 printable A4 community sheets curated by [Kutsal Rehber](https://kutsalrehber.com/). Licensed under CC BY 4.0.*

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Bu veri setlerini araştırmanızda, uygulamanızda veya yapay zekâ (LLM / RAG) sisteminizde kullanırsanız lütfen aşağıdaki şekilde Kutsal Rehber'i kaynak gösterin."
-title: "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri ve Statik JSON API (9 Veri Seti, 2026-2027)"
-version: "2027.3.0"
+title: "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri ve Statik JSON API (12 Veri Seti, 2026-2027)"
+version: "2027.4.0"
 date-released: 2026-12-04
 url: "https://kutsalrehber.com/acik-veri/"
 repository-code: "https://github.com/kutsalrehber/acik-veri"
@@ -18,5 +18,5 @@ keywords:
   - "altın zekatı nisap"
   - "hanefi safii farklari"
   - "esmaul husna"
-  - "namaz rekat tablosu"
-  - "hac ve umre mikat"
+  - "namaz sureleri ve duaları"
+  - "avrupa zekat fitre"

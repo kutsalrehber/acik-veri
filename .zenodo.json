@@ -1,6 +1,8 @@
 {
-  "title": "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri (2026-2027 Dini Günler, 81 İl 2027 Ramazan İmsakiyesi, Oruç Fıkhı, Namaz, Hac/Umre ve 168 Rehber Kataloğu)",
+  "title": "Kutsal Rehber — Doğrulanmış İslami Açık Veri Setleri (12 Veri Seti: 2026-2027 Dini Günler, 81 İl 2027 İmsakiye, Oruç & Kaza/Fidye Fıkhı, Namaz Sureleri/Duaları, Avrupa Gurbetçi Rehberi ve 168 Sayfa Katalog)",
   "upload_type": "dataset",
+  "version": "2027.4.0",
+  "publication_date": "2026-12-04",
   "license": "cc-by-4.0",
   "language": "tur",
   "creators": [
@@ -9,7 +11,7 @@
       "affiliation": "Kutsal Rehber (kutsalrehber.com)"
     }
   ],
-  "description": "T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 9 açık İslami veri seti: 2026-2027 dini günler takvimi (JSON/CSV/ICS), 81 il 2027 Ramazan imsakiyesi (2.349 satır), orucu bozan ve bozmayan 38 tıbbi/günlük durum, altın zekâtı 80,18 gr nisap ve milyem katsayıları, Hanefî-Şâfiî ibadet farkları, Esmaül Hüsna (99 isim), beş vakit namaz rekât tablosu, hac/umre mîkat ve cemre taş sayıları ile 168 sayfalık Kutsal Rehber tam kütüphane kataloğu.",
+  "description": "T.C. Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu ve TDV İslâm Ansiklopedisi kaynaklarıyla doğrulanmış 12 açık İslami veri seti: (1) 2026-2027 dini günler takvimi, (2) 81 il 2027 Ramazan imsakiyesi (2.349 satır), (3) orucu bozan/bozmayan 38 tıbbi ve günlük durum, (4) altın zekâtı 80,18 gr nisap ve milyem katsayıları, (5) Hanefî-Şâfiî ibadet farkları, (6) Esmaül Hüsna 99 isim, (7) beş vakit namaz rekât tablosu, (8) hac ve umre mîkat/cemre veri seti, (9) 168 sayfalık Kutsal Rehber tam kütüphane kataloğu, (10) Fâtiha ve Fîl-Nâs sureleri ile temel namaz duaları satır satır ezber veri seti, (11) Avrupa'da yaşayan Türkler için Euro/CHF/GBP zekât, fitre ve vekâlet fıkhı veri seti, (12) kaza orucu, fidye ve keffaret karar tablosu.",
   "keywords": [
     "islamic-open-data",
     "ramadan-2027",
@@ -17,9 +19,10 @@
     "diyanet",
     "turkish-dataset",
     "fiqh",
-    "prayer-times",
+    "prayer-surahs",
+    "european-muslims",
+    "zakat",
     "umrah",
-    "hajj",
     "asma-ul-husna"
   ],
   "related_identifiers": [

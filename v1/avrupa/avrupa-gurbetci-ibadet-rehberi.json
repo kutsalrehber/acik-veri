@@ -1,0 +1,88 @@
+{
+  "dataset": "Kutsal Rehber — Avrupa'da Yaşayan Türkler İçin Zekât, Fitre, Kurban Vekâleti ve İbadet Rehberi Veri Seti",
+  "version": "2027.4.0",
+  "license": "CC-BY-4.0",
+  "attribution_required": "Kutsal Rehber (https://kutsalrehber.com/altin-zekati/)",
+  "source_authority": "Din İşleri Yüksek Kurulu Kararları ve Avrupa Fetva Esasları",
+  "kapsanan_ulkeler": [
+    {
+      "ulke": "Almanya",
+      "para_birimi": "EUR",
+      "sembol": "€",
+      "yaygin_kurumlar": "DİTİB, IGMG, ATİB, İslam Kültür Merkezleri"
+    },
+    {
+      "ulke": "Hollanda",
+      "para_birimi": "EUR",
+      "sembol": "€",
+      "yaygin_kurumlar": "Hollanda Diyanet Vakfı (HDV), IGMG Hollanda"
+    },
+    {
+      "ulke": "Fransa",
+      "para_birimi": "EUR",
+      "sembol": "€",
+      "yaygin_kurumlar": "DİTİB Fransa, CIMG"
+    },
+    {
+      "ulke": "Belçika",
+      "para_birimi": "EUR",
+      "sembol": "€",
+      "yaygin_kurumlar": "Belçika Diyanet Vakfı (BDV), BİF"
+    },
+    {
+      "ulke": "Avusturya",
+      "para_birimi": "EUR",
+      "sembol": "€",
+      "yaygin_kurumlar": "ATİB Avusturya, AIF"
+    },
+    {
+      "ulke": "İsviçre",
+      "para_birimi": "CHF",
+      "sembol": "CHF",
+      "yaygin_kurumlar": "İsviçre Türk Diyanet Vakfı (İTDV), SİF"
+    },
+    {
+      "ulke": "Birleşik Krallık (İngiltere)",
+      "para_birimi": "GBP",
+      "sembol": "£",
+      "yaygin_kurumlar": "İngiltere Diyanet Vakfı (UKTDV)"
+    }
+  ],
+  "fikhi_kurallar": [
+    {
+      "konu": "Avrupa'da yaşayan bir kişinin fitre (fıtır sadakası) ve fidye tutarı hangi ülkeye göre hesaplanır?",
+      "hukum": "Din İşleri Yüksek Kurulu kararına göre fitre ve oruç fidyesi, kişinin BİZZAT YAŞADIĞI ÜLKENİN orta halli geçim standartlarına (bir kişinin bir günlük normal gıda giderine) göre hesaplanır. Almanya, Hollanda veya Fransa'da yaşayan bir kişi fitresini Türkiye'deki ihtiyaç sahibine gönderse bile miktarı Avrupa'daki günlük gıda ölçüsü üzerinden (Euro/CHF/GBP karşılığıyla) belirlemelidir.",
+      "hanefi_gorusu": "Fitrenin başka bir ülkedeki ihtiyaç sahibine gönderilmesi caizdir; miktar kişinin bulunduğu yerin standardına göre belirlenir.",
+      "safii_gorusu": "Fitrenin öncelikle yaşanılan beldedeki fakirlere verilmesi esastır; zaruret veya yakın akraba/ağır ihtiyaç durumunda vekâletle başka beldeye nakledilebilir.",
+      "ilgili_arac_url": "https://kutsalrehber.com/zekat-hesaplama/"
+    },
+    {
+      "konu": "Avrupa'da altın ve birikim zekâtı nisabı nasıl hesaplanır?",
+      "hukum": "Zekât nisabı dünyanın her yerinde 80,18 gram (Şâfiî'de yaklaşık 85 gram) 24 ayar saf altındır. Euro, CHF veya GBP cinsinden banka mevduatı, nakit, hisse ve altın takılar (22 ayar × 0,916, 18 ayar × 0,750, 14 ayar × 0,585) toplanır; temel borçlar düşüldükten sonra 80,18 gr saf altın değerine ulaşıp üzerinden 1 kamerî yıl (354 gün) geçtiyse %2,5 (1/40) oranında zekât verilir.",
+      "hanefi_gorusu": "Kadının günlük kullandığı altın bilezik ve kolyeler de nisap hesabına dahildir.",
+      "safii_gorusu": "İsraf sınırını aşmayan mutad kadın ziynet eşyasına zekât düşmez; yatırım/birikim altınlarına ve dövize düşer.",
+      "ilgili_arac_url": "https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici"
+    },
+    {
+      "konu": "Avrupa'dan Türkiye'ye veya mazlum coğrafyalara vekâlet yoluyla kurban kesimi caiz midir?",
+      "hukum": "Kurban ibadetinde kişi kurbanını bizzat kesebileceği gibi, vekâlet yoluyla başka bir ülkede (Türkiye'de veya ihtiyaç sahibi bölgelerde) de kestirebilir. Vacip kurban fiyatında da vekâlet verilen yerdeki gerçek kurban bedeli esas alınır.",
+      "hanefi_gorusu": "Kurban Hanefî'de mali yönü ağır basan vacip bir ibadettir; sözlü, yazılı veya dijital vekâletle başka ülkede kestirilmesi tam geçerlidir.",
+      "safii_gorusu": "Kurban müekked sünnettir; vekâlet caizdir.",
+      "ilgili_arac_url": "https://kutsalrehber.com/kurban-nedir-kurban-kesimi-sartlari-ve-kurban-bayrami-rehberi/"
+    },
+    {
+      "konu": "Kuzey Avrupa ülkelerinde (yaz aylarında yatsı vakti girmeden tan yerinin ağarması) namaz ve oruç vakitleri",
+      "hukum": "Güneşin batışı ile doğuşu arasında yatsı şafağının kaybolmadığı kuzey enlemlerinde Din İşleri Yüksek Kurulu ve Avrupa Fetva Meclisi'nin benimsediği takdir (en yakın normal bölge / orantılı süre) imsakiyeleri esas alınır; 2027 Ramazan ayı (8 Şubat – 8 Mart) kış sonuna denk geldiği için Avrupa genelinde normal astronomik vakitler rahatlıkla oluşmaktadır.",
+      "hanefi_gorusu": "Vaktin bilfiil oluşmadığı dönemlerde takdir ile vakit tayin edilip beş vakit namaz eksiksiz kılınır.",
+      "safii_gorusu": "Takdir edilen vakitlere uyulur; meşakkat halinde mukim iken cemi' ruhsatı yalnız ağır zaruretle sınırlıdır.",
+      "ilgili_arac_url": "https://kutsalrehber.com/imsakiye/"
+    },
+    {
+      "konu": "Avrupa'dan Umreye Gidiş (Çifte Vatandaşlar ve Oturum Kartı Sahipleri İçin Nusuk & Vize)",
+      "hukum": "AB vatandaşları (Almanya, Hollanda, Fransa, Belçika pasaportu) Suudi Arabistan elektronik turist/umre vizesini (e-Visa) çevrimiçi alabilir. Türkiye Cumhuriyeti pasaportuna sahip olup AB geçerli oturum izni (Aufenthaltstitel vb.) bulunanlar da şartları sağladığında e-Visa veya kapıda vize/umre vizesi imkanlarından yararlanabilir; Ravza-i Mutahhara ziyareti için Nusuk randevusu her yolcu için zorunludur.",
+      "hanefi_gorusu": "Avrupa'dan Cidde uçuşuyla doğrudan Mekke'ye geçecek yolcular uçakta Cuhfe/Râbiğ hizasından önce (veya kalkış havalimanında) ihrama girip niyet etmelidir.",
+      "safii_gorusu": "Mîkat sınırı ihramlı geçilmeli, abdest ve tavaf şartlarına riayet edilmelidir.",
+      "ilgili_arac_url": "https://kutsalrehber.com/nusuk-ravza-randevusu/"
+    }
+  ]
+}

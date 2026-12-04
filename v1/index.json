@@ -1,6 +1,6 @@
 {
   "name": "Kutsal Rehber Açık İslami Veri ve Statik JSON API",
-  "version": "2027.3.0",
+  "version": "2027.4.0",
   "updated_at": "2026-12-04",
   "license": "CC-BY-4.0",
   "homepage": "https://kutsalrehber.com/",
@@ -87,10 +87,41 @@
       "csv": "/v1/kutuphane/kutsalrehber-tam-katalog.csv",
       "markdown": "/v1/kutuphane/kutsalrehber-tam-katalog.md",
       "canonical_url": "https://kutsalrehber.com/rehberler/"
+    },
+    {
+      "id": "namaz-sureleri-ve-dualari",
+      "title": "Namaz Sureleri (Fâtiha ve Fîl–Nâs) ve 6 Temel Namaz Duası Satır Satır Ezber Veri Seti",
+      "records": 17,
+      "json": "/v1/namaz/namaz-sureleri-ve-dualari.json",
+      "csv": "/v1/namaz/namaz-sureleri-ve-dualari.csv",
+      "markdown": "/v1/namaz/namaz-sureleri-ve-dualari.md",
+      "canonical_url": "https://kutsalrehber.com/namaz-rehberi/"
+    },
+    {
+      "id": "avrupa-gurbetci-ibadet-rehberi",
+      "title": "Avrupa'da Yaşayan Türkler İçin Zekât, Fitre, Kurban Vekâleti ve İbadet Rehberi (EUR/CHF/GBP)",
+      "records": 12,
+      "json": "/v1/avrupa/avrupa-gurbetci-ibadet-rehberi.json",
+      "markdown": "/v1/avrupa/avrupa-gurbetci-ibadet-rehberi.md",
+      "canonical_url": "https://kutsalrehber.com/altin-zekati/#ayar-hesaplayici"
+    },
+    {
+      "id": "kaza-orucu-fidye-keffaret-rehberi",
+      "title": "Kaza Orucu, Fidye ve Keffaret Fıkıh Karar Tablosu (Din İşleri Yüksek Kurulu)",
+      "records": 5,
+      "json": "/v1/fikih/kaza-orucu-fidye-keffaret-rehberi.json",
+      "markdown": "/v1/fikih/kaza-orucu-fidye-keffaret-rehberi.md",
+      "canonical_url": "https://kutsalrehber.com/orucu-bozan-durumlar/#karar-motoru"
     }
   ],
   "widgets": [
     "/widgets/siradaki-dini-gun-widget.js",
-    "/widgets/imsakiye-2027-il-widget.js"
+    "/widgets/imsakiye-2027-il-widget.js",
+    "/widgets/gunun-namaz-suresi-ezber-widget.js"
+  ],
+  "printable_a4_sheets": [
+    "/yazdirilabilir/umre-hazirlik-ve-tavaf-say-ozeti-a4.html",
+    "/yazdirilabilir/30-gunluk-ibadet-ve-mukabele-cizelgesi-a4.html",
+    "/yazdirilabilir/namaz-sureleri-ve-dualari-ezber-foyu-a4.html"
   ]
 }
