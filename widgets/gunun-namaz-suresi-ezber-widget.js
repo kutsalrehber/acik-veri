@@ -30,7 +30,7 @@
         + '<select aria-label="Sure veya dua seçin" class="kr-ez-sel" style="width:100%;font-size:14px;font-weight:700;color:#244c40;background:#fff;border:1px solid #cfc6b4;border-radius:8px;padding:7px 10px;margin-bottom:10px;cursor:pointer">' + ops + '</select>'
         + '<div style="max-height:280px;overflow-y:auto;padding-right:2px">' + satirHtml + '</div>'
         + '<div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;border-top:1px solid #e6dfd1;padding-top:8px;margin-top:6px">'
-        + '<a href="https://kutsalrehber.com/namaz-rehberi/?utm_source=sure_widget&utm_medium=embed" target="_blank" rel="noopener" style="color:#244c40;font-weight:700;text-decoration:underline">Tam Namaz & Ezber Rehberi →</a>'
+        + '<a href="https://kutsalrehber.com/namaz-sureleri-ezber-kartlari/?utm_source=sure_widget&utm_medium=embed" target="_blank" rel="noopener" style="color:#244c40;font-weight:700;text-decoration:underline">Tam Namaz & Ezber Rehberi →</a>'
         + '<a href="https://kutsalrehber.com/?utm_source=sure_widget&utm_medium=embed" target="_blank" rel="noopener" style="color:#68776e;text-decoration:none">Kutsal Rehber</a>'
         + '</div></div>';
       el.querySelector(".kr-ez-sel").addEventListener("change", function(e){ idx = parseInt(e.target.value, 10); ciz(); });
